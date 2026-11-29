@@ -8786,7 +8786,6 @@
     ],
     "difficulty": "zor"
   },
-
   {
     "id": 214,
     "game": "kariyer-yolu",
@@ -8834,6 +8833,69 @@
         "team": "Fatih Karagümrük",
         "apps": "12",
         "goals": "1"
+      }
+    ],
+    "difficulty": "zor"
+  },
+  {
+    "id": 215,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-11-30",
+    "correctPlayer": "Berkant Göktan",
+    "career": [
+      {
+        "season": "1998–2001",
+        "team": "Bayern München",
+        "apps": "3",
+        "goals": "0"
+      },
+      {
+        "season": "1998–2001",
+        "team": "Bayern München II",
+        "apps": "42",
+        "goals": "22"
+      },
+      {
+        "season": "1998–1999",
+        "team": "Borussia Mönchengladbach (kiralık)",
+        "apps": "5",
+        "goals": "0"
+      },
+      {
+        "season": "1999–2000",
+        "team": "Arminia Bielefeld (kiralık)",
+        "apps": "16",
+        "goals": "1"
+      },
+      {
+        "season": "2001–2004",
+        "team": "Galatasaray",
+        "apps": "57",
+        "goals": "8"
+      },
+      {
+        "season": "2004–2005",
+        "team": "Beşiktaş",
+        "apps": "7",
+        "goals": "2"
+      },
+      {
+        "season": "2005–2006",
+        "team": "1.FC Kaiserslautern",
+        "apps": "7",
+        "goals": "1"
+      },
+      {
+        "season": "2007–2008",
+        "team": "TSV 1860 München",
+        "apps": "39",
+        "goals": "21"
+      },
+      {
+        "season": "2013–2014",
+        "team": "SV Heimstetten",
+        "apps": "1",
+        "goals": "0"
       }
     ],
     "difficulty": "zor"

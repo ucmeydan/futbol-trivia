@@ -4600,5 +4600,23 @@
       "Serhat Öztaşdelen"
     ],
     "difficulty": "zor"
+  },
+
+   {
+    "id": 229,
+    "game": "listeyi-tamamla",
+    "type": "player",
+    "title": "Kariyerinde hem Beşiktaş hem de Galatasaray forması giymiş yabancı futbolcular?",
+    "activeDate": "2026-11-30",
+    "targets": [
+      "Mirsad Kovacevic",
+      "Adrian Ilie",
+      "Michy Batshuayi",
+      "Gedson Fernandes",
+      "Milot Rashica",
+      "Ryan Babel",
+      "Dany Nounkeu"
+    ],
+    "difficulty": "zor"
   }
 ]

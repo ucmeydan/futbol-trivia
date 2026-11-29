@@ -3871,6 +3871,27 @@
 
     ],
     "difficulty": "kolay"
+  },
+
+   {
+    "id": 210,
+    "game": "listeyi-tamamla",
+    "title": "Burak Yılmaz'ın kariyerinde kalesine 10 ve üzeri sayıda gol attığı takımlar?",
+    "type": "team-tr",
+    "activeDate": "2026-11-30",
+    "targets": [
+      "Sivasspor",
+      "Kayserispor",
+      "Konyaspor",
+      "Bursaspor",
+      "Antalyaspor",
+      "Başakşehir",
+      "Gaziantepspor",
+      "Kasımpaşa",
+      "Akhisar Belediyespor"
+
+    ],
+    "difficulty": "kolay"
   }
 
   

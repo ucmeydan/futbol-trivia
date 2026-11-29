@@ -1950,5 +1950,73 @@
       }
     ],
     "difficulty": "kolay"
+  },
+  {
+    "id": 30,
+    "game": "kadro-bul",
+    "activeDate": "2026-11-30",
+    "season": "2015/16",
+    "homeTeam": "Beşiktaş",
+    "awayTeam": "Galatasaray",
+    "homeScore": 2,
+    "awayScore": 1,
+    "matchDate": "14.12.2015",
+    "league": "Süper Lig",
+    "targetTeam": "Beşiktaş",
+    "teamColor": "#1a1a1a",
+    "formation": [
+      1,
+      4,
+      2,
+      3,
+      1
+    ],
+    "players": [
+      {
+        "answer": "GÜNAY",
+        "number": 27
+      },
+      {
+        "answer": "İSMAİL",
+        "number": 3
+      },
+      {
+        "answer": "ERSAN",
+        "number": 22
+      },
+      {
+        "answer": "RHODOLFO",
+        "number": 44
+      },
+      {
+        "answer": "BECK",
+        "number": 32
+      },
+      {
+        "answer": "HUTCHINSON",
+        "number": 13
+      },
+      {
+        "answer": "OĞUZHAN",
+        "number": 15
+      },
+      {
+        "answer": "QUARESMA",
+        "number": 17
+      },
+      {
+        "answer": "SOSA",
+        "number": 5
+      },
+      {
+        "answer": "OLCAY",
+        "number": 10
+      },
+      {
+        "answer": "GOMEZ",
+        "number": 33
+      }
+    ],
+    "difficulty": "kolay"
   }
 ]

@@ -1952,5 +1952,73 @@
       }
     ],
     "difficulty": "zor"
+  },
+  {
+    "id": 30,
+    "game": "kadro-bul",
+    "activeDate": "2026-11-30",
+    "season": "2005/06",
+    "homeTeam": "Beşiktaş",
+    "awayTeam": "Galatasaray",
+    "homeScore": 1,
+    "awayScore": 2,
+    "matchDate": "07.05.2006",
+    "league": "Süper Lig",
+    "targetTeam": "Galatasaray",
+    "teamColor": "#E8192C",
+    "formation": [
+      1,
+      4,
+      3,
+      1,
+      2
+    ],
+    "players": [
+      {
+        "answer": "MONDRAGON",
+        "number": 1
+      },
+      {
+        "answer": "ERGÜN",
+        "number": 67
+      },
+      {
+        "answer": "SONG",
+        "number": 4
+      },
+      {
+        "answer": "TOMAS",
+        "number": 2
+      },
+      {
+        "answer": "CİHAN",
+        "number": 19
+      },
+      {
+        "answer": "HASAN",
+        "number": 11
+      },
+      {
+        "answer": "SAİDOU",
+        "number": 7
+      },
+      {
+        "answer": "SABRİ",
+        "number": 55
+      },
+      {
+        "answer": "İLİC",
+        "number": 22
+      },
+      {
+        "answer": "HAKAN",
+        "number": 9
+      },
+      {
+        "answer": "NECATİ",
+        "number": 10
+      }
+    ],
+    "difficulty": "zor"
   }
 ]

@@ -4641,6 +4641,27 @@
       "Dortmund"
     ],
     "difficulty": "zor"
+  },
+
+  {
+    "id": 232,
+    "game": "top10",
+    "title": "Beşiktaş - Galatasaray derbilerinde kırmızı kart gören son 10 futbolcu?",
+    "type": "player",
+    "activeDate": "2026-11-30",
+    "targets": [
+      "Leroy Sane",
+      "Davinson Sanchez",
+      "Semih Kılıçsoy",
+      "Przemyslaw Frankowski",
+      "Victor Nelsson",
+      "Omar Colley",
+      "Mert Günok",
+      "Mbaye Diagne",
+      "Dusko Tosic",
+      "Veli Kavlak"
+    ],
+    "difficulty": "zor"
   }
 
   

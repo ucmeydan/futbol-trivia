@@ -4163,6 +4163,28 @@
   },
 
   {
+    "id": 211,
+    "game": "top10",
+    "title": "Beşiktaş - Galatasaray derbilerinde gol atan son 10 futbolcu?",
+    "type": "player",
+    "activeDate": "2026-11-30",
+    "targets": [
+     "Victor Osimhen",
+     "İlkay Gündoğan",
+     "Tammy Abraham",
+     "Gedson Fernandes",
+     "Lucas Torreira",
+     "Rafa Silva",
+     "Ernest Muçi",
+     "Davinson Sanchez",
+     "Mustafa Hekimoğlu",
+     "Ciro Immobile"
+
+    ],
+    "difficulty": "kolay"
+  },
+
+  {
     "id": 216,
     "game": "top10",
     "title": "Fenerbahçe'nin Süper Lig tarihinde en çok mağlup olduğu 10 takım?",
