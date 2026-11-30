@@ -4618,5 +4618,25 @@
       "Dany Nounkeu"
     ],
     "difficulty": "zor"
+  },
+
+  {
+    "id": 230,
+    "game": "listeyi-tamamla",
+    "type": "player",
+    "title": "Kariyerinde hem Galatasaray hem de Lyon forması giymiş futbolcular?",
+    "activeDate": "2026-12-01",
+    "targets": [
+      "Milan Baros",
+      "Cris",
+      "Jason Denayer",
+      "Leo Dubois",
+      "Bafetimbi Gomis",
+      "Abdul Kader Keita",
+      "Tanguy Ndombele",
+      "Tete",
+      "Wilfried Zaha"
+    ],
+    "difficulty": "zor"
   }
 ]

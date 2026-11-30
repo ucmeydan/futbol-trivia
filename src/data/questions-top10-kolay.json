@@ -4185,6 +4185,28 @@
   },
 
   {
+    "id": 212,
+    "game": "top10",
+    "title": "Trabzonspor'un resmi maçlarda mağlup ettiği son 10 takım?",
+    "type": "team-all",
+    "activeDate": "2026-12-01",
+    "targets": [
+     "Göztepe",
+     "CSKA Sofya",
+     "Eyüpspor",
+     "Alanyaspor",
+     "Gaziantep FK",
+     "Rizespor",
+     "Hearts",
+     "Beşiktaş",
+     "Kuopion",
+     "Samsunspor"
+
+    ],
+    "difficulty": "kolay"
+  },
+
+  {
     "id": 216,
     "game": "top10",
     "title": "Fenerbahçe'nin Süper Lig tarihinde en çok mağlup olduğu 10 takım?",

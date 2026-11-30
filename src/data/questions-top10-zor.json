@@ -4662,6 +4662,27 @@
       "Veli Kavlak"
     ],
     "difficulty": "zor"
+  },
+
+  {
+    "id": 233,
+    "game": "top10",
+    "title": "Galatasaray formasıyla en çok maça çıkan 10 Afrikalı futbolcu?",
+    "type": "player",
+    "activeDate": "2026-12-01",
+    "targets": [
+      "Sofiane Feghouli",
+      "Rigobert Song",
+      "Younes Belhanda",
+      "Aurelien Chedjou",
+      "Emmanuel Eboue",
+      "Mario Lemina",
+      "Shabani Nonda",
+      "Victor Osimhen",
+      "Christian Luyindama",
+      "Ismael Jakobs"
+    ],
+    "difficulty": "zor"
   }
 
   

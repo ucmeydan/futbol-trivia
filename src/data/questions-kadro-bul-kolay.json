@@ -2018,5 +2018,73 @@
       }
     ],
     "difficulty": "kolay"
+  },
+  {
+    "id": 31,
+    "game": "kadro-bul",
+    "activeDate": "2026-12-01",
+    "season": "2022/23",
+    "homeTeam": "Fenerbahçe",
+    "awayTeam": "Başakşehir",
+    "homeScore": 2,
+    "awayScore": 0,
+    "matchDate": "11.06.2023",
+    "league": "Türkiye Kupası Finali",
+    "targetTeam": "Fenerbahçe",
+    "teamColor": "#FFDD00",
+    "formation": [
+      1,
+      4,
+      1,
+      3,
+      2
+    ],
+    "players": [
+      {
+        "answer": "İRFAN CAN",
+        "number": 70
+      },
+      {
+        "answer": "LUAN PERES",
+        "number": 28
+      },
+      {
+        "answer": "SZALAI",
+        "number": 41
+      },
+      {
+        "answer": "SERDAR",
+        "number": 4
+      },
+      {
+        "answer": "FERDİ",
+        "number": 7
+      },
+      {
+        "answer": "WILLIAN ARAO",
+        "number": 5
+      },
+      {
+        "answer": "İRFAN CAN",
+        "number": 17
+      },
+      {
+        "answer": "ZAJC",
+        "number": 26
+      },
+      {
+        "answer": "ARDA",
+        "number": 10
+      },
+      {
+        "answer": "VALENCİA",
+        "number": 13
+      },
+      {
+        "answer": "BATSHUAYİ",
+        "number": 23
+      }
+    ],
+    "difficulty": "kolay"
   }
 ]

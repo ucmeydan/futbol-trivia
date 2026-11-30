@@ -7913,7 +7913,6 @@
     ],
     "difficulty": "kolay"
   },
-
   {
     "id": 205,
     "game": "kariyer-yolu",
@@ -7943,6 +7942,69 @@
         "team": "Galatasaray",
         "apps": "328",
         "goals": "16"
+      }
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 206,
+    "game": "kariyer-yolu-kolay",
+    "activeDate": "2026-12-01",
+    "correctPlayer": "Emre Taşdemir",
+    "career": [
+      {
+        "season": "2012–2014",
+        "team": "Ankaragücü",
+        "apps": "31",
+        "goals": "7"
+      },
+      {
+        "season": "2014–2018",
+        "team": "Bursaspor",
+        "apps": "66",
+        "goals": "2"
+      },
+      {
+        "season": "2018–2023",
+        "team": "Galatasaray",
+        "apps": "37",
+        "goals": "1"
+      },
+      {
+        "season": "2019–2020",
+        "team": "Kayserispor (kiralık)",
+        "apps": "10",
+        "goals": "0"
+      },
+      {
+        "season": "2021–2022",
+        "team": "Giresunspor (kiralık)",
+        "apps": "19",
+        "goals": "0"
+      },
+      {
+        "season": "2023–2024",
+        "team": "Pendikspor",
+        "apps": "13",
+        "goals": "0"
+      },
+      {
+        "season": "2024–2025",
+        "team": "Gaziantep FK",
+        "apps": "19",
+        "goals": "1"
+      },
+      {
+        "season": "2025–2026",
+        "team": "Kasımpaşa",
+        "apps": "5",
+        "goals": "0"
+      },
+      {
+        "season": "2026–",
+        "team": "Mardin 1969",
+        "apps": "11",
+        "goals": "0"
       }
     ],
     "difficulty": "kolay"

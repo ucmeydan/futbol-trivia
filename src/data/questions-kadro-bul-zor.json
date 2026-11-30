@@ -2020,5 +2020,73 @@
       }
     ],
     "difficulty": "zor"
+  },
+  {
+    "id": 31,
+    "game": "kadro-bul",
+    "activeDate": "2026-12-01",
+    "season": "2014/15",
+    "homeTeam": "Galatasaray",
+    "awayTeam": "Bursaspor",
+    "homeScore": 2,
+    "awayScore": 0,
+    "matchDate": "03.06.2015",
+    "league": "Türkiye Kupası Finali",
+    "targetTeam": "Bursaspor",
+    "teamColor": "#006633",
+    "formation": [
+      1,
+      4,
+      2,
+      3,
+      1
+    ],
+    "players": [
+      {
+        "answer": "HARUN",
+        "number": 12
+      },
+      {
+        "answer": "AZİZ",
+        "number": 23
+      },
+      {
+        "answer": "ERTUĞRUL",
+        "number": 24
+      },
+      {
+        "answer": "ŞAMİL",
+        "number": 6
+      },
+      {
+        "answer": "ŞENER",
+        "number": 22
+      },
+      {
+        "answer": "OZAN",
+        "number": 7
+      },
+      {
+        "answer": "BELLUSCHİ",
+        "number": 5
+      },
+      {
+        "answer": "BAKAMBU",
+        "number": 94
+      },
+      {
+        "answer": "JOSUE",
+        "number": 30
+      },
+      {
+        "answer": "VOLKAN",
+        "number": 16
+      },
+      {
+        "answer": "FERNANDAO",
+        "number": 9
+      }
+    ],
+    "difficulty": "zor"
   }
 ]

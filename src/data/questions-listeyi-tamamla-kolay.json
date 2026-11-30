@@ -3892,6 +3892,27 @@
 
     ],
     "difficulty": "kolay"
+  },
+
+  {
+    "id": 211,
+    "game": "listeyi-tamamla",
+    "title": "Bu sezon Süper Lig'in ilk 13 haftasında çift haneli gol katkısı (Gol + asist) yapan futbolcular?",
+    "type": "player",
+    "activeDate": "2026-12-01",
+    "targets": [
+      "Gift Orban",
+      "Dusan Vlahovic",
+      "Victor Osimhen",
+      "Mohamed Salah",
+      "Mason Greenwood",
+      "Adrian Benedyczak",
+      "Eldor Shomurodov",
+      "Juan",
+      "Ernest Muçi"
+
+    ],
+    "difficulty": "kolay"
   }
 
   
