@@ -3913,6 +3913,26 @@
 
     ],
     "difficulty": "kolay"
+  },
+
+  {
+    "id": 212,
+    "game": "listeyi-tamamla",
+    "title": "Beşiktaş kariyerinde resmi maçlarda 35 ve üzeri sayıda gol atan futbolcular?",
+    "type": "player",
+    "activeDate": "2026-12-02",
+    "targets": [
+      "Bobo",
+      "Vincent Aboubakar",
+      "Filip Holosko",
+      "Marcio Nobre",
+      "Cyle Larin",
+      "Ricardo Quaresma",
+      "Anderson Talisca",
+      "Hugo Almeida"
+
+    ],
+    "difficulty": "kolay"
   }
 
   

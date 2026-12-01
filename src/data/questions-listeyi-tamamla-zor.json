@@ -4638,5 +4638,36 @@
       "Wilfried Zaha"
     ],
     "difficulty": "zor"
+  },
+
+  {
+    "id": 231,
+    "game": "listeyi-tamamla",
+    "type": "team-all",
+    "title": "Türk takımlarının son 35 yılda Avrupa kupalarında karşılaştıkları Alman takımları?",
+    "activeDate": "2026-12-02",
+    "targets": [
+      "Bayern Münih",
+      "Bayer Leverkusen",
+      "Dortmund",
+      "Schalke 04",
+      "Hamburg",
+      "Frankfurt",
+      "Monchengladbach",
+      "Hoffenheim",
+      "Heidenheim",
+      "Leipzig",
+      "Stuttgart",
+      "Werder Bremen",
+      "Wolfsburg",
+      "Freiburg",
+      "Bochum",
+      "Mainz",
+      "Hertha Berlin"
+
+
+
+    ],
+    "difficulty": "zor"
   }
 ]

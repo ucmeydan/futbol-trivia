@@ -4207,6 +4207,28 @@
   },
 
   {
+    "id": 213,
+    "game": "top10",
+    "title": "Süper Lig'de 2009-10 sezonunu ilk 10 sırada bitiren takımlar?",
+    "type": "team-tr",
+    "activeDate": "2026-12-02",
+    "targets": [
+     "Bursaspor",
+     "Fenerbahçe",
+     "Galatasaray",
+     "Beşiktaş",
+     "Trabzonspor",
+     "Başakşehir",
+     "Eskişehirspor",
+     "Kayserispor",
+     "Antalyaspor",
+     "Gençlerbirliği"
+
+    ],
+    "difficulty": "kolay"
+  },
+
+  {
     "id": 216,
     "game": "top10",
     "title": "Fenerbahçe'nin Süper Lig tarihinde en çok mağlup olduğu 10 takım?",

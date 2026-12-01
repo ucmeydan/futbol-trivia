@@ -4683,6 +4683,27 @@
       "Ismael Jakobs"
     ],
     "difficulty": "zor"
+  },
+
+  {
+    "id": 234,
+    "game": "top10",
+    "title": "Süper Lig'in son 15 sezonunun toplamında en çok gol atan 10 yabancı oyuncu?",
+    "type": "player",
+    "activeDate": "2026-12-02",
+    "targets": [
+      "Edin Visca",
+      "Bogdan Stancu",
+      "Mbaye Diagne",
+      "Mame Thiam",
+      "Hugo Rodallega",
+      "Moussa Sow",
+      "Aatif Chahechouhe",
+      "Mauro Icardi",
+      "Pierre Webo",
+      "Fernandao"
+    ],
+    "difficulty": "zor"
   }
 
   
