@@ -2086,5 +2086,73 @@
       }
     ],
     "difficulty": "kolay"
+  },
+  {
+    "id": 32,
+    "game": "kadro-bul",
+    "activeDate": "2026-12-02",
+    "season": "2013–2014",
+    "homeTeam": "Chelsea",
+    "awayTeam": "Galatasaray",
+    "homeScore": 2,
+    "awayScore": 0,
+    "matchDate": "18.03.2014",
+    "league": "Şampiyonlar Ligi",
+    "targetTeam": "Chelsea",
+    "teamColor": "#034694",
+    "formation": [
+      1,
+      4,
+      2,
+      3,
+      1
+    ],
+    "players": [
+      {
+        "answer": "CECH",
+        "number": 1
+      },
+      {
+        "answer": "IVANOVIC",
+        "number": 2
+      },
+      {
+        "answer": "TERRY",
+        "number": 26
+      },
+      {
+        "answer": "CAHILL",
+        "number": 24
+      },
+      {
+        "answer": "AZPILICUETA",
+        "number": 28
+      },
+      {
+        "answer": "LAMPARD",
+        "number": 8
+      },
+      {
+        "answer": "RAMIRES",
+        "number": 7
+      },
+      {
+        "answer": "WILLIAN",
+        "number": 22
+      },
+      {
+        "answer": "OSCAR",
+        "number": 11
+      },
+      {
+        "answer": "HAZARD",
+        "number": 17
+      },
+      {
+        "answer": "ETO'O",
+        "number": 29
+      }
+    ],
+    "difficulty": "kolay"
   }
 ]

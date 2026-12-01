@@ -2088,5 +2088,72 @@
       }
     ],
     "difficulty": "zor"
+  },
+  {
+    "id": 32,
+    "game": "kadro-bul",
+    "activeDate": "2026-12-02",
+    "season": "2007–2008",
+    "homeTeam": "Fenerbahçe",
+    "awayTeam": "Sevilla",
+    "homeScore": 3,
+    "awayScore": 2,
+    "matchDate": "20.02.2008",
+    "league": "Şampiyonlar Ligi",
+    "targetTeam": "Sevilla",
+    "teamColor": "#D4021D",
+    "formation": [
+      1,
+      4,
+      4,
+      2
+    ],
+    "players": [
+      {
+        "answer": "PALOP",
+        "number": 1
+      },
+      {
+        "answer": "DANİ ALVES",
+        "number": 4
+      },
+      {
+        "answer": "ESCUDE",
+        "number": 14
+      },
+      {
+        "answer": "DRAGUTİNOVİC",
+        "number": 3
+      },
+      {
+        "answer": "ADRİANO",
+        "number": 6
+      },
+      {
+        "answer": "NAVAS",
+        "number": 7
+      },
+      {
+        "answer": "KEİTA",
+        "number": 21
+      },
+      {
+        "answer": "POULSEN",
+        "number": 8
+      },
+      {
+        "answer": "DUDA",
+        "number": 5
+      },
+      {
+        "answer": "KANOUTE",
+        "number": 12
+      },
+      {
+        "answer": "LUİS FABİANO",
+        "number": 10
+      }
+    ],
+    "difficulty": "zor"
   }
 ]

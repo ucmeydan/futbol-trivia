@@ -7734,7 +7734,7 @@
     "id": 202,
     "game": "kariyer-yolu-kolay",
     "activeDate": "2026-11-25",
-    "correctPlayer": "Vaclav Cerný",
+    "correctPlayer": "Vaclav Cerny",
     "career": [
       {
         "season": "2014–2016",
@@ -7948,7 +7948,7 @@
   },
   {
     "id": 206,
-    "game": "kariyer-yolu-kolay",
+    "game": "kariyer-yolu",
     "activeDate": "2026-12-01",
     "correctPlayer": "Emre Taşdemir",
     "career": [
@@ -8005,6 +8005,69 @@
         "team": "Mardin 1969",
         "apps": "11",
         "goals": "0"
+      }
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 207,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-12-02",
+    "correctPlayer": "Ceyhun Gülselam",
+    "career": [
+      {
+        "season": "2006–2008",
+        "team": "SpVgg Unterhaching",
+        "apps": "39",
+        "goals": "6"
+      },
+      {
+        "season": "2008–2011",
+        "team": "Trabzonspor",
+        "apps": "89",
+        "goals": "9"
+      },
+      {
+        "season": "2011–2014",
+        "team": "Galatasaray",
+        "apps": "47",
+        "goals": "3"
+      },
+      {
+        "season": "2012–2013",
+        "team": "Kayserispor (kiralık)",
+        "apps": "16",
+        "goals": "1"
+      },
+      {
+        "season": "2014–2016",
+        "team": "Hannover 96",
+        "apps": "33",
+        "goals": "1"
+      },
+      {
+        "season": "2016–2018",
+        "team": "Kardemir Karabükspor",
+        "apps": "46",
+        "goals": "0"
+      },
+      {
+        "season": "2018–2018",
+        "team": "Osmanlıspor FK",
+        "apps": "15",
+        "goals": "1"
+      },
+      {
+        "season": "2018–2021",
+        "team": "Alanyaspor",
+        "apps": "93",
+        "goals": "5"
+      },
+      {
+        "season": "2021–2026",
+        "team": "Altay SK",
+        "apps": "117",
+        "goals": "7"
       }
     ],
     "difficulty": "kolay"
