@@ -119,6 +119,24 @@ const GAMES = [
     ),
   },
   {
+    href: '/kadro-bul',
+    title: 'Kadro Bul',
+    isNew: true,
+    description: 'Verilen tarihte oynanmış maçtaki 11 futbolcuyu eksiksiz olarak hatırlayabilir misin? Forma numaraları ipucu olarak verilir.',
+    detail: 'Her oyuncu için 6 tahmin hakkın var. Türk oyuncular isimleriyle, yabancılar soy isimleriyle sorulur.',
+    detailHighlight: null,
+    decorNumber: '11',
+    accentColor: 'orange',
+    icon: (
+      <div className="w-14 h-14 md:w-16 md:h-16 flex items-center justify-center bg-slate-950/50 rounded-xl border border-slate-800 opacity-90 shrink-0" aria-hidden="true">
+        <svg viewBox="0 0 56 58" width="36" height="38" fill="none">
+          <path d="M22,5 L11,9 L2,24 L2,35 L12,31 L13,52 L28,52 L28,5 Q25,15 22,5Z" fill="#DC2626" stroke="rgba(0,0,0,0.15)" strokeWidth="1" />
+          <path d="M34,5 L45,9 L54,24 L54,35 L44,31 L43,52 L28,52 L28,5 Q31,15 34,5Z" fill="#F1F5F9" stroke="rgba(0,0,0,0.15)" strokeWidth="1" />
+        </svg>
+      </div>
+    ),
+  },
+  {
     href: '/takim-arkadasi',
     title: 'Takım Arkadaşı',
     description: "Yolu Türkiye'den geçmiş oyuncuları, kulüp ya da milli takım kariyerindeki takım arkadaşlarından bulmaya çalış.",
@@ -133,23 +151,6 @@ const GAMES = [
           <path d="M3 20c0-4 2.7-6 6-6s6 2 6 6" strokeLinecap="round" />
           <circle cx="17" cy="7" r="3" strokeLinecap="round" />
           <path d="M14 20c0-2.5 1.2-4 3-5" strokeLinecap="round" />
-        </svg>
-      </div>
-    ),
-  },
-  {
-    href: '/kadro-bul',
-    title: 'Kadro Bul',
-    description: 'Verilen tarihte oynanmış maçtaki 11 futbolcuyu eksiksiz olarak hatırlayabilir misin? Forma numaraları ipucu olarak verilir.',
-    detail: 'Her oyuncu için 6 tahmin hakkın var. Türk oyuncular isimleriyle, yabancılar soy isimleriyle sorulur.',
-    detailHighlight: null,
-    decorNumber: '11',
-    accentColor: 'orange',
-    icon: (
-      <div className="w-14 h-14 md:w-16 md:h-16 flex items-center justify-center bg-slate-950/50 rounded-xl border border-slate-800 opacity-90 shrink-0" aria-hidden="true">
-        <svg viewBox="0 0 56 58" width="36" height="38" fill="none">
-          <path d="M22,5 L11,9 L2,24 L2,35 L12,31 L13,52 L28,52 L28,5 Q25,15 22,5Z" fill="#DC2626" stroke="rgba(0,0,0,0.15)" strokeWidth="1" />
-          <path d="M34,5 L45,9 L54,24 L54,35 L44,31 L43,52 L28,52 L28,5 Q31,15 34,5Z" fill="#F1F5F9" stroke="rgba(0,0,0,0.15)" strokeWidth="1" />
         </svg>
       </div>
     ),
@@ -247,9 +248,16 @@ export default function HomeClient() {
             >
               <div className="relative z-10">
                 <div className="flex items-start justify-between gap-3 mb-3">
-                  <h2 className={`text-2xl md:text-3xl font-bold transition-colors duration-300 pt-1 text-white ${hoverTitleColor}`}>
-                    {game.title}
-                  </h2>
+                  <div className="flex items-center gap-2 pt-1">
+                    <h2 className={`text-2xl md:text-3xl font-bold transition-colors duration-300 text-white ${hoverTitleColor}`}>
+                      {game.title}
+                    </h2>
+                    {'isNew' in game && game.isNew && (
+                      <span className="animate-pulse text-[10px] font-bold tracking-wider text-orange-400 uppercase leading-none mt-1">
+                        yeni
+                      </span>
+                    )}
+                  </div>
                   {game.icon}
                 </div>
 
