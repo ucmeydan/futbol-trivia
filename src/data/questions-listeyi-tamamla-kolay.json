@@ -3933,6 +3933,25 @@
 
     ],
     "difficulty": "kolay"
+  },
+
+  {
+    "id": 153,
+    "game": "listeyi-tamamla",
+    "title": "Galatasaray'ın 2025-26 sezonunda Şampiyonlar Ligi lig aşamasında karşılaştığı takımlar?",
+    "type": "team-eu",
+    "activeDate": "2026-12-03",
+    "targets": [
+      "Liverpool",
+      "Manchester City",
+      "Union SG",
+      "Ajax",
+      "Frankfurt",
+      "Bodo Glimt",
+      "Atletico Madrid",
+      "Monaco"
+    ],
+    "difficulty": "kolay"
   }
 
   

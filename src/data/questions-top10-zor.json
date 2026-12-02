@@ -4704,6 +4704,28 @@
       "Fernandao"
     ],
     "difficulty": "zor"
+  },
+
+  {
+    "id": 235,
+    "game": "top10",
+    "title": "Süper Lig'de mevcut piyasa değeri en yüksek 2004 ve sonrası doğumlu futbolcular?",
+    "type": "player",
+    "activeDate": "2026-12-03",
+    "targets": [
+      "Aleksey Batrakov",
+      "Franculino Dju",
+      "Lesley Ugochukwu",
+      "Ernest Poku",
+      "El Chadaille Bitshiabu",
+      "Kassoum Ouattara",
+      "Kojo Peprah Oppong",
+      "Noah Saviolo",
+      "Deniz Gül",
+      "Semih Kılıçsoy"
+
+    ],
+    "difficulty": "zor"
   }
 
   

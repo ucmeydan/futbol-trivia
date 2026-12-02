@@ -4508,7 +4508,6 @@
     ],
     "difficulty": "zor"
   },
-
   {
     "id": 224,
     "game": "listeyi-tamamla",
@@ -4525,7 +4524,6 @@
     ],
     "difficulty": "zor"
   },
-
   {
     "id": 225,
     "game": "listeyi-tamamla",
@@ -4548,7 +4546,6 @@
     ],
     "difficulty": "zor"
   },
-
   {
     "id": 226,
     "game": "listeyi-tamamla",
@@ -4567,7 +4564,6 @@
     ],
     "difficulty": "zor"
   },
-
   {
     "id": 227,
     "game": "listeyi-tamamla",
@@ -4585,8 +4581,7 @@
     ],
     "difficulty": "zor"
   },
-
-   {
+  {
     "id": 228,
     "game": "listeyi-tamamla",
     "type": "player",
@@ -4601,8 +4596,7 @@
     ],
     "difficulty": "zor"
   },
-
-   {
+  {
     "id": 229,
     "game": "listeyi-tamamla",
     "type": "player",
@@ -4619,7 +4613,6 @@
     ],
     "difficulty": "zor"
   },
-
   {
     "id": 230,
     "game": "listeyi-tamamla",
@@ -4639,7 +4632,6 @@
     ],
     "difficulty": "zor"
   },
-
   {
     "id": 231,
     "game": "listeyi-tamamla",
@@ -4664,9 +4656,24 @@
       "Bochum",
       "Mainz",
       "Hertha Berlin"
-
-
-
+    ],
+    "difficulty": "zor"
+  },
+  {
+    "id": 232,
+    "game": "listeyi-tamamla",
+    "type": "country",
+    "title": "2026/27 Süper Lig sezonunda 10 ve üzeri sayıda oyuncuyla temsil edilen ülkeler?",
+    "activeDate": "2026-12-03",
+    "targets": [
+      "Türkiye",
+      "Brezilya",
+      "Fildişi Sahili",
+      "Portekiz",
+      "Nijerya",
+      "Fransa",
+      "Almanya",
+      "Mali"
     ],
     "difficulty": "zor"
   }
