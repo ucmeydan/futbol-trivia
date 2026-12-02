@@ -8977,5 +8977,38 @@
       }
     ],
     "difficulty": "zor"
+  },
+  {
+    "id": 218,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-12-03",
+    "correctPlayer": "Yaser Asprilla",
+    "career": [
+      {
+        "season": "2021–2022",
+        "team": "Envigado",
+        "apps": "40",
+        "goals": "6"
+      },
+      {
+        "season": "2022–2024",
+        "team": "Watford",
+        "apps": "86",
+        "goals": "7"
+      },
+      {
+        "season": "2024–",
+        "team": "Girona",
+        "apps": "64",
+        "goals": "10"
+      },
+      {
+        "season": "2026–2026",
+        "team": "Galatasaray (kiralık)",
+        "apps": "9",
+        "goals": "0"
+      }
+    ],
+    "difficulty": "zor"
   }
 ]

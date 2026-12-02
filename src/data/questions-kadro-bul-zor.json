@@ -2155,5 +2155,73 @@
       }
     ],
     "difficulty": "zor"
+  },
+  {
+    "id": 33,
+    "game": "kadro-bul",
+    "activeDate": "2026-12-03",
+    "season": "2010–2011",
+    "homeTeam": "Manchester United",
+    "awayTeam": "Bursaspor",
+    "homeScore": 1,
+    "awayScore": 0,
+    "matchDate": "20.10.2010",
+    "league": "Şampiyonlar Ligi",
+    "targetTeam": "Manchester United",
+    "teamColor": "#DA291C",
+    "formation": [
+      1,
+      4,
+      2,
+      3,
+      1
+    ],
+    "players": [
+      {
+        "answer": "KUSZCZAK",
+        "number": 29
+      },
+      {
+        "answer": "RAFAEL",
+        "number": 21
+      },
+      {
+        "answer": "SMALLİNG",
+        "number": 12
+      },
+      {
+        "answer": "VİDİC",
+        "number": 15
+      },
+      {
+        "answer": "EVRA",
+        "number": 3
+      },
+      {
+        "answer": "CARRİCK",
+        "number": 16
+      },
+      {
+        "answer": "FLETCHER",
+        "number": 24
+      },
+      {
+        "answer": "NANİ",
+        "number": 17
+      },
+      {
+        "answer": "ANDERSON",
+        "number": 8
+      },
+      {
+        "answer": "PARK",
+        "number": 13
+      },
+      {
+        "answer": "MACHEDA",
+        "number": 27
+      }
+    ],
+    "difficulty": "zor"
   }
 ]

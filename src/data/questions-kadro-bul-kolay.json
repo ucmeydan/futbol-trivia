@@ -2154,5 +2154,73 @@
       }
     ],
     "difficulty": "kolay"
+  },
+  {
+    "id": 33,
+    "game": "kadro-bul",
+    "activeDate": "2026-12-03",
+    "season": "2016",
+    "homeTeam": "İspanya",
+    "awayTeam": "Türkiye",
+    "homeScore": 3,
+    "awayScore": 0,
+    "matchDate": "17.06.2016",
+    "league": "Avrupa Şampiyonası",
+    "targetTeam": "Türkiye",
+    "teamColor": "#E8192C",
+    "formation": [
+      1,
+      4,
+      2,
+      3,
+      1
+    ],
+    "players": [
+      {
+        "answer": "VOLKAN",
+        "number": 1
+      },
+      {
+        "answer": "GÖKHAN",
+        "number": 7
+      },
+      {
+        "answer": "MEHMET",
+        "number": 15
+      },
+      {
+        "answer": "HAKAN",
+        "number": 3
+      },
+      {
+        "answer": "CANER",
+        "number": 18
+      },
+      {
+        "answer": "SELÇUK",
+        "number": 8
+      },
+      {
+        "answer": "OZAN",
+        "number": 16
+      },
+      {
+        "answer": "ARDA",
+        "number": 10
+      },
+      {
+        "answer": "OĞUZHAN",
+        "number": 14
+      },
+      {
+        "answer": "HAKAN",
+        "number": 6
+      },
+      {
+        "answer": "BURAK",
+        "number": 17
+      }
+    ],
+    "difficulty": "kolay"
   }
 ]

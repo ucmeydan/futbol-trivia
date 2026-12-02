@@ -8071,5 +8071,44 @@
       }
     ],
     "difficulty": "kolay"
+  },
+  {
+    "id": 208,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-12-03",
+    "correctPlayer": "Volkan Babacan",
+    "career": [
+      {
+        "season": "2004–2011",
+        "team": "Fenerbahçe",
+        "apps": "20",
+        "goals": "0"
+      },
+      {
+        "season": "2006–2007",
+        "team": "İstanbulspor (kiralık)",
+        "apps": "13",
+        "goals": "0"
+      },
+      {
+        "season": "2010–2011",
+        "team": "Kayserispor (kiralık)",
+        "apps": "4",
+        "goals": "0"
+      },
+      {
+        "season": "2011–2014",
+        "team": "Manisaspor",
+        "apps": "73",
+        "goals": "0"
+      },
+      {
+        "season": "2014–",
+        "team": "Başakşehir",
+        "apps": "271",
+        "goals": "0"
+      }
+    ],
+    "difficulty": "kolay"
   }
 ]
