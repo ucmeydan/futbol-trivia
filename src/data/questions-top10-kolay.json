@@ -4251,6 +4251,29 @@
   },
 
   {
+    "id": 214,
+    "game": "top10",
+    "title": "Trabzonspor'un mevcut kadrosundaki güncel piyasa değeri en yüksek 10 futbolcu?" ,
+    "type": "player",
+    "activeDate": "2026-12-04",
+    "targets": [
+    "Franculino Dju",
+    "Chibuike Nwaiwu",
+    "Mohamed Salah",
+    "Aral Şimşir",
+    "Noah Saviolo",
+    "Wagner Pina",
+    "Ernest Muçi",
+    "Sidny Lopes Cabral",
+    "Arseniy Batagov",
+    "Fabinho"
+
+
+    ],
+    "difficulty": "kolay"
+  },
+
+  {
     "id": 216,
     "game": "top10",
     "title": "Fenerbahçe'nin Süper Lig tarihinde en çok mağlup olduğu 10 takım?",

@@ -4726,6 +4726,161 @@
 
     ],
     "difficulty": "zor"
+  },
+
+   {
+    "id": 236,
+    "game": "top10",
+    "title": "Beşiktaş'ın transfer ettiği son 10 Afrikalı futbolcu?",
+    "type": "player",
+    "activeDate": "2026-12-04",
+    "targets": [
+      "Kassoum Ouattara",
+      "Emmanuel Agbadou",
+      "Junior Olaitan",
+      "El Bilal Toure",
+      "Wilfried Ndidi",
+      "Moatasem Al Musrati",
+      "Eric Bailly",
+      "Jean Onana",
+      "Daniel Amartey",
+      "Omar Colley"
+
+    ],
+    "difficulty": "zor"
+  },
+
+  {
+    "id": 237,
+    "game": "top10",
+    "title": "Süper Lig'de 2019/20 sezonunda en çok gol atan 10 futbolcu?",
+    "type": "player",
+    "activeDate": "2026-12-05",
+    "targets": [
+      "Alexander Sorloth",
+      "Papiss Cisse",
+      "Adis Jahović",
+      "Vedat Muriqi",
+      "Bogdan Stancu",
+      "Burak Yılmaz",
+      "Demba Ba",
+      "Edin Visca",
+      "Mustapha Yatabare",
+      "Fode Koita"
+
+    ],
+    "difficulty": "zor"
+  },
+
+  {
+    "id": 241,
+    "game": "top10",
+    "title": "Galatasaray'ın transfer ettiği son 10 Afrikalı futbolcu?",
+    "type": "player",
+    "activeDate": "2026-12-09",
+    "targets": [
+      "Renato Nhaga",
+      "Wilfried Singo",
+      "Victor Osimhen",
+      "Ismael Jacobs",
+      "Serge Aurier",
+      "Hakim Ziyech",
+      "Cedric Bakambu",
+      "Wilfried Zaha",
+      "Mostafa Mohamed",
+      "Oghenekaro Etebo"
+
+    ],
+    "difficulty": "zor"
+  },
+
+  {
+    "id": 246,
+    "game": "top10",
+    "title": "Fenerbahçe'nin transfer ettiği son 10 Afrikalı futbolcu?",
+    "type": "player",
+    "activeDate": "2026-12-14",
+    "targets": [
+     "Dorgeles Nene",
+     "Abdou Aziz Fall",
+     "Sofyan Amrabat",
+     "Youssef En Nesyri",
+     "Marius Tresor Doh",
+     "Omar Fayed",
+     "Alexander Djiku",
+     "Steven Caulker",
+     "Bright Osayi Samuel",
+     "Papiss Cisse"
+
+    ],
+    "difficulty": "zor"
+  },
+
+  {
+    "id": 251,
+    "game": "top10",
+    "title": "Beşiktaş'ın transfer ettiği son 10 Güney Amerikalı futbolcu?",
+    "type": "player",
+    "activeDate": "2026-12-19",
+    "targets": [
+      "Devis Vazquez",
+      "Elan Ricardo",
+      "Keny Arroyo",
+      "Gabriel Paulista",
+      "Alex Teixeira",
+      "Josef De Souza",
+      "Welinton",
+      "Douglas (Pereira dos Santos)",
+      "Enzo Roco",
+      "Vagner Love"
+
+
+    ],
+    "difficulty": "zor"
+  },
+
+  {
+    "id": 256,
+    "game": "top10",
+    "title": "Galatasaray'ın transfer ettiği son 10 Güney Amerikalı futbolcu?",
+    "type": "player",
+    "activeDate": "2026-12-24",
+    "targets": [
+      "Yaser Asprilla",
+      "Carlos Cuesta",
+      "Gabriel Sara",
+      "Carlos Vinicius",
+      "Davinson Sanchez",
+      "Tete",
+      "Mauro Icardi",
+      "Erick Pulgar",
+      "Gustavo Assuncao",
+      "Marcelo Saracchi"
+
+    ],
+    "difficulty": "zor"
+  },
+
+  {
+    "id": 261,
+    "game": "top10",
+    "title": "Fenerbahçe'nin transfer ettiği son 10 Güney Amerikalı futbolcu?",
+    "type": "player",
+    "activeDate": "2026-12-29",
+    "targets": [
+      "Ederson",
+      "Jhon Duran",
+      "Anderson Talisca",
+      "Diego Carlos",
+      "Fred",
+      "Rodrigo Becao",
+      "Gustavo Henrique",
+      "Luan Peres",
+      "Willian Arao",
+      "Lincoln Henrique"
+
+    ],
+    "difficulty": "zor"
   }
 
   

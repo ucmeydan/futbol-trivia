@@ -8110,5 +8110,56 @@
       }
     ],
     "difficulty": "kolay"
+  },
+  {
+    "id": 209,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-12-04",
+    "correctPlayer": "Martin Skrtel",
+    "career": [
+      {
+        "season": "2002–2004",
+        "team": "Trencin",
+        "apps": "44",
+        "goals": "8"
+      },
+      {
+        "season": "2004–2008",
+        "team": "Zenit",
+        "apps": "113",
+        "goals": "5"
+      },
+      {
+        "season": "2008–2016",
+        "team": "Liverpool",
+        "apps": "320",
+        "goals": "18"
+      },
+      {
+        "season": "2016–2019",
+        "team": "Fenerbahçe",
+        "apps": "119",
+        "goals": "7"
+      },
+      {
+        "season": "2019–2019",
+        "team": "Atalanta",
+        "apps": "0",
+        "goals": "0"
+      },
+      {
+        "season": "2019–2021",
+        "team": "Başakşehir",
+        "apps": "44",
+        "goals": "4"
+      },
+      {
+        "season": "2021–2022",
+        "team": "Spartak Trnava",
+        "apps": "21",
+        "goals": "1"
+      }
+    ],
+    "difficulty": "kolay"
   }
 ]

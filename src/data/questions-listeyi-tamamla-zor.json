@@ -4676,5 +4676,51 @@
       "Mali"
     ],
     "difficulty": "zor"
+  },
+
+  {
+    "id": 233,
+    "game": "listeyi-tamamla",
+    "type": "team-tr",
+    "title": "TFF 2.Lig'de mevcut puan durumunda gruplarında ilk 5 sırada yer alan takımlar?",
+    "activeDate": "2026-12-04",
+    "targets": [
+      "Elazığspor",
+      "52 Orduspor FK",
+      "Erzincanspor",
+      "Sakaryaspor",
+      "Beyoğlu Yeni Çarşı",
+      "Ankara Demirspor",
+      "Muş Spor",
+      "Aliağa FK",
+      "Güzide Gebzespor",
+      "Şanlıurfaspor"
+    ],
+    "difficulty": "zor"
+  },
+
+  {
+    "id": 234,
+    "game": "listeyi-tamamla",
+    "type": "country",
+    "title": "Türk Milli takımının tarihinde karşılaştığı Afrika ülkeleri?",
+    "activeDate": "2026-12-05",
+    "targets": [
+      "Tunus",
+      "Mısır",
+      "Cezayir",
+      "Gana",
+      "Etiyopya",
+      "Kamerun",
+      "Senegal",
+      "Angola",
+      "Fildişi Sahili",
+      "Güney Afrika",
+      "Gine",
+      "Libya"
+
+
+    ],
+    "difficulty": "zor"
   }
 ]

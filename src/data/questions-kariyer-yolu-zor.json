@@ -9010,5 +9010,80 @@
       }
     ],
     "difficulty": "zor"
+  },
+  {
+    "id": 219,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-12-04",
+    "correctPlayer": "Robin Yalçın",
+    "career": [
+      {
+        "season": "2011–2013",
+        "team": "VfB Stuttgart U19",
+        "apps": "52",
+        "goals": "8"
+      },
+      {
+        "season": "2013–2014",
+        "team": "VfB Stuttgart II",
+        "apps": "31",
+        "goals": "0"
+      },
+      {
+        "season": "2014–2015",
+        "team": "VfB Stuttgart",
+        "apps": "3",
+        "goals": "0"
+      },
+      {
+        "season": "2015–2019",
+        "team": "Çaykur Rizespor",
+        "apps": "113",
+        "goals": "7"
+      },
+      {
+        "season": "2019–2020",
+        "team": "Yeni Malatyaspor",
+        "apps": "49",
+        "goals": "4"
+      },
+      {
+        "season": "2020–2021",
+        "team": "Sivasspor",
+        "apps": "43",
+        "goals": "1"
+      },
+      {
+        "season": "2021–2022",
+        "team": "SC Paderborn 07",
+        "apps": "25",
+        "goals": "0"
+      },
+      {
+        "season": "2022–2023",
+        "team": "Sivasspor",
+        "apps": "31",
+        "goals": "1"
+      },
+      {
+        "season": "2023–2026",
+        "team": "Eyüpspor",
+        "apps": "85",
+        "goals": "2"
+      },
+      {
+        "season": "2026–2026",
+        "team": "Iğdır FK",
+        "apps": "14",
+        "goals": "0"
+      },
+      {
+        "season": "2026–",
+        "team": "Fatih Karagümrük",
+        "apps": "13",
+        "goals": "0"
+      }
+    ],
+    "difficulty": "zor"
   }
 ]

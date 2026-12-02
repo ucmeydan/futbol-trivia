@@ -2222,5 +2222,143 @@
       }
     ],
     "difficulty": "kolay"
+  },
+
+   {
+    "id": 34,
+    "game": "kadro-bul",
+    "activeDate": "2026-12-04",
+    "season": "2024–2025",
+    "homeTeam": "Galatasaray",
+    "awayTeam": "Çaykur Rizespor",
+    "homeScore": 5,
+    "awayScore": 0,
+    "matchDate": "14.09.2024",
+    "league": "Süper Lig",
+    "targetTeam": "Galatasaray",
+    "teamColor": "#C8102E",
+    "formation": [
+      1,
+      4,
+      2,
+      3,
+      1
+    ],
+    "players": [
+      {
+        "answer": "MUSLERA",
+        "number": 1
+      },
+      {
+        "answer": "JAKOBS",
+        "number": 4
+      },
+      {
+        "answer": "ABDÜLKERİM",
+        "number": 42
+      },
+      {
+        "answer": "SÁNCHEZ",
+        "number": 6
+      },
+      {
+        "answer": "KAAN",
+        "number": 23
+      },
+      {
+        "answer": "TORREİRA",
+        "number": 34
+      },
+      {
+        "answer": "SARA",
+        "number": 20
+      },
+      {
+        "answer": "YUNUS",
+        "number": 11
+      },
+      {
+        "answer": "MERTENS",
+        "number": 10
+      },
+      {
+        "answer": "BARIŞ ALPER",
+        "number": 53
+      },
+      {
+        "answer": "OSİMHEN",
+        "number": 45
+      }
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 37,
+    "game": "kadro-bul",
+    "activeDate": "2026-12-07",
+    "season": "2014–2015",
+    "homeTeam": "Beşiktaş",
+    "awayTeam": "Liverpool",
+    "homeScore": 1,
+    "awayScore": 0,
+    "matchDate": "26.02.2015",
+    "league": "Avrupa Ligi",
+    "targetTeam": "Beşiktaş",
+    "teamColor": "#000000",
+    "formation": [
+      1,
+      4,
+      2,
+      3,
+      1
+    ],
+    "players": [
+      {
+        "answer": "TOLGA",
+        "number": 1
+      },
+      {
+        "answer": "OPARE",
+        "number": 44
+      },
+      {
+        "answer": "FRANCO",
+        "number": 19
+      },
+      {
+        "answer": "NECİP",
+        "number": 20
+      },
+      {
+        "answer": "SERDAR",
+        "number": 2
+      },
+      {
+        "answer": "HUTCHİNSON",
+        "number": 13
+      },
+      {
+        "answer": "VELİ",
+        "number": 8
+      },
+      {
+        "answer": "OLCAY",
+        "number": 10
+      },
+      {
+        "answer": "SOSA",
+        "number": 5
+      },
+      {
+        "answer": "GÖKHAN",
+        "number": 7
+      },
+      {
+        "answer": "BA",
+        "number": 9
+      }
+    ],
+    "difficulty": "kolay"
   }
+ 
 ]

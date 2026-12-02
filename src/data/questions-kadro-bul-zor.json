@@ -2223,5 +2223,142 @@
       }
     ],
     "difficulty": "zor"
+  },
+  
+  {
+    "id": 34,
+    "game": "kadro-bul",
+    "activeDate": "2026-12-04",
+    "season": "2021–2022",
+    "homeTeam": "Çaykur Rizespor",
+    "awayTeam": "Galatasaray",
+    "homeScore": 2,
+    "awayScore": 3,
+    "matchDate": "03.10.2021",
+    "league": "Süper Lig",
+    "targetTeam": "Galatasaray",
+    "teamColor": "#C8102E",
+    "formation": [
+      1,
+      4,
+      2,
+      3,
+      1
+    ],
+    "players": [
+      {
+        "answer": "MUSLERA",
+        "number": 1
+      },
+      {
+        "answer": "VAN AANHOLT",
+        "number": 6
+      },
+      {
+        "answer": "NELSSON",
+        "number": 25
+      },
+      {
+        "answer": "ALPASLAN",
+        "number": 5
+      },
+      {
+        "answer": "YEDLİN",
+        "number": 2
+      },
+      {
+        "answer": "TAYLAN",
+        "number": 4
+      },
+      {
+        "answer": "BERKAN",
+        "number": 22
+      },
+      {
+        "answer": "BABEL",
+        "number": 8
+      },
+      {
+        "answer": "CİCALDAU",
+        "number": 33
+      },
+      {
+        "answer": "FEGHOULİ",
+        "number": 89
+      },
+      {
+        "answer": "MOHAMED",
+        "number": 11
+      }
+    ],
+    "difficulty": "zor"
+  },
+
+  {
+    "id": 37,
+    "game": "kadro-bul",
+    "activeDate": "2026-12-07",
+    "season": "2014–2015",
+    "homeTeam": "Beşiktaş",
+    "awayTeam": "Liverpool",
+    "homeScore": 1,
+    "awayScore": 0,
+    "matchDate": "26.02.2015",
+    "league": "Avrupa Ligi",
+    "targetTeam": "Liverpool",
+    "teamColor": "#C8102E",
+    "formation": [
+      1,
+      4,
+      4,
+      2
+    ],
+    "players": [
+      {
+        "answer": "MİGNOLET",
+        "number": 22
+      },
+      {
+        "answer": "MORENO",
+        "number": 18
+      },
+      {
+        "answer": "LOVREN",
+        "number": 6
+      },
+      {
+        "answer": "SKRTEL",
+        "number": 37
+      },
+      {
+        "answer": "TOURE",
+        "number": 4
+      },
+      {
+        "answer": "STERLİNG",
+        "number": 31
+      },
+      {
+        "answer": "EMRE CAN",
+        "number": 23
+      },
+      {
+        "answer": "ALLEN",
+        "number": 24
+      },
+      {
+        "answer": "IBE",
+        "number": 33
+      },
+      {
+        "answer": "BALOTELLI",
+        "number": 45
+      },
+      {
+        "answer": "STURRIDGE",
+        "number": 15
+      }
+    ],
+    "difficulty": "zor"
   }
 ]
