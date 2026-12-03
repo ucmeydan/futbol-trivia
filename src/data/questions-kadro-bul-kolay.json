@@ -2032,6 +2032,7 @@
     "league": "Türkiye Kupası Finali",
     "targetTeam": "Fenerbahçe",
     "teamColor": "#FFDD00",
+    "teamColorSecondary": "#1A2F6B",
     "formation": [
       1,
       4,
@@ -2304,7 +2305,6 @@
     "league": "Süper Lig",
     "targetTeam": "Fenerbahçe",
     "teamColor": "#FFDD00",
-    "teamColorSecondary": "#1A2F6B",
     "formation": [
       1,
       4,
