@@ -2114,36 +2114,36 @@
         "number": 1
       },
       {
-        "answer": "DANİ ALVES",
-        "number": 4
-      },
-      {
-        "answer": "ESCUDE",
-        "number": 14
+        "answer": "ADRİANO",
+        "number": 6
       },
       {
         "answer": "DRAGUTİNOVİC",
         "number": 3
       },
       {
-        "answer": "ADRİANO",
-        "number": 6
+        "answer": "ESCUDE",
+        "number": 14
       },
       {
-        "answer": "NAVAS",
-        "number": 7
+        "answer": "DANİ ALVES",
+        "number": 4
       },
       {
-        "answer": "KEİTA",
-        "number": 21
+        "answer": "DUDA",
+        "number": 5
       },
       {
         "answer": "POULSEN",
         "number": 8
       },
       {
-        "answer": "DUDA",
-        "number": 5
+        "answer": "KEİTA",
+        "number": 21
+      },
+      {
+        "answer": "NAVAS",
+        "number": 7
       },
       {
         "answer": "KANOUTE",
@@ -2182,20 +2182,20 @@
         "number": 29
       },
       {
-        "answer": "RAFAEL",
-        "number": 21
-      },
-      {
-        "answer": "SMALLİNG",
-        "number": 12
+        "answer": "EVRA",
+        "number": 3
       },
       {
         "answer": "VİDİC",
         "number": 15
       },
       {
-        "answer": "EVRA",
-        "number": 3
+        "answer": "SMALLİNG",
+        "number": 12
+      },
+      {
+        "answer": "RAFAEL",
+        "number": 21
       },
       {
         "answer": "CARRİCK",
@@ -2224,7 +2224,6 @@
     ],
     "difficulty": "zor"
   },
-  
   {
     "id": 34,
     "game": "kadro-bul",
@@ -2293,7 +2292,6 @@
     ],
     "difficulty": "zor"
   },
-
   {
     "id": 37,
     "game": "kadro-bul",

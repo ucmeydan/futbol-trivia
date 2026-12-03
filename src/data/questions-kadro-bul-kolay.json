@@ -2113,20 +2113,20 @@
         "number": 1
       },
       {
-        "answer": "IVANOVIC",
-        "number": 2
-      },
-      {
-        "answer": "TERRY",
-        "number": 26
+        "answer": "AZPILICUETA",
+        "number": 28
       },
       {
         "answer": "CAHILL",
         "number": 24
       },
       {
-        "answer": "AZPILICUETA",
-        "number": 28
+        "answer": "TERRY",
+        "number": 26
+      },
+      {
+        "answer": "IVANOVIC",
+        "number": 2
       },
       {
         "answer": "LAMPARD",
@@ -2137,16 +2137,16 @@
         "number": 7
       },
       {
-        "answer": "WILLIAN",
-        "number": 22
+        "answer": "HAZARD",
+        "number": 17
       },
       {
         "answer": "OSCAR",
         "number": 11
       },
       {
-        "answer": "HAZARD",
-        "number": 17
+        "answer": "WILLIAN",
+        "number": 22
       },
       {
         "answer": "ETO'O",
@@ -2181,20 +2181,20 @@
         "number": 1
       },
       {
-        "answer": "GÖKHAN",
-        "number": 7
-      },
-      {
-        "answer": "MEHMET",
-        "number": 15
+        "answer": "CANER",
+        "number": 18
       },
       {
         "answer": "HAKAN",
         "number": 3
       },
       {
-        "answer": "CANER",
-        "number": 18
+        "answer": "MEHMET",
+        "number": 15
+      },
+      {
+        "answer": "GÖKHAN",
+        "number": 7
       },
       {
         "answer": "SELÇUK",
@@ -2223,8 +2223,7 @@
     ],
     "difficulty": "kolay"
   },
-
-   {
+  {
     "id": 34,
     "game": "kadro-bul",
     "activeDate": "2026-12-04",
@@ -2318,20 +2317,20 @@
         "number": 1
       },
       {
-        "answer": "OPARE",
-        "number": 44
-      },
-      {
-        "answer": "FRANCO",
-        "number": 19
+        "answer": "SERDAR",
+        "number": 2
       },
       {
         "answer": "NECİP",
         "number": 20
       },
       {
-        "answer": "SERDAR",
-        "number": 2
+        "answer": "FRANCO",
+        "number": 19
+      },
+      {
+        "answer": "OPARE",
+        "number": 44
       },
       {
         "answer": "HUTCHİNSON",
@@ -2360,5 +2359,4 @@
     ],
     "difficulty": "kolay"
   }
- 
 ]
