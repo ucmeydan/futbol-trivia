@@ -12,6 +12,7 @@
     "matchDate": "29.11.2023",
     "targetTeam": "Galatasaray",
     "teamColor": "#F7A014",
+    "teamColorSecondary": "#FDB913",
     "formation": [
       1,
       4,
@@ -213,6 +214,7 @@
     "matchDate": "07.03.2024",
     "targetTeam": "Fenerbahçe",
     "teamColor": "#FFDD00",
+    "teamColorSecondary": "#1A2F6B",
     "formation": [
       1,
       4,
@@ -413,6 +415,7 @@
     "matchDate": "19.09.2007",
     "targetTeam": "Fenerbahçe",
     "teamColor": "#FFDD00",
+    "teamColorSecondary": "#1A2F6B",
     "formation": [
       1,
       4,
@@ -614,6 +617,7 @@
     "matchDate": "22.05.2026",
     "targetTeam": "Trabzonspor",
     "teamColor": "#8B1C2E",
+    "teamColorSecondary": "#1565C0",
     "formation": [
       1,
       4,
@@ -680,6 +684,7 @@
     "matchDate": "09.04.2013",
     "targetTeam": "Galatasaray",
     "teamColor": "#E8211B",
+    "teamColorSecondary": "#FDB913",
     "formation": [
       1,
       4,
@@ -881,6 +886,7 @@
     "matchDate": "25.04.2013",
     "targetTeam": "Fenerbahçe",
     "teamColor": "#FFED00",
+    "teamColorSecondary": "#1A2F6B",
     "formation": [
       1,
       4,
@@ -1014,6 +1020,7 @@
     "matchDate": "19.05.2019",
     "targetTeam": "Galatasaray",
     "teamColor": "#E30A17",
+    "teamColorSecondary": "#FDB913",
     "formation": [
       1,
       4,
@@ -1285,6 +1292,7 @@
     "matchDate": "24.10.2024",
     "targetTeam": "Fenerbahçe",
     "teamColor": "#FFED00",
+    "teamColorSecondary": "#1A2F6B",
     "formation": [
       1,
       4,
@@ -1419,6 +1427,7 @@
     "matchDate": "23.01.2022",
     "targetTeam": "Trabzonspor",
     "teamColor": "#7B1E34",
+    "teamColorSecondary": "#1565C0",
     "formation": [
       1,
       4,
@@ -1487,6 +1496,7 @@
     "matchDate": "16.09.2023",
     "targetTeam": "Galatasaray",
     "teamColor": "#E8192C",
+    "teamColorSecondary": "#FDB913",
     "formation": [
       1,
       4,
@@ -1692,6 +1702,7 @@
     "league": "Şampiyonlar Ligi Elemeleri",
     "targetTeam": "Fenerbahçe",
     "teamColor": "#FFDD00",
+    "teamColorSecondary": "#1A2F6B",
     "formation": [
       1,
       4,
@@ -1760,6 +1771,7 @@
     "league": "Şampiyonlar Ligi Elemeleri",
     "targetTeam": "Fenerbahçe",
     "teamColor": "#FFDD00",
+    "teamColorSecondary": "#1A2F6B",
     "formation": [
       1,
       4,
@@ -1896,6 +1908,7 @@
     "league": "Avrupa Süper Kupası",
     "targetTeam": "Galatasaray",
     "teamColor": "#E8192C",
+    "teamColorSecondary": "#FDB913",
     "formation": [
       1,
       4,
@@ -2237,6 +2250,7 @@
     "league": "Süper Lig",
     "targetTeam": "Galatasaray",
     "teamColor": "#C8102E",
+    "teamColorSecondary": "#FDB913",
     "formation": [
       1,
       4,
@@ -2305,6 +2319,7 @@
     "league": "Süper Lig",
     "targetTeam": "Fenerbahçe",
     "teamColor": "#FFDD00",
+    "teamColorSecondary": "#1A2F6B",
     "formation": [
       1,
       4,
