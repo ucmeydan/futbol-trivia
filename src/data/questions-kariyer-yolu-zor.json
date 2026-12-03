@@ -9085,5 +9085,86 @@
       }
     ],
     "difficulty": "zor"
+  },
+  {
+    "id": 220,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-12-05",
+    "correctPlayer": "Tunay Torun",
+    "career": [
+      {
+        "season": "2006–2007",
+        "team": "Hamburger SV U19",
+        "apps": "27",
+        "goals": "12"
+      },
+      {
+        "season": "2007–2008",
+        "team": "Hamburger SV II",
+        "apps": "47",
+        "goals": "15"
+      },
+      {
+        "season": "2008–2011",
+        "team": "Hamburger SV",
+        "apps": "39",
+        "goals": "2"
+      },
+      {
+        "season": "2011–2012",
+        "team": "Hertha Berlin",
+        "apps": "23",
+        "goals": "4"
+      },
+      {
+        "season": "2012–2014",
+        "team": "VfB Stuttgart",
+        "apps": "17",
+        "goals": "1"
+      },
+      {
+        "season": "2014–2017",
+        "team": "Kasımpaşa",
+        "apps": "90",
+        "goals": "10"
+      },
+      {
+        "season": "2017–2018",
+        "team": "Başakşehir",
+        "apps": "7",
+        "goals": "0"
+      },
+      {
+        "season": "2018–2019",
+        "team": "Bursaspor",
+        "apps": "26",
+        "goals": "0"
+      },
+      {
+        "season": "2019–2020",
+        "team": "Başakşehir",
+        "apps": "4",
+        "goals": "0"
+      },
+      {
+        "season": "2020–2021",
+        "team": "Çaykur Rizespor",
+        "apps": "28",
+        "goals": "6"
+      },
+      {
+        "season": "2021–2022",
+        "team": "Fatih Karagümrük",
+        "apps": "14",
+        "goals": "0"
+      },
+      {
+        "season": "2022–2023",
+        "team": "Kasımpaşa",
+        "apps": "38",
+        "goals": "3"
+      }
+    ],
+    "difficulty": "zor"
   }
 ]
