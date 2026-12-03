@@ -2367,6 +2367,75 @@
     ],
     "difficulty": "zor"
   },
+
+  {
+    "id": 36,
+    "game": "kadro-bul",
+    "activeDate": "2026-12-06",
+    "season": "2003/04",
+    "homeTeam": "Beşiktaş",
+    "awayTeam": "Samsunspor",
+    "homeScore": 0,
+    "awayScore": 4,
+    "penaltyNote": "Hükmen",
+    "matchDate": "25.01.2004",
+    "league": "Süper Lig",
+    "targetTeam": "Beşiktaş",
+    "teamColor": "#1a1a1a",
+    "formation": [
+      1,
+      3,
+      5,
+      2
+    ],
+    "players": [
+      {
+        "answer": "CÓRDOBA",
+        "number": 1
+      },
+      {
+        "answer": "TAYFUR",
+        "number": 3
+      },
+      {
+        "answer": "ZAGO",
+        "number": 30
+      },
+      {
+        "answer": "AHMET",
+        "number": 4
+      },
+      {
+        "answer": "İBRAHİM",
+        "number": 19
+      },
+      {
+        "answer": "YASİN",
+        "number": 6
+      },
+      {
+        "answer": "TÜMER",
+        "number": 67
+      },
+      {
+        "answer": "GİUNTİ",
+        "number": 20
+      },
+      {
+        "answer": "DABROWSKİ",
+        "number": 17
+      },
+      {
+        "answer": "İLHAN",
+        "number": 26
+      },
+      {
+        "answer": "PANCU",
+        "number": 9
+      }
+    ],
+    "difficulty": "zor"
+  },
   {
     "id": 37,
     "game": "kadro-bul",
@@ -2433,73 +2502,6 @@
       }
     ],
     "difficulty": "zor"
-  },
-  {
-    "id": 36,
-    "game": "kadro-bul",
-    "activeDate": "2026-12-06",
-    "season": "2003/04",
-    "homeTeam": "Beşiktaş",
-    "awayTeam": "Samsunspor",
-    "homeScore": 0,
-    "awayScore": 4,
-    "penaltyNote": "Hükmen",
-    "matchDate": "25.01.2004",
-    "league": "Süper Lig",
-    "targetTeam": "Beşiktaş",
-    "teamColor": "#1a1a1a",
-    "formation": [
-      1,
-      3,
-      5,
-      2
-    ],
-    "players": [
-      {
-        "answer": "CÓRDOBA",
-        "number": 1
-      },
-      {
-        "answer": "TAYFUR",
-        "number": 3
-      },
-      {
-        "answer": "ZAGO",
-        "number": 30
-      },
-      {
-        "answer": "HÜSEYİN",
-        "number": 4
-      },
-      {
-        "answer": "SERDAR",
-        "number": 19
-      },
-      {
-        "answer": "TOLGA",
-        "number": 6
-      },
-      {
-        "answer": "METİN",
-        "number": 67
-      },
-      {
-        "answer": "GİUNTİ",
-        "number": 20
-      },
-      {
-        "answer": "DABROWSKİ",
-        "number": 17
-      },
-      {
-        "answer": "İLHAN",
-        "number": 26
-      },
-      {
-        "answer": "PANCU",
-        "number": 9
-      }
-    ],
-    "difficulty": "zor"
   }
+  
 ]
