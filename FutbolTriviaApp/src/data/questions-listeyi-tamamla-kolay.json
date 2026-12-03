@@ -3054,5 +3054,928 @@
       "Başakşehir"
     ],
     "difficulty": "kolay"
+  },
+  {
+    "id": 164,
+    "game": "listeyi-tamamla",
+    "title": "Şampiyonlar Ligi final maçında forma giyen Türk futbolcular?",
+    "type": "player",
+    "activeDate": "2026-10-11",
+    "targets": [
+      "Yıldıray Baştürk",
+      "Hamit Altıntop",
+      "Nuri Şahin",
+      "Hakan Çalhanoğlu"
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 165,
+    "game": "listeyi-tamamla",
+    "title": "Cengiz Ünder'in Türkiye kariyerinde forma giydiği takımlar?",
+    "type": "team-tr",
+    "activeDate": "2026-10-12",
+    "targets": [
+      "Çorum FK",
+      "Başakşehir",
+      "Fenerbahçe",
+      "Beşiktaş",
+      "Altınordu"
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 166,
+    "game": "listeyi-tamamla",
+    "title": "Aykut Kocaman'ın teknik direktörlük kariyerinde çalıştırdığı takımlar?",
+    "type": "team-tr",
+    "activeDate": "2026-10-13",
+    "targets": [
+      "İstanbulspor",
+      "Malatyaspor",
+      "Konyaspor",
+      "Ankaraspor",
+      "Başakşehir",
+      "Fenerbahçe"
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 167,
+    "game": "listeyi-tamamla",
+    "title": "Fenerbahçe'nin mevcut kadrosundaki Süper Lig'de oynayabilen yabancı futbolcular?",
+    "type": "player",
+    "activeDate": "2026-10-14",
+    "targets": [
+      "Ederson",
+      "Nathan Ake",
+      "Kojo Oppong",
+      "Milan Skriniar",
+      "Nelson Semedo",
+      "Archie Brown",
+      "N'Golo Kante",
+      "Matteo Guendouzi",
+      "Marco Asensio",
+      "Dorgeles Nene",
+      "Mason Greenwood",
+      "Vedat Muriqi",
+      "Romelu Lukaku",
+      "Ognjen Mimovic"
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 168,
+    "game": "listeyi-tamamla",
+    "title": "Türkiye A Milli futbol takımının Avrupa şampiyonaları ve Dünya kupalarında mağlup ettiği ülkeler?",
+    "type": "country",
+    "activeDate": "2026-10-15",
+    "targets": [
+      "Çin",
+      "Japonya",
+      "Senegal",
+      "Güney Kore",
+      "Çekya",
+      "Gürcistan",
+      "Avusturya",
+      "İsviçre",
+      "Hırvatistan",
+      "Belçika",
+      "Amerika Birleşik Devletleri"
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 169,
+    "game": "listeyi-tamamla",
+    "title": "Bu sezon Süper Lig'de 5 ve üzeri sayıda gol atan oyuncular?",
+    "type": "player",
+    "activeDate": "2026-10-16",
+    "targets": [
+      "Victor Osimhen",
+      "Gift Orban",
+      "Mohamed Salah",
+      "Dusan Vlahovic",
+      "Vedat Muriqi",
+      "Eldor Shomurodov",
+      "Juan"
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 170,
+    "game": "listeyi-tamamla",
+    "title": "Edin Dzeko'nun futbolculuk kariyerinde 50'den fazla maça çıktığı kulüpler?",
+    "type": "team-all",
+    "activeDate": "2026-10-17",
+    "targets": [
+      "Wolfsburg",
+      "Manchester City",
+      "Roma",
+      "Inter",
+      "Fenerbahçe"
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 171,
+    "game": "listeyi-tamamla",
+    "title": "Wesley Sneijder'in futbolculuk kariyerinde 50'den fazla maça çıktığı kulüpler?",
+    "type": "team-all",
+    "activeDate": "2026-10-18",
+    "targets": [
+      "Galatasaray",
+      "Ajax",
+      "Real Madrid",
+      "Inter"
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 172,
+    "game": "listeyi-tamamla",
+    "title": "3 büyük takımın herhangi birinde en az 80 maça çıkmış Hollandalı futbolcular?",
+    "type": "player",
+    "activeDate": "2026-10-19",
+    "targets": [
+      "Wesley Sneijder",
+      "Ryan Babel",
+      "Jayden Oosterwolde",
+      "Dirk Kuyt",
+      "Robin van Persie",
+      "Jeremain Lens"
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 173,
+    "game": "listeyi-tamamla",
+    "title": "Kariyerinde Beşiktaş forması giymiş Kuzey Amerikalı futbolcular?",
+    "type": "player",
+    "activeDate": "2026-10-20",
+    "targets": [
+      "Atiba Hutchinson",
+      "Cyle Larin",
+      "Jermaine Jones",
+      "Tyler Boyd",
+      "Amir Murillo"
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 174,
+    "game": "listeyi-tamamla",
+    "title": "Fenerbahçe forması giymiş İspanyol futbolcular?",
+    "type": "player",
+    "activeDate": "2026-10-21",
+    "targets": [
+      "Roberto Soldado",
+      "Daniel Guiza",
+      "Josico",
+      "Marco Asensio"
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 175,
+    "game": "listeyi-tamamla",
+    "title": "Süper Lig'de mevcut piyasa değeri 10M€ ve üzerinde olan santrforlar?",
+    "type": "player",
+    "activeDate": "2026-10-22",
+    "targets": [
+      "Victor Osimhen",
+      "Dusan Vlahovic",
+      "Franculino Dju",
+      "Hyeon Gyu Oh",
+      "Juan",
+      "Deniz Gül"
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 176,
+    "game": "listeyi-tamamla",
+    "title": "Bu sezon Şampiyonlar Ligi lig aşamasında ilk 3 maçında yenilgi almayan takımlar?",
+    "type": "team-all",
+    "activeDate": "2026-10-23",
+    "targets": [
+      "PSG",
+      "Aston Villa",
+      "Liverpool",
+      "Real Madrid",
+      "Real Betis",
+      "Stuttgart",
+      "Arsenal",
+      "Bayern Münih"
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 176,
+    "game": "listeyi-tamamla",
+    "title": "Bu sezon Avrupa Ligi lig aşamasında ilk 3 maçında yenilgi almayan takımlar?",
+    "type": "team-all",
+    "activeDate": "2026-10-24",
+    "targets": [
+      "Bournemouth",
+      "Beşiktaş",
+      "Ferencvaros",
+      "Benfica",
+      "Bayer Leverkusen",
+      "Olympiakos",
+      "Union SG",
+      "Juventus",
+      "Sunderland",
+      "Rennes"
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 177,
+    "game": "listeyi-tamamla",
+    "title": "Milli takımımızın Euro 2008 Avrupa Şampiyonasında karşılaştığı ülkeler?",
+    "type": "country",
+    "activeDate": "2026-10-25",
+    "targets": [
+      "Portekiz",
+      "Çekya",
+      "İsviçre",
+      "Hırvatistan",
+      "Almanya"
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 178,
+    "game": "listeyi-tamamla",
+    "title": "Bu sezon Süper Lig'de mücadele eden ve logosunda kırmızı renk bulunan takımlar?",
+    "type": "team-tr",
+    "activeDate": "2026-10-26",
+    "targets": [
+      "Galatasaray",
+      "Fenerbahçe",
+      "Beşiktaş",
+      "Göztepe",
+      "Çorum FK",
+      "Rizespor",
+      "Kasımpaşa",
+      "Samsunspor",
+      "Amed SK",
+      "Gaziantep FK",
+      "Gençlerbirliği",
+      "Eyüpspor"
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 179,
+    "game": "listeyi-tamamla",
+    "title": "2026/27 sezonunda en az bir takımla Süper Lig'de temsil edilen şehirler?",
+    "type": "city",
+    "activeDate": "2026-10-27",
+    "targets": [
+      "İstanbul",
+      "Ankara",
+      "Rize",
+      "Samsun",
+      "Trabzon",
+      "Konya",
+      "Antalya",
+      "İzmir",
+      "Kocaeli",
+      "Gaziantep",
+      "Erzurum",
+      "Diyarbakır",
+      "Çorum"
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 180,
+    "game": "listeyi-tamamla",
+    "title": "Mevcut Süper Lig takımları arasında stadyumu 30.000 ve üzeri kapasitede olan kulüpler?",
+    "type": "team-tr",
+    "activeDate": "2026-10-28",
+    "targets": [
+      "Fenerbahçe",
+      "Galatasaray",
+      "Trabzonspor",
+      "Beşiktaş",
+      "Konyaspor",
+      "Kocaelispor",
+      "Samsunspor",
+      "Amed SK",
+      "Gaziantep FK"
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 181,
+    "game": "listeyi-tamamla",
+    "title": "Bu sezon Şampiyonlar Ligi lig aşamasında mücadele eden İngiliz ve İspanyol takımlar?",
+    "type": "team-eu",
+    "activeDate": "2026-10-29",
+    "targets": [
+      "Arsenal",
+      "Liverpool",
+      "Manchester City",
+      "Manchester United",
+      "Aston Villa",
+      "Barcelona",
+      "Real Madrid",
+      "Villarreal",
+      "Atletico Madrid",
+      "Real Betis"
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 182,
+    "game": "listeyi-tamamla",
+    "title": "Beşiktaş'ın 2026-27 sezonu yaz transfer döneminde kadrosuna kattığı yabancı oyuncular?",
+    "type": "player",
+    "activeDate": "2026-10-30",
+    "targets": [
+      "Dusan Vlahovic",
+      "Leandro Trossard",
+      "Ernest Poku",
+      "Fabio Miretti",
+      "Kassoum Ouattara",
+      "Alexander Nübel"
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 183,
+    "game": "listeyi-tamamla",
+    "title": "Bu sezon Süper Lig'de mücadele eden ve logosunda yeşil renk bulunan takımlar?",
+    "type": "team-tr",
+    "activeDate": "2026-10-31",
+    "targets": [
+      "Fenerbahçe",
+      "Rizespor",
+      "Konyaspor",
+      "Alanyaspor",
+      "Amed SK",
+      "Kocaelispor"
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 184,
+    "game": "listeyi-tamamla",
+    "title": "Süper Lig'de güncel piyasa değeri 10M€ ve üzerinde olan Türk futbolcular?",
+    "type": "player",
+    "activeDate": "2026-11-01",
+    "targets": [
+      "Barış Alper Yılmaz",
+      "Orkun Kökçü",
+      "Yunus Akgün",
+      "Kerem Aktürkoğlu",
+      "Aral Şimşir",
+      "İsmail Yüksek",
+      "Deniz Gül",
+      "Uğurcan Çakır"
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 185,
+    "game": "listeyi-tamamla",
+    "title": "Avrupa kupaları tarihinde grup aşamasında mücadele eden Türk takımları? (Şampiyonlar Ligi, Avrupa Ligi ve Konferans Ligi)",
+    "type": "team-tr",
+    "activeDate": "2026-11-02",
+    "targets": [
+      "Galatasaray",
+      "Fenerbahçe",
+      "Beşiktaş",
+      "Trabzonspor",
+      "Başakşehir",
+      "Bursaspor",
+      "Samsunspor",
+      "Konyaspor",
+      "Sivasspor",
+      "Osmanlıspor",
+      "Akhisar Belediyespor"
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 186,
+    "game": "listeyi-tamamla",
+    "title": "Tarihinde en az bir sezon Süper Lig'de mücadele etmiş Karadeniz takımları?",
+    "type": "team-tr",
+    "activeDate": "2026-11-03",
+    "targets": [
+      "Akçaabat Sebatspor",
+      "Giresunspor",
+      "Karabükspor",
+      "Orduspor",
+      "Zonguldakspor",
+      "Boluspor",
+      "Rizespor",
+      "Samsunspor",
+      "Trabzonspor",
+      "Çorum FK"
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 187,
+    "game": "listeyi-tamamla",
+    "title": "Son 10 sezonun tamamında Süper Lig'de yer alan takımlar?",
+    "type": "team-tr",
+    "activeDate": "2026-11-04",
+    "targets": [
+      "Beşiktaş",
+      "Fenerbahçe",
+      "Galatasaray",
+      "Trabzonspor",
+      "Başakşehir",
+      "Konyaspor",
+      "Alanyaspor",
+      "Kasımpaşa"
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 188,
+    "game": "listeyi-tamamla",
+    "title": "Bu sezon Süper Lig'de mücadele eden ve logosunda mavi renk bulunan takımlar?",
+    "type": "team-tr",
+    "activeDate": "2026-11-05",
+    "targets": [
+      "Fenerbahçe",
+      "Trabzonspor",
+      "Başakşehir",
+      "Rizespor",
+      "Kasımpaşa",
+      "Kocaelispor",
+      "Erzurumspor"
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 189,
+    "game": "listeyi-tamamla",
+    "title": "Galatasaray'ın son 4 Süper Lig şampiyonluğunun tamamında kadroda yer alan futbolcular?",
+    "type": "player",
+    "activeDate": "2026-11-06",
+    "targets": [
+      "Abdülkerim Bardakcı",
+      "Barış Alper Yılmaz",
+      "Lucas Torreira",
+      "Kaan Ayhan",
+      "Mauro Icardi"
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 190,
+    "game": "listeyi-tamamla",
+    "title": "Kariyerinde hem Trabzonspor hem de Liverpool forması giymiş futbolcular?",
+    "type": "player",
+    "activeDate": "2026-11-07",
+    "targets": [
+      "Daniel Sturridge",
+      "Fabinho",
+      "Mohamed Salah",
+      "Rigobert Song",
+      "Lazar Markovic"
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 191,
+    "game": "listeyi-tamamla",
+    "title": "Trabzonspor formasıyla 150'den fazla maça çıkan yabancı futbolcular?",
+    "type": "player",
+    "activeDate": "2026-11-10",
+    "targets": [
+      "Ibrahim Yattara",
+      "Anthony Nwakaeme",
+      "Gustavo Colman",
+      "Alanzinho"
+    ],
+    "difficulty": "kolay"
+  },
+
+  {
+    "id": 192,
+    "game": "listeyi-tamamla",
+    "title": "Burak Yılmaz'ın Süper Lig kariyerinde formasını giydiği takımlar?",
+    "type": "player",
+    "activeDate": "2026-11-11",
+    "targets": [
+     "Beşiktaş",
+     "Fenerbahçe",
+     "Galatasaray",
+     "Trabzonspor",
+     "Manisaspor",
+     "Eskişehirspor"
+    ],
+    "difficulty": "kolay"
+  },
+
+   {
+    "id": 193,
+    "game": "listeyi-tamamla",
+    "title": "Okan Buruk'un Süper Lig'de teknik direktör olarak görev aldığı takımlar?",
+    "type": "team-tr",
+    "activeDate": "2026-11-12",
+    "targets": [
+     "Galatasaray",
+     "Başakşehir",
+     "Elazığspor",
+     "Akhisar Belediyespor",
+     "Gaziantepspor",
+     "Rizespor",
+     "Sivasspor"
+    ],
+    "difficulty": "kolay"
+  },
+
+   {
+    "id": 194,
+    "game": "listeyi-tamamla",
+    "title": "21.yüzyılda Süper Lig'de şampiyonluk yaşamış yabancı teknik direktörler?",
+    "type": "td",
+    "activeDate": "2026-11-13",
+    "targets": [
+     "Christoph Daum",
+     "Mircea Lucescu",
+     "Eric Gerets",
+     "Zico"
+    ],
+    "difficulty": "kolay"
+  },
+
+  {
+    "id": 195,
+    "game": "listeyi-tamamla",
+    "title": "Şampiyonlar Ligi (Şampiyon Kulüpler Kupası dahil) tarihinde 100 ve üzeri sayıda maç kazanan takımlar?",
+    "type": "team-all",
+    "activeDate": "2026-11-15",
+    "targets": [
+      "Real Madrid",
+      "Bayern Münih",
+      "Barcelona",
+      "Juventus",
+      "Manchester United",
+      "Liverpool",
+      "Benfica",
+      "Milan",
+      "Porto",
+      "Arsenal",
+      "Inter",
+      "Ajax",
+      "Dinamo Kiev",
+      "Chelsea",
+      "Celtic",
+      "PSG",
+      "Dortmund"
+    ],
+    "difficulty": "kolay"
+  },
+
+  {
+    "id": 196,
+    "game": "listeyi-tamamla",
+    "title": "2026 Dünya Kupası'nda yer alan Avrupa ülkeleri? ",
+    "type": "country",
+    "activeDate": "2026-11-16",
+    "targets": [
+      "İspanya",
+      "İngiltere",
+      "Almanya",
+      "Fransa",
+      "Portekiz",
+      "Belçika",
+      "Hollanda",
+      "Türkiye",
+      "Hırvatistan",
+      "Çekya",
+      "İsviçre",
+      "İsveç",
+      "Norveç",
+      "İskoçya",
+      "Bosna Hersek",
+      "Avusturya"
+    ],
+    "difficulty": "kolay"
+  },
+
+  {
+    "id": 197,
+    "game": "listeyi-tamamla",
+    "title": "Bu sezon Avrupa kupalarında mücadele eden İtalyan takımları? (Ön elemeler dahil)",
+    "type": "team-eu",
+    "activeDate": "2026-11-17",
+    "targets": [
+      "Inter",
+      "Napoli",
+      "Como",
+      "Roma",
+      "Milan",
+      "Juventus",
+      "Atalanta"
+    ],
+    "difficulty": "kolay"
+  },
+
+   {
+    "id": 198,
+    "game": "listeyi-tamamla",
+    "title": "Bu sezon Galatasaray'ın oynadığı 15 resmi maçın tamamında süre alan futbolcular?",
+    "type": "player",
+    "activeDate": "2026-11-18",
+    "targets": [
+      "Davinson Sanchez",
+      "Yunus Akgün",
+      "Leroy Sane",
+      "Gabriel Sara",
+      "Eren Elmalı"
+    ],
+    "difficulty": "kolay"
+  },
+
+  {
+    "id": 199,
+    "game": "listeyi-tamamla",
+    "title": "Fenerbahçe'nin bu sezon oynadığı tüm Süper Lig maçlarında süre alan futbolcular?",
+    "type": "player",
+    "activeDate": "2026-11-19",
+    "targets": [
+      "Milan Skriniar",
+      "N'golo Kante",
+      "Nelson Semedo",
+      "Vedat Muriqi",
+      "Matteo Guendouzi",
+      "Oğuz Aydın"
+    ],
+    "difficulty": "kolay"
+  },
+
+  {
+    "id": 200,
+    "game": "listeyi-tamamla",
+    "title": "3 büyük takımın mevcut kadrolarında yer alan Afrikalı futbolcular?",
+    "type": "player",
+    "activeDate": "2026-11-20",
+    "targets": [
+      "Ismael Jakobs",
+      "Wilfried Singo",
+      "Mario Lemina",
+      "Renato Nhaga",
+      "Victor Osimhen",
+      "Kojo Peprah Oppong",
+      "Dorgeles Nene",
+      "Kassoum Ouattara",
+      "Emmanuel Agbadou",
+      "Junior Olaitan",
+      "Wilfred Ndidi"
+    ],
+    "difficulty": "kolay"
+  },
+
+  {
+    "id": 201,
+    "game": "listeyi-tamamla",
+    "title": "Bu sezon Avrupa kupalarında mücadele eden İspanyol takımları? (Ön elemeler dahil)",
+    "type": "team-eu",
+    "activeDate": "2026-11-21",
+    "targets": [
+      "Real Madrid",
+      "Atletico Madrid",
+      "Barcelona",
+      "Real Betis",
+      "Real Sociedad",
+      "Celta Vigo",
+      "Villarreal",
+      "Getafe"
+    ],
+    "difficulty": "kolay"
+  },
+
+  {
+    "id": 202,
+    "game": "listeyi-tamamla",
+    "title": "Bu sezon Süper Lig'de mücadele eden ve logosunda siyah renk bulunan takımlar?",
+    "type": "team-tr",
+    "activeDate": "2026-11-22",
+    "targets": [
+      "Beşiktaş",
+      "Çorum FK",
+      "Samsunspor",
+      "Alanyaspor",
+      "Kocaelispor",
+      "Konyaspor",
+      "Gaziantep FK",
+      "Gençlerbirliği",
+      "Erzurumspor"
+    ],
+    "difficulty": "kolay"
+  },
+
+   {
+    "id": 203,
+    "game": "listeyi-tamamla",
+    "title": "Süper Lig'in son 10 sezonunda, bir sezonda 25 ve üzeri sayıda gol atan oyuncular?",
+    "type": "player",
+    "activeDate": "2026-11-23",
+    "targets": [
+     "Victor Osimhen",
+     "Mauro Icardi",
+     "Enner Valencia",
+     "Mbaye Diagne",
+     "Bafetimbi Gomis"
+    ],
+    "difficulty": "kolay"
+  },
+
+  {
+    "id": 204,
+    "game": "listeyi-tamamla",
+    "title": "Galatasaray'ın Avrupa kupalarında karşılaştığı İngiliz takımları?",
+    "type": "team-eu",
+    "activeDate": "2026-11-24",
+    "targets": [
+     "Liverpool",
+     "Manchester United",
+     "Arsenal",
+     "Tottenham",
+     "Chelsea",
+     "Manchester City",
+     "Leeds United",
+     "West Brom"
+
+    ],
+    "difficulty": "kolay"
+  },
+
+  {
+    "id": 205,
+    "game": "listeyi-tamamla",
+    "title": "Bu sezon resmi maçlarda Galatasaray formasıyla gol atan oyuncular?",
+    "type": "player",
+    "activeDate": "2026-11-25",
+    "targets": [
+     "Victor Osimhen",
+     "Aleksey Batrakov",
+     "Yunus Akgün",
+     "Barış Alper Yılmaz",
+     "Gabriel Sara",
+     "Lucas Torreira",
+     "Abdülkerim Bardakcı",
+     "Rafael Leao",
+     "Davinson Sanchez",
+     "Roland Sallai",
+     "Mario Lemina",
+     "Deniz Gül"
+
+    ],
+    "difficulty": "kolay"
+  },
+
+  {
+    "id": 206,
+    "game": "listeyi-tamamla",
+    "title": "Kariyerinde Milan ya da Juventus'ta oynamış Türk futbolcular?",
+    "type": "player",
+    "activeDate": "2026-11-26",
+    "targets": [
+      "Kenan Yıldız",
+      "Merih Demiral",
+      "Zeki Çelik",
+      "Hakan Çalhanoğlu",
+      "Ümit Davala"
+    ],
+    "difficulty": "kolay"
+  },
+
+  {
+    "id": 207,
+    "game": "listeyi-tamamla",
+    "title": "Bu sezon Şampiyonlar Ligi lig aşamasında en az iki takımla temsil edilen ülkeler?",
+    "type": "country",
+    "activeDate": "2026-11-27",
+    "targets": [
+      "İngiltere",
+      "Almanya",
+      "İtalya",
+      "Fransa",
+      "İspanya",
+      "Portekiz",
+      "Türkiye",
+      "Hollanda"
+
+    ],
+    "difficulty": "kolay"
+  },
+
+   {
+    "id": 210,
+    "game": "listeyi-tamamla",
+    "title": "Burak Yılmaz'ın kariyerinde kalesine 10 ve üzeri sayıda gol attığı takımlar?",
+    "type": "team-tr",
+    "activeDate": "2026-11-30",
+    "targets": [
+      "Sivasspor",
+      "Kayserispor",
+      "Konyaspor",
+      "Bursaspor",
+      "Antalyaspor",
+      "Başakşehir",
+      "Gaziantepspor",
+      "Kasımpaşa",
+      "Akhisar Belediyespor"
+
+    ],
+    "difficulty": "kolay"
+  },
+
+  {
+    "id": 211,
+    "game": "listeyi-tamamla",
+    "title": "Bu sezon Süper Lig'in ilk 13 haftasında çift haneli gol katkısı (Gol + asist) yapan futbolcular?",
+    "type": "player",
+    "activeDate": "2026-12-01",
+    "targets": [
+      "Gift Orban",
+      "Dusan Vlahovic",
+      "Victor Osimhen",
+      "Mohamed Salah",
+      "Mason Greenwood",
+      "Adrian Benedyczak",
+      "Eldor Shomurodov",
+      "Juan",
+      "Ernest Muçi"
+
+    ],
+    "difficulty": "kolay"
+  },
+
+  {
+    "id": 212,
+    "game": "listeyi-tamamla",
+    "title": "Beşiktaş kariyerinde resmi maçlarda 35 ve üzeri sayıda gol atan futbolcular?",
+    "type": "player",
+    "activeDate": "2026-12-02",
+    "targets": [
+      "Bobo",
+      "Vincent Aboubakar",
+      "Filip Holosko",
+      "Marcio Nobre",
+      "Cyle Larin",
+      "Ricardo Quaresma",
+      "Anderson Talisca",
+      "Hugo Almeida"
+
+    ],
+    "difficulty": "kolay"
+  },
+
+  {
+    "id": 213,
+    "game": "listeyi-tamamla",
+    "title": "Galatasaray'ın 2025-26 sezonunda Şampiyonlar Ligi lig aşamasında karşılaştığı takımlar?",
+    "type": "team-eu",
+    "activeDate": "2026-12-03",
+    "targets": [
+      "Liverpool",
+      "Manchester City",
+      "Union SG",
+      "Ajax",
+      "Frankfurt",
+      "Bodo Glimt",
+      "Atletico Madrid",
+      "Monaco"
+    ],
+    "difficulty": "kolay"
+  },
+
+  {
+    "id": 214,
+    "game": "listeyi-tamamla",
+    "title": "Güncel piyasa değeri 10M€ ve üzerinde olan TFF 1.Lig takımları?",
+    "type": "team-tr",
+    "activeDate": "2026-12-04",
+    "targets": [
+      "Bursaspor",
+      "Antalyaspor",
+      "Kayserispor",
+      "Fatih Karagümrük",
+      "Bodrum FK",
+      "Iğdır FK",
+      "Esenler Erokspor"
+    ],
+    "difficulty": "kolay"
   }
+
+
+
+  
+
+
+ 
 ]

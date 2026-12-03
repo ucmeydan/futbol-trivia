@@ -29,6 +29,7 @@ const GAMES = [
   { key: 'top10',           title: 'Top 10',           desc: 'Belirli bir kategoriye ait 10 ismi bul. 3 yanlış hakkın var.', color: '#eab308' },
   { key: 'kariyer-yolu',    title: 'Kariyer Yolu',     desc: 'Kariyer tablosundan futbolcuyu tahmin et.', color: '#3b82f6' },
   { key: 'takim-arkadasi',  title: 'Takım Arkadaşı',  desc: '7 tahmin hakkınla gizlenen futbolcuyu bul.', color: '#dc2626' },
+  { key: 'kadro-bul',       title: 'Kadro Bul',       desc: 'Maçtaki 11 futbolcuyu bul. Her oyuncu için 6 tahmin hakkın var.', color: '#f97316' },
 ];
 
 function HomeScreen({ navigation }: any) {

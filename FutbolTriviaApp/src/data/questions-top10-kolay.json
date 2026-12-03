@@ -3080,7 +3080,6 @@
     ],
     "difficulty": "kolay"
   },
-
   {
     "id": 155,
     "game": "top10",
@@ -3101,7 +3100,6 @@
     ],
     "difficulty": "kolay"
   },
-
   {
     "id": 156,
     "game": "top10",
@@ -3122,7 +3120,6 @@
     ],
     "difficulty": "kolay"
   },
-
   {
     "id": 157,
     "game": "top10",
@@ -3143,7 +3140,6 @@
     ],
     "difficulty": "kolay"
   },
-
   {
     "id": 158,
     "game": "top10",
@@ -3164,7 +3160,6 @@
     ],
     "difficulty": "kolay"
   },
-
   {
     "id": 159,
     "game": "top10",
@@ -3185,7 +3180,6 @@
     ],
     "difficulty": "kolay"
   },
-
   {
     "id": 160,
     "game": "top10",
@@ -3206,8 +3200,7 @@
     ],
     "difficulty": "kolay"
   },
-
-   {
+  {
     "id": 161,
     "game": "top10",
     "title": "Süper Lig'de güncel piyasa değeri en yüksek 10 yabancı futbolcu?",
@@ -3227,8 +3220,7 @@
     ],
     "difficulty": "kolay"
   },
-
-   {
+  {
     "id": 162,
     "game": "top10",
     "title": "Süper Lig'in ilk haftasında sahadaki yaş ortalaması en genç 10 takım?",
@@ -3245,8 +3237,1130 @@
       "Gençlerbirliği",
       "Başakşehir",
       "Gaziantep FK"
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 163,
+    "game": "top10",
+    "title": "Galatasaray tarihinde en yüksek bonservis ödenen 10 futbolcu?",
+    "type": "player",
+    "activeDate": "2026-10-11",
+    "targets": [
+      "Victor Osimhen",
+      "Rafael Leao",
+      "Wilfried Singo",
+      "Uğurcan Çakır",
+      "Aleksey Batrakov",
+      "Gabriel Sara",
+      "Mario Jardel",
+      "Nicolo Zaniolo",
+      "Mbaye Diagne",
+      "Bruma"
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 164,
+    "game": "top10",
+    "title": "Milli takımımızın Uluslar Ligi'nde oynadığı 4 maçta en fazla süre alan futbolcular?",
+    "type": "player",
+    "activeDate": "2026-10-12",
+    "targets": [
+      "Zeki Çelik",
+      "Abdülkerim Bardakcı",
+      "İsmail Yüksek",
+      "Salih Özcan",
+      "Arda Güler",
+      "Ferdi Kadıoğlu",
+      "Uğurcan Çakır",
+      "Oğuz Aydın",
+      "Merih Demiral",
+      "Barış Alper Yılmaz"
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 165,
+    "game": "top10",
+    "title": "Süper Lig'de güncel piyasa değeri en düşük 10 takım?",
+    "type": "team-tr",
+    "activeDate": "2026-10-13",
+    "targets": [
+      "Eyüpspor",
+      "Erzurumspor",
+      "Kocaelispor",
+      "Gençlerbirliği",
+      "Gaziantep FK",
+      "Amed SK",
+      "Konyaspor",
+      "Alanyaspor",
+      "Kasımpaşa",
+      "Rizespor"
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 166,
+    "game": "top10",
+    "title": "Fenerbahçe'nin transfer ettiği son 10 yabancı stoper?",
+    "type": "player",
+    "activeDate": "2026-10-14",
+    "targets": [
+      "Kojo Peprah Oppong",
+      "Nathan Ake",
+      "Milan Skriniar",
+      "Diego Carlos",
+      "Leonardo Bonucci",
+      "Omar Fayed",
+      "Rodrigo Becao",
+      "Alexander Djiku",
+      "Jayden Oosterwolde",
+      "Gustavo Henrique"
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 167,
+    "game": "top10",
+    "title": "2026/27 sezonunda transferde bonservise en çok para ödeyen Süper Lig kulüpleri?",
+    "type": "team-tr",
+    "activeDate": "2026-10-15",
+    "targets": [
+      "Fenerbahçe",
+      "Beşiktaş",
+      "Galatasaray",
+      "Trabzonspor",
+      "Çorum FK",
+      "Samsunspor",
+      "Kasımpaşa",
+      "Başakşehir",
+      "Amed SK",
+      "Rizespor"
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 168,
+    "game": "top10",
+    "title": "Ülkemizi Avrupa kupalarında temsil eden son 10 takım?",
+    "type": "team-tr",
+    "activeDate": "2026-10-16",
+    "targets": [
+      "Trabzonspor",
+      "Galatasaray",
+      "Samsunspor",
+      "Fenerbahçe",
+      "Beşiktaş",
+      "Başakşehir",
+      "Adana Demirspor",
+      "Konyaspor",
+      "Sivasspor",
+      "Yeni Malatyaspor"
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 169,
+    "game": "top10",
+    "title": "Fenerbahçe'nin çeyrek final oynadığı 2007-08 Şampiyonlar Ligi sezonunda Fenerbahçe formasıyla en çok süre alan 10 oyuncu?",
+    "type": "player",
+    "activeDate": "2026-10-17",
+    "targets": [
+      "Volkan Demirel",
+      "Edu Dracena",
+      "Mehmet Aurelio",
+      "Alex De Souza",
+      "Diego Lugano",
+      "Deivid De Souza",
+      "Wederson",
+      "Gökhan Gönül",
+      "Roberto Carlos",
+      "Semih Şentürk"
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 170,
+    "game": "top10",
+    "title": "Galatasaray'ın mevcut kadrosundaki piyasa değeri en yüksek 10 oyuncu?",
+    "type": "player",
+    "activeDate": "2026-10-18",
+    "targets": [
+      "Victor Osimhen",
+      "Rafael Leao",
+      "Barış Alper Yılmaz",
+      "Aleksey Batrakov",
+      "Gabriel Sara",
+      "Lesley Ugochukwu",
+      "Wilfried Singo",
+      "Yunus Akgün",
+      "El Chadaille Bitshiabu",
+      "Davinson Sanchez"
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 171,
+    "game": "top10",
+    "title": "Süper Lig'de 2025-26 sezonunu son 10 sırada bitiren takımlar?",
+    "type": "team-tr",
+    "activeDate": "2026-10-19",
+    "targets": [
+      "Fatih Karagümrük",
+      "Kayserispor",
+      "Antalyaspor",
+      "Eyüpspor",
+      "Gençlerbirliği",
+      "Kasımpaşa",
+      "Gaziantep FK",
+      "Alanyaspor",
+      "Kocaelispor",
+      "Konyaspor"
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 172,
+    "game": "top10",
+    "title": "Mevcut Süper Lig takımları arasında stadyum kapasitesi en düşük 10 kulüp?",
+    "type": "team-tr",
+    "activeDate": "2026-10-20",
+    "targets": [
+      "Eyüpspor",
+      "Alanyaspor",
+      "Kasımpaşa",
+      "Çorum FK",
+      "Rizespor",
+      "Başakşehir",
+      "Gençlerbirliği",
+      "Erzurumspor",
+      "Göztepe",
+      "Amed SK"
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 173,
+    "game": "top10",
+    "title": "Süper Lig'in ilk 8 haftasında en çok isabetli şut atan 10 oyuncu?",
+    "type": "player",
+    "activeDate": "2026-10-21",
+    "targets": [
+      "Victor Osimhen",
+      "Mohamed Salah",
+      "Vedat Muriqi",
+      "Mason Greenwood",
+      "Dusan Vlahovic",
+      "Adrian Benedyczak",
+      "Jesus Ramirez",
+      "Gift Orban",
+      "Ernest Muçi",
+      "Juan"
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 174,
+    "game": "top10",
+    "title": "Süper Lig'de 2015-16 sezonundan bu yana son 12 sezonun toplamında en çok puan toplayan 10 takım?",
+    "type": "team-tr",
+    "activeDate": "2026-10-22",
+    "targets": [
+      "Galatasaray",
+      "Fenerbahçe",
+      "Beşiktaş",
+      "Başakşehir",
+      "Trabzonspor",
+      "Konyaspor",
+      "Kasımpaşa",
+      "Antalyaspor",
+      "Alanyaspor",
+      "Kayserispor"
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 175,
+    "game": "top10",
+    "title": "Fenerbahçe'nin mevcut kadrosundaki güncel piyasa değeri en yüksek 10 oyuncu?",
+    "type": "player",
+    "activeDate": "2026-10-23",
+    "targets": [
+      "Mason Greenwood",
+      "Matteo Guendouzi",
+      "Dorgeles Nene",
+      "Kerem Aktürkoğlu",
+      "Archie Brown",
+      "Jayden Oosterwolde",
+      "İsmail Yüksek",
+      "Marco Asensio",
+      "Kojo Peprah Oppong",
+      "Nathan Ake"
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 176,
+    "game": "top10",
+    "title": "Galatasaray'ın resmi maçlarda karşılaştığı son 10 takım?",
+    "type": "team-all",
+    "activeDate": "2026-10-24",
+    "targets": [
+      "Lille",
+      "Gençlerbirliği",
+      "Barcelona",
+      "Kasımpaşa",
+      "Trabzonspor",
+      "Kocaelispor",
+      "Sporting",
+      "Başakşehir",
+      "Göztepe",
+      "Erzurumspor"
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 177,
+    "game": "top10",
+    "title": "Galatasaray tarihinde en yüksek bonservis ödenen 10 yerli oyuncu? (Eşit bedellerde daha önce transfer edilen oyuncu üst sırada yer alır)",
+    "type": "player",
+    "activeDate": "2026-10-25",
+    "targets": [
+      "Uğurcan Çakır",
+      "Deniz Gül",
+      "Burak Yılmaz",
+      "Ahmed Kutucu",
+      "Bülent Akın",
+      "Serkan Aykut",
+      "Hasan Şaş",
+      "Tarık Çamdal",
+      "Serdar Aziz",
+      "Olcan Adın"
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 178,
+    "game": "top10",
+    "title": "Galatasaray - Fenerbahçe derbilerinde gol atan son 10 futbolcu?",
+    "type": "player",
+    "activeDate": "2026-10-26",
+    "targets": [
+      "Lucas Torreira",
+      "Barış Alper Yılmaz",
+      "Victor Osimhen",
+      "Jayden Oosterwolde",
+      "Matteo Guendouzi",
+      "Jhon Duran",
+      "Leroy Sane",
+      "Sebastian Szymanski",
+      "Edin Džeko",
+      "Gabriel Sara"
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 179,
+    "game": "top10",
+    "title": "Fenerbahçe'nin resmi maçlarda karşılaştığı son 10 takım?",
+    "type": "team-all",
+    "activeDate": "2026-10-27",
+    "targets": [
+      "Galatasaray",
+      "Slavia Prag",
+      "Alanyaspor",
+      "Aston Villa",
+      "Rizespor",
+      "Eyüpspor",
+      "Gaziantep FK",
+      "Roma",
+      "Beşiktaş",
+      "Samsunspor"
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 180,
+    "game": "top10",
+    "title": "2026 Ballon D'or sıralamasında ilk 10 sırada yer alan futbolcular?",
+    "type": "player",
+    "activeDate": "2026-10-28",
+    "targets": [
+      "Harry Kane",
+      "Kylian Mbappé",
+      "Lamine Yamal",
+      "Rodri",
+      "Lionel Messi",
+      "Khvicha Kvaratskhelia",
+      "Ousmane Dembele",
+      "Erling Haaland",
+      "Michael Olise",
+      "Fabian Ruiz"
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 181,
+    "game": "top10",
+    "title": "Güncel FIFA Dünya sıralamasında ilk 10 sırada yer alan ülkeler?",
+    "type": "country",
+    "activeDate": "2026-10-29",
+    "targets": [
+      "İspanya",
+      "Arjantin",
+      "Fransa",
+      "İngiltere",
+      "Portekiz",
+      "Brezilya",
+      "Fas",
+      "Belçika",
+      "Hollanda",
+      "Meksika"
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 182,
+    "game": "listeyi-tamamla",
+    "title": "Güncel piyasa değeri en yüksek 10 Türk futbolcu?",
+    "type": "player",
+    "activeDate": "2026-10-30",
+    "targets": [
+      "Arda Güler",
+      "Kenan Yıldız",
+      "Can Uzun",
+      "Ferdi Kadıoğlu",
+      "Barış Alper Yılmaz",
+      "Orkun Kökçü",
+      "Yunus Akgün",
+      "Kerem Aktürkoğlu",
+      "Hakan Çalhanoğlu",
+      "Aral Şimşir"
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 183,
+    "game": "top10",
+    "title": "Beşiktaş'ın resmi maçlarda karşılaştığı son 10 takım?",
+    "type": "team-all",
+    "activeDate": "2026-10-31",
+    "targets": [
+      "Başakşehir",
+      "Crystal Palace",
+      "Trabzonspor",
+      "Hoffenheim",
+      "Kocaelispor",
+      "Amed SK",
+      "Marsilya",
+      "Erzurumspor",
+      "Fenerbahçe",
+      "Çorum FK"
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 184,
+    "game": "top10",
+    "title": "Okan Buruk'un Galatasaray teknik direktörü olduğu dönemde en yüksek bonservis bedeli ödenerek transfer edilen 10 oyuncu? ",
+    "type": "player",
+    "activeDate": "2026-11-01",
+    "targets": [
+      "Victor Osimhen",
+      "Rafael Leao",
+      "Wilfried Singo",
+      "Uğurcan Çakır",
+      "Aleksey Batrakov",
+      "Gabriel Sara",
+      "Nicolo Zaniolo",
+      "Mauro Icardi",
+      "Deniz Gül",
+      "Davinson Sanchez"
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 185,
+    "game": "top10",
+    "title": "Fenerbahçe formasıyla Süper Lig'de en fazla gol atan 10 yabancı futbolcu?",
+    "type": "player",
+    "activeDate": "2026-11-02",
+    "targets": [
+      "Alex De Souza",
+      "Elvir Bolic",
+      "Moussa Sow",
+      "Enner Valencia",
+      "Marcio Nobre",
+      "Fernandao",
+      "Edin Džeko",
+      "Michy Batshuayi",
+      "Deivid De Souza",
+      "Dirk Kuyt"
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 186,
+    "game": "top10",
+    "title": "2024/25 sezonunda Süper Lig'i ilk 10 sırada tamamlayan takımlar? ",
+    "type": "team-tr",
+    "activeDate": "2026-11-03",
+    "targets": [
+      "Galatasaray",
+      "Fenerbahçe",
+      "Samsunspor",
+      "Beşiktaş",
+      "Başakşehir",
+      "Eyüpspor",
+      "Trabzonspor",
+      "Göztepe",
+      "Rizespor",
+      "Kasımpaşa"
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 187,
+    "game": "top10",
+    "title": "Şampiyonlar Lig'ni finalde kaybeden son 10 takım?",
+    "type": "team-all",
+    "activeDate": "2026-11-04",
+    "targets": [
+      "Arsenal",
+      "Inter",
+      "Dortmund",
+      "Liverpool",
+      "Manchester City",
+      "PSG",
+      "Tottenham",
+      "Juventus",
+      "Atletico Madrid",
+      "Bayern Münih"
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 188,
+    "game": "top10",
+    "title": "Dünyada güncel kadro değeri en yüksek 10 kulüp?",
+    "type": "team-all",
+    "activeDate": "2026-11-05",
+    "targets": [
+      "Real Madrid",
+      "Manchester City",
+      "Arsenal",
+      "PSG",
+      "Barcelona",
+      "Chelsea",
+      "Liverpool",
+      "Bayern Münih",
+      "Manchester United",
+      "Tottenham"
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 189,
+    "game": "top10",
+    "title": "Fenerbahçe'de 9 numaralı formayı giyen son 10 futbolcu?",
+    "type": "player",
+    "activeDate": "2026-11-06",
+    "targets": [
+      "Kerem Aktürkoğlu",
+      "Edin Džeko",
+      "Diego Rossi",
+      "Papiss Cisse",
+      "Mevlüt Erdinç",
+      "Roberto Soldado",
+      "Fernandao",
+      "Pierre Webo",
+      "Miroslav Stoch",
+      "Daniel Guiza"
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 190,
+    "game": "top10",
+    "title": "Süper Lig'de 2026-27 sezonunun ilk 10 haftasında en fazla şut çeken 10 takım?",
+    "type": "team-tr",
+    "activeDate": "2026-11-07",
+    "targets": [
+      "Galatasaray",
+      "Fenerbahçe",
+      "Beşiktaş",
+      "Amed SK",
+      "Göztepe",
+      "Rizespor",
+      "Trabzonspor",
+      "Gaziantep FK",
+      "Başakşehir",
+      "Samsunspor"
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 191,
+    "game": "top10",
+    "title": "Süper Lig'de 2026-27 sezonunun ilk 11 haftasında maç başına en fazla isabetli şut çeken 10 takım?",
+    "type": "team-tr",
+    "activeDate": "2026-11-10",
+    "targets": [
+      "Galatasaray",
+      "Fenerbahçe",
+      "Trabzonspor",
+      "Beşiktaş",
+      "Göztepe",
+      "Amed SK",
+      "Çorum FK",
+      "Rizespor",
+      "Başakşehir",
+      "Kocaelispor"
+    ],
+    "difficulty": "kolay"
+  },
+
+  {
+    "id": 192,
+    "game": "top10",
+    "title": "Fenerbahçe'nin Süper Lig tarihinde en çok mağlup ettiği 10 takım?",
+    "type": "team-tr",
+    "activeDate": "2026-11-11",
+    "targets": [
+      "Ankaragücü",
+      "Bursaspor",
+      "Galatasaray",
+      "Beşiktaş",
+      "Altay",
+      "Gençlerbirliği",
+      "Trabzonspor",
+      "İstanbulspor",
+      "Gaziantepspor",
+      "Antalyaspor"
+    ],
+    "difficulty": "kolay"
+  },
+
+  {
+    "id": 193,
+    "game": "top10",
+    "title": "Galatasaray'ın başında Süper Lig şampiyonluğu yaşayan son 10 teknik direktör?",
+    "type": "td",
+    "activeDate": "2026-11-12",
+    "targets": [
+      "Okan Buruk",
+      "Fatih Terim",
+      "Hamza Hamzaoğlu",
+      "Cevat Güler",
+      "Eric Gerets",
+      "Mircea Lucescu",
+      "Reiner Hollmann",
+      "Karl Heinz Feldkamp",
+      "Mustafa Denizli",
+      "Jupp Derwall"
+    ],
+    "difficulty": "kolay"
+  },
+
+  {
+    "id": 196,
+    "game": "top10",
+    "title": "Galatasaray'ın Süper Lig tarihinde en çok mağlup ettiği 10 takım?",
+    "type": "team-tr",
+    "activeDate": "2026-11-15",
+    "targets": [
+      "Ankaragücü",
+      "Gençlerbirliği",
+      "Bursaspor",
+      "Beşiktaş",
+      "Altay",
+      "Trabzonspor",
+      "Samsunspor",
+      "Göztepe",
+      "Fenerbahçe",
+      "Antalyaspor"
+    ],
+    "difficulty": "kolay"
+  },
+
+  {
+    "id": 197,
+    "game": "top10",
+    "title": "Süper Lig'de güncel piyasa değeri en yüksek 10 takım?",
+    "type": "team-tr",
+    "activeDate": "2026-11-16",
+    "targets": [
+      "Galatasaray",
+      "Beşiktaş",
+      "Fenerbahçe",
+      "Trabzonspor",
+      "Başakşehir",
+      "Göztepe",
+      "Çorum FK",
+      "Samsunspor",
+      "Rizespor",
+      "Kasımpaşa"
+    ],
+    "difficulty": "kolay"
+  },
+
+  {
+    "id": 198,
+    "game": "top10",
+    "title": "Aktif futbol kariyeri devam eden oyuncular arasında Türkiye A Milli takım formasıyla en çok maça çıkan 10 futbolcu? ",
+    "type": "player",
+    "activeDate": "2026-11-17",
+    "targets": [
+      "Hakan Çalhanoğlu",
+      "Kaan Ayhan",
+      "Merih Demiral",
+      "Zeki Çelik",
+      "Ozan Tufan",
+      "Çağlar Söyüncü",
+      "Kerem Aktürkoğlu",
+      "Orkun Kökçü",
+      "Cenk Tosun",
+      "Cengiz Ünder"
+    ],
+    "difficulty": "kolay"
+  },
+
+  {
+    "id": 199,
+    "game": "top10",
+    "title": "Beşiktaş'ın resmi maçlarda mağlup olduğu son 10 takım? ",
+    "type": "team-all",
+    "activeDate": "2026-11-18",
+    "targets": [
+      "Celtic",
+      "Trabzonspor",
+      "Amed SK",
+      "Kauno Zalgiris",
+      "Alanyaspor",
+      "Konyaspor",
+      "Samsunspor",
+      "Fenerbahçe",
+      "Galatasaray",
+      "Gençlerbirliği"
 
     ],
     "difficulty": "kolay"
+  },
+
+   {
+    "id": 200,
+    "game": "top10",
+    "title": "A Milli futbol takımımızın 2026 Uluslar Ligi maçlarında en çok süre alan 10 futbolcu? ",
+    "type": "player",
+    "activeDate": "2026-11-19",
+    "targets": [
+      "Arda Güler",
+      "İsmail Yüksek",
+      "Merih Demiral",
+      "Abdülkerim Bardakcı",
+      "Zeki Çelik",
+      "Barış Alper Yılmaz",
+      "Ferdi Kadıoğlu",
+      "Uğurcan Çakır",
+      "Salih Özcan",
+      "Oğuz Aydın"
+
+    ],
+    "difficulty": "kolay"
+  },
+
+   {
+    "id": 201,
+    "game": "top10",
+    "title": "Süper Lig'de 2024-25 sezonundan bu yana son 3 sezonun toplamında en fazla puan toplayan 10 takım? ",
+    "type": "player",
+    "activeDate": "2026-11-20",
+    "targets": [
+      "Galatasaray",
+      "Fenerbahçe",
+      "Trabzonspor",
+      "Beşiktaş",
+      "Başakşehir",
+      "Samsunspor",
+      "Göztepe",
+      "Rizespor",
+      "Kasımpaşa",
+      "Alanyaspor"
+
+    ],
+    "difficulty": "kolay"
+  },
+
+   {
+    "id": 202,
+    "game": "top10",
+    "title": "Türkiye Kupasını kazanan son 10 takım?",
+    "type": "team-tr",
+    "activeDate": "2026-11-21",
+    "targets": [
+      "Trabzonspor",
+      "Galatasaray",
+      "Beşiktaş",
+      "Fenerbahçe",
+      "Sivasspor",
+      "Akhisar Belediyespor",
+      "Konyaspor",
+      "Kayserispor",
+      "Kocaelispor",
+      "Gençlerbirliği"
+    ],
+    "difficulty": "kolay"
+  },
+
+  {
+    "id": 203,
+    "game": "top10",
+    "title": "Süper Lig'de 2016-17 sezonunu ilk 10 sırada tamamlayan takımlar?",
+    "type": "team-tr",
+    "activeDate": "2026-11-22",
+    "targets": [
+      "Beşiktaş",
+      "Başakşehir",
+      "Fenerbahçe",
+      "Galatasaray",
+      "Antalyaspor",
+      "Trabzonspor",
+      "Akhisar Belediyespor",
+      "Gençlerbirliği",
+      "Konyaspor",
+      "Kasımpaşa"
+    ],
+    "difficulty": "kolay"
+  },
+
+  {
+    "id": 204,
+    "game": "top10",
+    "title": "Fenerbahçe'nin Süper Lig tarihinde en çok gol attığı 10 takım?",
+    "type": "team-tr",
+    "activeDate": "2026-11-23",
+    "targets": [
+      "Ankaragücü",
+      "Gençlerbirliği",
+      "Galatasaray",
+      "Beşiktaş",
+      "Bursaspor",
+      "Trabzonspor",
+      "Altay",
+      "Konyaspor",
+      "Gaziantepspor",
+      "Rizespor"
+    ],
+    "difficulty": "kolay"
+  },
+
+  {
+    "id": 205,
+    "game": "top10",
+    "title": "Süper Lig'de mevcut piyasa değeri en yüksek 10 orta saha oyuncusu?",
+    "type": "player",
+    "activeDate": "2026-11-24",
+    "targets": [
+      "Aleksey Batrakov",
+      "Orkun Kökçü",
+      "Gabriel Sara",
+      "Matteo Guendouzi",
+      "Lesley Ugochukwu",
+      "Fabio Miretti",
+      "İsmail Yüksek",
+      "Junior Olaitan",
+      "Marco Asensio",
+      "Ernest Muçi"
+    ],
+    "difficulty": "kolay"
+  },
+
+  {
+    "id": 206,
+    "game": "top10",
+    "title": "Bu sezon Beşiktaş formasıyla resmi maçlarda en çok gol atan 10 oyuncu? (Eşitlik durumunda daha az süre alan oyuncu üst sırada yer alır)",
+    "type": "player",
+    "activeDate": "2026-11-25",
+    "targets": [
+      "Dusan Vlahovic",
+      "Orkun Kökçü",
+      "Vaclav Cerny",
+      "Hyeon Gyu Oh",
+      "Amir Murillo",
+      "İlhan Fakılı",
+      "Leandro Trossard",
+      "Junior Olaitan",
+      "Ernest Poku",
+      "Milot Rashica"
+
+    ],
+    "difficulty": "kolay"
+  },
+
+   {
+    "id": 207,
+    "game": "top10",
+    "title": "Fenerbahçe'nin Avrupa kupalarında mağlup ettiği son 10 takım? (Ön elemeler dahil)",
+    "type": "team-eu",
+    "activeDate": "2026-11-26",
+    "targets": [
+      "Shakhtar",
+      "Liverpool",
+      "Lyon",
+      "Sturm Graz",
+      "Gornik Zabrze",
+      "Nottingham Forest",
+      "Brann",
+      "Stuttgart",
+      "Nice",
+      "Feyenoord"
+
+    ],
+    "difficulty": "kolay"
+  },
+
+   {
+    "id": 208,
+    "game": "top10",
+    "title": "Galatasaray'ın Süper Lig tarihinde en çok gol attığı 10 takım?",
+    "type": "team-tr",
+    "activeDate": "2026-11-27",
+    "targets": [
+      "Ankaragücü",
+      "Gençlerbirliği",
+      "Bursaspor",
+      "Beşiktaş",
+      "Altay",
+      "Trabzonspor",
+      "Fenerbahçe",
+      "Samsunspor",
+      "Antalyaspor",
+      "Rizespor"
+    ],
+    "difficulty": "kolay"
+  },
+
+  {
+    "id": 209,
+    "game": "top10",
+    "title": "Süper Lig'de 2017-18 sezonunu ilk 10 sırada tamamlayan takımlar?",
+    "type": "team-tr",
+    "activeDate": "2026-11-28",
+    "targets": [
+     "Galatasaray",
+     "Fenerbahçe",
+     "Başakşehir",
+     "Beşiktaş",
+     "Trabzonspor",
+     "Göztepe",
+     "Sivasspor",
+     "Kasımpaşa",
+     "Kayserispor",
+     "Yeni Malatyaspor"
+    ],
+    "difficulty": "kolay"
+  },
+
+  {
+    "id": 211,
+    "game": "top10",
+    "title": "Beşiktaş - Galatasaray derbilerinde gol atan son 10 futbolcu?",
+    "type": "player",
+    "activeDate": "2026-11-30",
+    "targets": [
+     "Victor Osimhen",
+     "İlkay Gündoğan",
+     "Tammy Abraham",
+     "Gedson Fernandes",
+     "Lucas Torreira",
+     "Rafa Silva",
+     "Ernest Muçi",
+     "Davinson Sanchez",
+     "Mustafa Hekimoğlu",
+     "Ciro Immobile"
+
+    ],
+    "difficulty": "kolay"
+  },
+
+  {
+    "id": 212,
+    "game": "top10",
+    "title": "Trabzonspor'un resmi maçlarda mağlup ettiği son 10 takım?",
+    "type": "team-all",
+    "activeDate": "2026-12-01",
+    "targets": [
+     "Göztepe",
+     "CSKA Sofya",
+     "Eyüpspor",
+     "Alanyaspor",
+     "Gaziantep FK",
+     "Rizespor",
+     "Hearts",
+     "Beşiktaş",
+     "Kuopion",
+     "Samsunspor"
+
+    ],
+    "difficulty": "kolay"
+  },
+
+  {
+    "id": 213,
+    "game": "top10",
+    "title": "Süper Lig'de 2009-10 sezonunu ilk 10 sırada bitiren takımlar?",
+    "type": "team-tr",
+    "activeDate": "2026-12-02",
+    "targets": [
+     "Bursaspor",
+     "Fenerbahçe",
+     "Galatasaray",
+     "Beşiktaş",
+     "Trabzonspor",
+     "Başakşehir",
+     "Eskişehirspor",
+     "Kayserispor",
+     "Antalyaspor",
+     "Gençlerbirliği"
+
+    ],
+    "difficulty": "kolay"
+  },
+
+  {
+    "id": 213,
+    "game": "top10",
+    "title": "Süper Lig'de 2020-21 sezonundan bugüne kadar en çok galibiyet alan 10 takım?" ,
+    "type": "team-tr",
+    "activeDate": "2026-12-03",
+    "targets": [
+    "Galatasaray",
+    "Fenerbahçe",
+    "Trabzonspor",
+    "Beşiktaş",
+    "Başakşehir",
+    "Alanyaspor",
+    "Kasımpaşa",
+    "Konyaspor",
+    "Antalyaspor",
+    "Gaziantep FK"
+
+    ],
+    "difficulty": "kolay"
+  },
+
+  {
+    "id": 214,
+    "game": "top10",
+    "title": "Trabzonspor'un mevcut kadrosundaki güncel piyasa değeri en yüksek 10 futbolcu?" ,
+    "type": "player",
+    "activeDate": "2026-12-04",
+    "targets": [
+    "Franculino Dju",
+    "Chibuike Nwaiwu",
+    "Mohamed Salah",
+    "Aral Şimşir",
+    "Noah Saviolo",
+    "Wagner Pina",
+    "Ernest Muçi",
+    "Sidny Lopes Cabral",
+    "Arseniy Batagov",
+    "Fabinho"
+
+
+    ],
+    "difficulty": "kolay"
+  },
+
+  {
+    "id": 216,
+    "game": "top10",
+    "title": "Fenerbahçe'nin Süper Lig tarihinde en çok mağlup olduğu 10 takım?",
+    "type": "team-tr",
+    "activeDate": "2026-12-05",
+    "targets": [
+      "Beşiktaş",
+      "Galatasaray",
+      "Trabzonspor",
+      "Gençlerbirliği",
+      "Bursaspor",
+      "Eskişehirspor",
+      "Samsunspor",
+      "Gaziantepspor",
+      "Ankaragücü",
+      "Başakşehir"
+    ],
+    "difficulty": "kolay"
+  },
+
+  {
+    "id": 220,
+    "game": "top10",
+    "title": "Galatasaray'ın Süper Lig tarihinde en çok mağlup olduğu 10 takım?",
+    "type": "team-tr",
+    "activeDate": "2026-12-09",
+    "targets": [
+      "Fenerbahçe",
+      "Beşiktaş",
+      "Trabzonspor",
+      "Bursaspor",
+      "Gençlerbirliği",
+      "Ankaragücü",
+      "Altay",
+      "Göztepe",
+      "Gaziantepspor",
+      "Eskişehirspor"
+    ],
+    "difficulty": "kolay"
+  },
+
+   {
+    "id": 228,
+    "game": "top10",
+    "title": "Fenerbahçe'nin Süper Lig tarihinde en çok gol yediği 10 takım?",
+    "type": "team-tr",
+    "activeDate": "2026-12-17",
+    "targets": [
+      "Beşiktaş",
+      "Galatasaray",
+      "Trabzonspor",
+      "Gençlerbirliği",
+      "Bursaspor",
+      "Ankaragücü",
+      "Altay",
+      "Samsunspor",
+      "Gaziantepspor",
+      "Eskişehirspor"
+    ],
+    "difficulty": "kolay"
+  },
+
+  {
+    "id": 232,
+    "game": "top10",
+    "title": "Galatasaray'ın Süper Lig tarihinde en çok gol yediği 10 takım?",
+    "type": "team-tr",
+    "activeDate": "2026-12-21",
+    "targets": [
+      "Fenerbahçe",
+      "Beşiktaş",
+      "Trabzonspor",
+      "Gençlerbirliği",
+      "Ankaragücü",
+      "Bursaspor",
+      "Altay",
+      "Eskişehirspor",
+      "Samsunspor",
+      "Antalyaspor"
+    ],
+    "difficulty": "kolay"
   }
+
+  
+
+
+ 
+
+
 ]

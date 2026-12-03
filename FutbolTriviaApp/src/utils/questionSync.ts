@@ -22,6 +22,8 @@ import qKariyerKolay from '../data/questions-kariyer-yolu-kolay.json';
 import qKariyerZor from '../data/questions-kariyer-yolu-zor.json';
 import qListeyiKolay from '../data/questions-listeyi-tamamla-kolay.json';
 import qListeyiZor from '../data/questions-listeyi-tamamla-zor.json';
+import qKadroBulKolay from '../data/questions-kadro-bul-kolay.json';
+import qKadroBulZor from '../data/questions-kadro-bul-zor.json';
 import qTakimKolay from '../data/questions-takim-arkadasi-kolay.json';
 import qTakimZor from '../data/questions-takim-arkadasi-zor.json';
 import qTop10Kolay from '../data/questions-top10-kolay.json';
@@ -33,6 +35,7 @@ const BASE_URL = 'https://futboltrivia.com.tr/data';
 
 export type DataKey =
   | 'all_teams' | 'cities' | 'countries' | 'european_teams' | 'players' | 'td' | 'teams'
+  | 'questions-kadro-bul-kolay' | 'questions-kadro-bul-zor'
   | 'questions-kariyer-yolu-kolay' | 'questions-kariyer-yolu-zor'
   | 'questions-listeyi-tamamla-kolay' | 'questions-listeyi-tamamla-zor'
   | 'questions-takim-arkadasi-kolay' | 'questions-takim-arkadasi-zor'
@@ -46,6 +49,8 @@ const BUNDLED: Record<DataKey, any[]> = {
   'players': players as any[],
   'td': td as any[],
   'teams': teams as any[],
+  'questions-kadro-bul-kolay': qKadroBulKolay as any[],
+  'questions-kadro-bul-zor': qKadroBulZor as any[],
   'questions-kariyer-yolu-kolay': qKariyerKolay as any[],
   'questions-kariyer-yolu-zor': qKariyerZor as any[],
   'questions-listeyi-tamamla-kolay': qListeyiKolay as any[],
