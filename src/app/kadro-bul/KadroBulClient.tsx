@@ -84,7 +84,7 @@ const TEAM_COLORS: Record<string, { primary: string }> = {
   'Real Madrid':        { primary: '#FEBE10' },
   'Barcelona':          { primary: '#A50044' },
   'Atletico Madrid':    { primary: '#CB3524' },
-  'Sevilla':            { primary: '#D4AF37' },
+  'Sevilla':            { primary: '#C8102E' },
   'Bayern Munich':      { primary: '#DC052D' },
   'Borussia Dortmund':  { primary: '#FDE100' },
   'Juventus':           { primary: '#000000' },
