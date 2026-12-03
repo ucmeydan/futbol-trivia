@@ -2445,11 +2445,16 @@
   },
   {
     "id": 36,
+    "game": "kadro-bul",
     "activeDate": "2026-12-06",
-    "match": "Beşiktaş 0-0 Samsunspor",
+    "season": "2024/25",
+    "homeTeam": "Beşiktaş",
+    "awayTeam": "Samsunspor",
+    "homeScore": 0,
+    "awayScore": 0,
     "matchDate": "18.01.2025",
     "league": "Süper Lig",
-    "team": "Beşiktaş",
+    "targetTeam": "Beşiktaş",
     "teamColor": "#1a1a1a",
     "formation": [1, 4, 2, 3, 1],
     "players": [
