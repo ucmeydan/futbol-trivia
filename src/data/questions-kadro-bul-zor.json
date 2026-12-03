@@ -2101,7 +2101,7 @@
     "matchDate": "20.02.2008",
     "league": "Şampiyonlar Ligi",
     "targetTeam": "Sevilla",
-    "teamColor": "#D4021D",
+    "teamColor": "#C8102E",
     "formation": [
       1,
       4,
@@ -2114,36 +2114,36 @@
         "number": 1
       },
       {
-        "answer": "ADRİANO",
-        "number": 6
-      },
-      {
-        "answer": "DRAGUTİNOVİC",
-        "number": 3
+        "answer": "DANİ ALVES",
+        "number": 4
       },
       {
         "answer": "ESCUDE",
         "number": 14
       },
       {
-        "answer": "DANİ ALVES",
-        "number": 4
+        "answer": "DRAGUTİNOVİC",
+        "number": 3
       },
       {
-        "answer": "DUDA",
-        "number": 5
+        "answer": "ADRİANO",
+        "number": 6
       },
       {
-        "answer": "POULSEN",
-        "number": 8
+        "answer": "NAVAS",
+        "number": 7
       },
       {
         "answer": "KEİTA",
         "number": 21
       },
       {
-        "answer": "NAVAS",
-        "number": 7
+        "answer": "POULSEN",
+        "number": 8
+      },
+      {
+        "answer": "DUDA",
+        "number": 5
       },
       {
         "answer": "KANOUTE",
@@ -2182,20 +2182,20 @@
         "number": 29
       },
       {
-        "answer": "EVRA",
-        "number": 3
-      },
-      {
-        "answer": "VİDİC",
-        "number": 15
+        "answer": "RAFAEL",
+        "number": 21
       },
       {
         "answer": "SMALLİNG",
         "number": 12
       },
       {
-        "answer": "RAFAEL",
-        "number": 21
+        "answer": "VİDİC",
+        "number": 15
+      },
+      {
+        "answer": "EVRA",
+        "number": 3
       },
       {
         "answer": "CARRİCK",
@@ -2288,6 +2288,73 @@
       {
         "answer": "MOHAMED",
         "number": 11
+      }
+    ],
+    "difficulty": "zor"
+  },
+  {
+    "id": 35,
+    "game": "kadro-bul",
+    "activeDate": "2026-12-05",
+    "season": "2017/18",
+    "homeTeam": "Fenerbahçe",
+    "awayTeam": "Başakşehir",
+    "homeScore": 2,
+    "awayScore": 3,
+    "matchDate": "09.09.2017",
+    "league": "Süper Lig",
+    "targetTeam": "Başakşehir",
+    "teamColor": "#f28d3c",
+    "formation": [
+      1,
+      4,
+      4,
+      2
+    ],
+    "players": [
+      {
+        "answer": "VOLKAN",
+        "number": 1
+      },
+      {
+        "answer": "CLİCHY",
+        "number": 3
+      },
+      {
+        "answer": "EPUREANU",
+        "number": 6
+      },
+      {
+        "answer": "ATTAMAH",
+        "number": 4
+      },
+      {
+        "answer": "CAICARA",
+        "number": 80
+      },
+      {
+        "answer": "ELİA",
+        "number": 11
+      },
+      {
+        "answer": "MAHMUT",
+        "number": 21
+      },
+      {
+        "answer": "EMRE",
+        "number": 5
+      },
+      {
+        "answer": "VİSCA",
+        "number": 7
+      },
+      {
+        "answer": "ADEBAYOR",
+        "number": 10
+      },
+      {
+        "answer": "NAPOLEONİ",
+        "number": 18
       }
     ],
     "difficulty": "zor"
