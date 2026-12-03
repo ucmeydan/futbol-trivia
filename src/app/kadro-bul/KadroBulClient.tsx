@@ -306,8 +306,8 @@ function Jersey({
   onClick: () => void;
   showNumber?: boolean;
 }) {
-  const fill = status === 'solved' ? '#16a34a' : status === 'failed' ? '#374151' : color;
-  const fillSecondary = (status === 'solved' || status === 'failed') ? undefined : secondaryColor;
+  const fill = status === 'failed' ? '#374151' : color;
+  const fillSecondary = status === 'failed' ? undefined : secondaryColor;
   const ringClass = isActive
     ? 'ring-2 ring-white ring-offset-1 ring-offset-transparent scale-110'
     : status === 'solved'
