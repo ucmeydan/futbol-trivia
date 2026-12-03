@@ -3948,7 +3948,7 @@
     "id": 215,
     "game": "listeyi-tamamla",
     "type": "player",
-    "title": "Son 10 sezonda (2016/17–2025/26) Galatasaray'da sezonun en golcü futbolcuları?",
+    "title": "Son 10 sezonda (2016/17–2025/26) Galatasaray'da sezonun en golcü futbolcuları? (Eşitlik durumunda daha az süre alan oyuncu listede yer alır)",
     "activeDate": "2026-12-05",
     "targets": [
       "Lukas Podolski",
@@ -3961,5 +3961,47 @@
       "Victor Osimhen"
     ],
     "difficulty": "kolay"
+  },
+
+  {
+    "id": 220,
+    "game": "listeyi-tamamla",
+    "type": "player",
+    "title": "Son 10 sezonda (2016/17–2025/26) Fenerbahçe'de sezonun en golcü futbolcuları? (Eşitlik durumunda daha az süre alan oyuncu listede yer alır)",
+    "activeDate": "2026-12-10",
+    "targets": [
+      "Anderson Talisca",
+      "Youssef En Nesyri",
+      "Edin Dzeko",
+      "Enner Valencia",
+      "Serdar Dursun",
+      "Vedat Muriqi",
+      "Roberto Soldado",
+      "Giuliano",
+      "Moussa Sow"
+    ],
+    "difficulty": "kolay"
+  },
+
+  {
+    "id": 225,
+    "game": "listeyi-tamamla",
+    "type": "player",
+    "title": "Son 10 sezonda (2016/17–2025/26) Beşiktaş'ta sezonun en golcü futbolcuları? (Eşitlik durumunda daha az süre alan oyuncu listede yer alır)",
+    "activeDate": "2026-12-15",
+    "targets": [
+      "Tammy Abraham",
+      "Ciro Immobile",
+      "Vincent Aboubakar",
+      "Cenk Tosun",
+      "Michy Batshuayi",
+      "Cyle Larin",
+      "Burak Yılmaz",
+      "Anderson Talisca"
+
+    ],
+    "difficulty": "kolay"
   }
+
+
 ]
