@@ -150,11 +150,30 @@ function isLightColor(c: string) {
   return ['#ffffff', '#FFFFFF', '#FDE100', '#FFDD00', '#F7A014', '#6CABDD', '#FEBE10'].includes(c);
 }
 
+// ─── LetterDashes ─────────────────────────────────────────────────────────────
+function LetterDashes({ answer }: { answer: string }) {
+  const words = answer.split(' ');
+  return (
+    <View style={{ alignItems: 'center', gap: 2 }}>
+      {words.map((word, wi) => {
+        const letters = [...word].filter((ch) => ch !== "'");
+        return (
+          <View key={wi} style={{ flexDirection: 'row', gap: 2, alignItems: 'flex-end' }}>
+            {letters.map((_, ci) => (
+              <View key={ci} style={{ width: 5, height: 1.5, backgroundColor: 'rgba(255,255,255,0.6)', borderRadius: 1 }} />
+            ))}
+          </View>
+        );
+      })}
+    </View>
+  );
+}
+
 // ─── JerseyView ───────────────────────────────────────────────────────────────
 function JerseyView({
-  number, primaryColor, size, showNumber = true,
+  number, primaryColor, secondaryColor, size, showNumber = true,
 }: {
-  number: number; primaryColor: string; size: 'sm' | 'lg'; showNumber?: boolean;
+  number: number; primaryColor: string; secondaryColor?: string; size: 'sm' | 'lg'; showNumber?: boolean;
 }) {
   const w = size === 'lg' ? 64 : 46;
   const h = size === 'lg' ? 70 : 50;
@@ -163,7 +182,7 @@ function JerseyView({
   const collarH = Math.round(h * 0.2);
   const collarW = Math.round(w * 0.3);
   const shoulderW = Math.round((w - bodyW) / 2) + 2;
-  const numSize = size === 'lg' ? 16 : 13;
+  const numSize = size === 'lg' ? 17 : 14;
   const numColor = isLightColor(primaryColor) ? '#000000' : '#ffffff';
 
   return (
@@ -172,21 +191,18 @@ function JerseyView({
       <View style={{
         position: 'absolute', top: 0, left: 0,
         width: shoulderW, height: collarH + 4,
-        backgroundColor: primaryColor,
-        borderBottomLeftRadius: 3,
+        backgroundColor: primaryColor, borderBottomLeftRadius: 3,
       }} />
       <View style={{
         position: 'absolute', top: 0, right: 0,
         width: shoulderW, height: collarH + 4,
-        backgroundColor: primaryColor,
-        borderBottomRightRadius: 3,
+        backgroundColor: primaryColor, borderBottomRightRadius: 3,
       }} />
       {/* Collar */}
       <View style={{
         width: collarW, height: collarH,
         backgroundColor: primaryColor,
-        borderBottomLeftRadius: 6, borderBottomRightRadius: 6,
-        zIndex: 2,
+        borderBottomLeftRadius: 6, borderBottomRightRadius: 6, zIndex: 2,
       }} />
       {/* Body */}
       <View style={{
@@ -194,7 +210,20 @@ function JerseyView({
         overflow: 'hidden', marginTop: -2,
         borderWidth: 1, borderColor: 'rgba(0,0,0,0.15)',
       }}>
-        <View style={{ flex: 1, backgroundColor: primaryColor }} />
+        {secondaryColor ? (
+          <>
+            {/* Vertical stripes */}
+            <View style={{ ...StyleSheet.absoluteFillObject, flexDirection: 'row' }}>
+              {[0, 1, 2, 3, 4, 5, 6, 7].map((i) => (
+                <View key={i} style={{ flex: 1, backgroundColor: i % 2 === 0 ? primaryColor : secondaryColor }} />
+              ))}
+            </View>
+            {/* Solid center panel so number stays readable */}
+            <View style={{ position: 'absolute', top: 0, bottom: 0, left: '28%', right: '28%', backgroundColor: primaryColor }} />
+          </>
+        ) : (
+          <View style={{ flex: 1, backgroundColor: primaryColor }} />
+        )}
       </View>
       {showNumber && (
         <Text style={{
@@ -212,12 +241,13 @@ function JerseyView({
 
 // ─── PlayerJersey ─────────────────────────────────────────────────────────────
 function PlayerJersey({
-  number, primaryColor, status, isActive, onPress, showNumber,
+  number, primaryColor, secondaryColor, status, isActive, onPress, showNumber,
 }: {
-  number: number; primaryColor: string;
+  number: number; primaryColor: string; secondaryColor?: string;
   status: 'pending' | 'solved' | 'failed'; isActive: boolean; onPress: () => void; showNumber?: boolean;
 }) {
   const fillPrimary = status === 'solved' ? '#16a34a' : status === 'failed' ? '#374151' : primaryColor;
+  const fillSecondary = (status === 'solved' || status === 'failed') ? undefined : secondaryColor;
   const borderColor = isActive ? 'rgba(255,255,255,0.9)' : status === 'solved' ? 'rgba(74,222,128,0.4)' : 'rgba(255,255,255,0.08)';
 
   return (
@@ -230,7 +260,7 @@ function PlayerJersey({
         transform: [{ scale: isActive ? 1.1 : 1.0 }],
       }}
     >
-      <JerseyView number={number} primaryColor={fillPrimary} size="sm" showNumber={showNumber} />
+      <JerseyView number={number} primaryColor={fillPrimary} secondaryColor={fillSecondary} size="sm" showNumber={showNumber} />
     </TouchableOpacity>
   );
 }
@@ -703,7 +733,7 @@ export default function KadroBul({ difficulty, navigation }: Props) {
           </TouchableOpacity>
         </View>
         <View style={{ alignItems: 'center', marginBottom: 12 }}>
-          <JerseyView number={player.number} primaryColor={teamColors.primary} size="lg" showNumber />
+          <JerseyView number={player.number} primaryColor={teamColors.primary} secondaryColor={currentMatch.teamColorSecondary} size="lg" showNumber />
           <Text style={{ color: '#64748b', fontSize: 12, fontWeight: '600', marginTop: 6 }}>
             {ps.guesses.length}/{MAX_GUESSES} tahmin · {answer.length} harf
           </Text>
@@ -816,28 +846,28 @@ export default function KadroBul({ difficulty, navigation }: Props) {
                     <PlayerJersey
                       number={player.number}
                       primaryColor={teamColors.primary}
+                      secondaryColor={currentMatch.teamColorSecondary}
                       status={ps.status}
                       isActive={activePlayerIdx === idx}
                       onPress={() => ps.status === 'pending' ? handleSelectPlayer(idx) : undefined}
                       showNumber
                     />
-                    <View style={{ alignItems: 'center', minWidth: 40 }}>
-                      {ps.status === 'solved' ? (
-                        <Text style={{ fontSize: 8, color: '#4ade80', fontWeight: '700', lineHeight: 11 }}>{player.answer}</Text>
-                      ) : ps.status === 'failed' ? (
-                        <Text style={{ fontSize: 8, color: '#64748b', fontWeight: '600', lineHeight: 11 }}>{player.answer}</Text>
-                      ) : (
-                        <Text style={{ color: 'rgba(255,255,255,0.2)', letterSpacing: 2, fontSize: 7 }}>
-                          {'·'.repeat(stripForGuess(player.answer).length)}
-                        </Text>
-                      )}
+                    <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 3, minWidth: 46 }}>
+                      <View style={{ flex: 1, alignItems: 'center' }}>
+                        {ps.status === 'solved' ? (
+                          <Text style={{ fontSize: 8, color: '#4ade80', fontWeight: '700', lineHeight: 11, textAlign: 'center' }}>{player.answer}</Text>
+                        ) : ps.status === 'failed' ? (
+                          <Text style={{ fontSize: 8, color: '#64748b', fontWeight: '600', lineHeight: 11, textAlign: 'center' }}>{player.answer}</Text>
+                        ) : (
+                          <LetterDashes answer={player.answer} />
+                        )}
+                      </View>
                       {ps.guesses.length > 0 && (
                         <View style={{
-                          paddingHorizontal: 3, paddingVertical: 1, borderRadius: 3,
-                          backgroundColor: ps.status === 'solved' ? 'rgba(74,222,128,0.15)' : 'rgba(71,85,105,0.4)',
-                          borderWidth: 1, borderColor: ps.status === 'solved' ? 'rgba(74,222,128,0.3)' : 'rgba(71,85,105,0.5)',
+                          minWidth: 14, height: 14, backgroundColor: '#000000',
+                          borderRadius: 2, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 2,
                         }}>
-                          <Text style={{ fontSize: 7, fontWeight: '700', color: ps.status === 'solved' ? '#4ade80' : '#64748b' }}>
+                          <Text style={{ fontSize: 7, fontWeight: '900', color: ps.status === 'solved' ? '#4ade80' : '#94a3b8' }}>
                             {ps.guesses.length}
                           </Text>
                         </View>
