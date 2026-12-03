@@ -203,7 +203,7 @@ function LetterDashes({ answer }: { answer: string }) {
         return (
           <div key={wi} style={{ display: 'flex', flexDirection: 'row', gap: 2, alignItems: 'flex-end' }}>
             {letters.map((_, ci) => (
-              <div key={ci} style={{ width: 5, height: 1.5, backgroundColor: 'rgba(255,255,255,0.5)', borderRadius: 1 }} />
+              <div key={ci} style={{ width: 6, height: 2.5, backgroundColor: 'rgba(255,255,255,0.9)', borderRadius: 1 }} />
             ))}
           </div>
         );
@@ -314,7 +314,7 @@ function Jersey({
     ? 'ring-1 ring-green-500/50'
     : status === 'failed'
     ? 'ring-1 ring-slate-600/50'
-    : 'ring-1 ring-white/10 hover:ring-white/25';
+    : '';
   const shadowStyle = isActive
     ? { filter: 'drop-shadow(0 0 7px rgba(255,255,255,0.65))' }
     : { filter: 'drop-shadow(0 2px 4px rgba(0,0,0,0.55))' };
