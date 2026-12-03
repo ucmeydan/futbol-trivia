@@ -2442,5 +2442,62 @@
       }
     ],
     "difficulty": "kolay"
+  },
+  {
+    "id": 38,
+    "activeDate": "2026-12-06",
+    "match": "Beşiktaş 0-0 Samsunspor",
+    "matchDate": "18.01.2025",
+    "league": "Süper Lig",
+    "team": "Beşiktaş",
+    "teamColor": "#1a1a1a",
+    "formation": [1, 4, 2, 3, 1],
+    "players": [
+      {
+        "answer": "ERSİN",
+        "number": 34
+      },
+      {
+        "answer": "MASUAKU",
+        "number": 26
+      },
+      {
+        "answer": "EMİRHAN",
+        "number": 53
+      },
+      {
+        "answer": "UDUOKHAI",
+        "number": 14
+      },
+      {
+        "answer": "SVENSSON",
+        "number": 2
+      },
+      {
+        "answer": "AL-MUSRATİ",
+        "number": 6
+      },
+      {
+        "answer": "FERNANDES",
+        "number": 83
+      },
+      {
+        "answer": "RAFA SİLVA",
+        "number": 27
+      },
+      {
+        "answer": "JOÃO MARİO",
+        "number": 18
+      },
+      {
+        "answer": "RAŞİCA",
+        "number": 7
+      },
+      {
+        "answer": "İMMOBİLE",
+        "number": 17
+      }
+    ],
+    "difficulty": "kolay"
   }
 ]
