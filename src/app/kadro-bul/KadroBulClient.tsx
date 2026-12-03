@@ -194,31 +194,72 @@ function getDistKey(total: number): DistKey {
 
 // ─── Sub-components ───────────────────────────────────────────────────────────
 
+function LetterDashes({ answer }: { answer: string }) {
+  const words = answer.split(' ');
+  return (
+    <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 2 }}>
+      {words.map((word, wi) => {
+        const letters = [...word].filter((ch) => ch !== "'");
+        return (
+          <div key={wi} style={{ display: 'flex', flexDirection: 'row', gap: 2, alignItems: 'flex-end' }}>
+            {letters.map((_, ci) => (
+              <div key={ci} style={{ width: 5, height: 1.5, backgroundColor: 'rgba(255,255,255,0.5)', borderRadius: 1 }} />
+            ))}
+          </div>
+        );
+      })}
+    </div>
+  );
+}
+
 function JerseySvg({
   number,
   fill,
+  secondaryColor,
   size,
   showNumber = true,
 }: {
   number: number;
   fill: string;
+  secondaryColor?: string;
   size: 'sm' | 'lg';
   showNumber?: boolean;
 }) {
   const [w, h] = size === 'lg' ? [80, 84] : [52, 55];
   const bodyPath = "M22,5 L11,9 L2,24 L2,35 L12,31 L13,52 L43,52 L44,31 L54,35 L54,24 L45,9 L34,5 Q28,15 22,5Z";
-  const isLight = (c: string) => ['#ffffff','#FFFFFF','#FDE100','#FFDD00','#F7A014','#6CABDD','#D4AF37'].includes(c);
+  const isLight = (c: string) => ['#ffffff','#FFFFFF','#FDE100','#FFDD00','#F7A014','#6CABDD','#D4AF37','#f28d3c'].includes(c);
   const numColor = isLight(fill) ? '#000000' : '#ffffff';
+  const clipId = `jc-${number}-${size}`;
+  const patternId = `jp-${number}-${size}`;
 
   return (
     <svg viewBox="0 0 56 58" width={w} height={h}>
-      <path
-        d={bodyPath}
-        fill={fill}
-        stroke="rgba(0,0,0,0.18)"
-        strokeWidth="0.9"
-        strokeLinejoin="round"
-      />
+      <defs>
+        <clipPath id={clipId}>
+          <path d={bodyPath} />
+        </clipPath>
+        {secondaryColor && (
+          <pattern id={patternId} x="0" y="0" width="8" height="58" patternUnits="userSpaceOnUse">
+            <rect x="0" y="0" width="4" height="58" fill={fill} />
+            <rect x="4" y="0" width="4" height="58" fill={secondaryColor} />
+          </pattern>
+        )}
+      </defs>
+      {secondaryColor ? (
+        <>
+          <rect x="0" y="0" width="56" height="58" fill={`url(#${patternId})`} clipPath={`url(#${clipId})`} />
+          <rect x="15.68" y="0" width="24.64" height="58" fill={fill} clipPath={`url(#${clipId})`} />
+          <path d={bodyPath} fill="none" stroke="rgba(0,0,0,0.18)" strokeWidth="0.9" strokeLinejoin="round" />
+        </>
+      ) : (
+        <path
+          d={bodyPath}
+          fill={fill}
+          stroke="rgba(0,0,0,0.18)"
+          strokeWidth="0.9"
+          strokeLinejoin="round"
+        />
+      )}
       <path
         d="M22,5 L11,9 L2,24 L2,31 L12,28 L13,38 L43,38 L44,28 L54,31 L54,24 L45,9 L34,5 Q28,15 22,5Z"
         fill="rgba(255,255,255,0.07)"
@@ -251,6 +292,7 @@ function JerseySvg({
 function Jersey({
   number,
   color,
+  secondaryColor,
   status,
   isActive,
   onClick,
@@ -258,12 +300,14 @@ function Jersey({
 }: {
   number: number;
   color: string;
+  secondaryColor?: string;
   status: 'pending' | 'solved' | 'failed';
   isActive: boolean;
   onClick: () => void;
   showNumber?: boolean;
 }) {
   const fill = status === 'solved' ? '#16a34a' : status === 'failed' ? '#374151' : color;
+  const fillSecondary = (status === 'solved' || status === 'failed') ? undefined : secondaryColor;
   const ringClass = isActive
     ? 'ring-2 ring-white ring-offset-1 ring-offset-transparent scale-110'
     : status === 'solved'
@@ -282,7 +326,7 @@ function Jersey({
       aria-label={`Oyuncu #${number}`}
       style={shadowStyle}
     >
-      <JerseySvg number={number} fill={fill} size="sm" showNumber={showNumber} />
+      <JerseySvg number={number} fill={fill} secondaryColor={fillSecondary} size="sm" showNumber={showNumber} />
     </button>
   );
 }
@@ -888,6 +932,7 @@ export default function KadroBulClient({ difficulty }: { difficulty: 'kolay' | '
               <JerseySvg
                 number={player.number}
                 fill={guessingTeamColors.primary}
+                secondaryColor={currentMatch.teamColorSecondary}
                 size="lg"
                 showNumber
               />
@@ -1037,31 +1082,31 @@ export default function KadroBulClient({ difficulty }: { difficulty: 'kolay' | '
                     <Jersey
                       number={player.number}
                       color={teamColors.primary}
+                      secondaryColor={currentMatch.teamColorSecondary}
                       status={ps.status}
                       isActive={activePlayerIdx === idx}
                       onClick={() => ps.status === 'pending' ? handleSelectPlayer(idx) : undefined}
                       showNumber
                     />
-                    <div className="flex flex-col items-center gap-0.5" style={{ minWidth: 40 }}>
-                      {ps.status === 'solved' ? (
-                        <span className="leading-none" style={{ fontSize: 10, color: '#4ade80', fontWeight: 700 }}>{player.answer}</span>
-                      ) : ps.status === 'failed' ? (
-                        <span className="leading-none" style={{ fontSize: 10, color: '#64748b', fontWeight: 600 }}>{player.answer}</span>
-                      ) : (
-                        <span style={{ color: 'rgba(255,255,255,0.2)', letterSpacing: '2px', fontSize: 8 }}>
-                          {'·'.repeat(stripForGuess(player.answer).length)}
-                        </span>
-                      )}
+                    <div className="flex flex-row items-center justify-center gap-1" style={{ minWidth: 46 }}>
+                      <div className="flex flex-col items-center flex-1">
+                        {ps.status === 'solved' ? (
+                          <span className="leading-none text-center" style={{ fontSize: 10, color: '#4ade80', fontWeight: 700 }}>{player.answer}</span>
+                        ) : ps.status === 'failed' ? (
+                          <span className="leading-none text-center" style={{ fontSize: 10, color: '#64748b', fontWeight: 600 }}>{player.answer}</span>
+                        ) : (
+                          <LetterDashes answer={player.answer} />
+                        )}
+                      </div>
                       {ps.guesses.length > 0 && (
-                        <span style={{
-                          fontSize: 8, fontWeight: 700, lineHeight: 1,
-                          padding: '1px 4px', borderRadius: 3,
-                          backgroundColor: ps.status === 'solved' ? 'rgba(74,222,128,0.15)' : 'rgba(71,85,105,0.4)',
-                          color: ps.status === 'solved' ? '#4ade80' : '#64748b',
-                          border: `1px solid ${ps.status === 'solved' ? 'rgba(74,222,128,0.3)' : 'rgba(71,85,105,0.5)'}`,
+                        <div style={{
+                          minWidth: 14, height: 14, backgroundColor: '#000000',
+                          borderRadius: 2, display: 'flex', alignItems: 'center', justifyContent: 'center', padding: '0 2px',
                         }}>
-                          {ps.guesses.length}
-                        </span>
+                          <span style={{ fontSize: 8, fontWeight: 900, color: ps.status === 'solved' ? '#4ade80' : '#94a3b8' }}>
+                            {ps.guesses.length}
+                          </span>
+                        </div>
                       )}
                     </div>
                   </div>
