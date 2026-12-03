@@ -2223,8 +2223,7 @@
     ],
     "difficulty": "kolay"
   },
-
-   {
+  {
     "id": 34,
     "game": "kadro-bul",
     "activeDate": "2026-12-04",
@@ -2288,6 +2287,74 @@
       {
         "answer": "OSİMHEN",
         "number": 45
+      }
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 35,
+    "game": "kadro-bul",
+    "activeDate": "2026-12-05",
+    "season": "2017/18",
+    "homeTeam": "Fenerbahçe",
+    "awayTeam": "Başakşehir",
+    "homeScore": 2,
+    "awayScore": 3,
+    "matchDate": "09.09.2017",
+    "league": "Süper Lig",
+    "targetTeam": "Fenerbahçe",
+    "teamColor": "#FFDD00",
+    "formation": [
+      1,
+      4,
+      2,
+      3,
+      1
+    ],
+    "players": [
+      {
+        "answer": "VOLKAN",
+        "number": 1
+      },
+      {
+        "answer": "İSMAİL",
+        "number": 6
+      },
+      {
+        "answer": "NETO",
+        "number": 14
+      },
+      {
+        "answer": "SKRTEL",
+        "number": 37
+      },
+      {
+        "answer": "İSLA",
+        "number": 4
+      },
+      {
+        "answer": "OZAN",
+        "number": 8
+      },
+      {
+        "answer": "SOUZA",
+        "number": 89
+      },
+      {
+        "answer": "VALBUENA",
+        "number": 28
+      },
+      {
+        "answer": "GİULİANO",
+        "number": 20
+      },
+      {
+        "answer": "DİRAR",
+        "number": 17
+      },
+      {
+        "answer": "SOLDADO",
+        "number": 99
       }
     ],
     "difficulty": "kolay"
@@ -2360,5 +2427,4 @@
     ],
     "difficulty": "kolay"
   }
- 
 ]

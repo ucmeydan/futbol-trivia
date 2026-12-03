@@ -75,7 +75,7 @@
     "id": 3,
     "game": "kariyer-yolu",
     "activeDate": "2026-04-02",
-    "correctPlayer": "Bright Osayi-Samuel",
+    "correctPlayer": "Bright Osayi Samuel",
     "career": [
       {
         "season": "2014–2018",
@@ -552,7 +552,7 @@
     "id": 14,
     "game": "kariyer-yolu",
     "activeDate": "2026-04-13",
-    "correctPlayer": "Sebastien Frey",
+    "correctPlayer": "Sébastien Frey",
     "career": [
       {
         "season": "1997–1998",
@@ -6748,6 +6748,2340 @@
         "team": "Pogon Szczesin",
         "apps": "45",
         "goals": "10"
+      }
+    ],
+    "difficulty": "zor"
+  },
+  {
+    "id": 171,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-10-11",
+    "correctPlayer": "Pione Sisto",
+    "career": [
+      {
+        "season": "2013-2016",
+        "team": "Midtjylland",
+        "apps": "113",
+        "goals": "31"
+      },
+      {
+        "season": "2016-2020",
+        "team": "Celta Vigo",
+        "apps": "135",
+        "goals": "18"
+      },
+      {
+        "season": "2020-2023",
+        "team": "Midtjylland",
+        "apps": "101",
+        "goals": "15"
+      },
+      {
+        "season": "2023-2024",
+        "team": "Alanyaspor",
+        "apps": "23",
+        "goals": "2"
+      },
+      {
+        "season": "2024-2026",
+        "team": "Aris",
+        "apps": "32",
+        "goals": "0"
+      },
+      {
+        "season": "2026-2026",
+        "team": "Larisa",
+        "apps": "10",
+        "goals": "0"
+      }
+    ],
+    "difficulty": "zor"
+  },
+  {
+    "id": 172,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-10-12",
+    "correctPlayer": "Mahamadou Susoho",
+    "career": [
+      {
+        "season": "2021-2023",
+        "team": "Manchester City U18",
+        "apps": "17",
+        "goals": "1"
+      },
+      {
+        "season": "2023-2026",
+        "team": "Manchester City U21",
+        "apps": "25",
+        "goals": "3"
+      },
+      {
+        "season": "2024-2025",
+        "team": "Peterbrough (kiralık)",
+        "apps": "17",
+        "goals": "1"
+      },
+      {
+        "season": "2025-2025",
+        "team": "Livingston (kiralık)",
+        "apps": "19",
+        "goals": "1"
+      },
+      {
+        "season": "2026-",
+        "team": "Kocaelispor",
+        "apps": "15",
+        "goals": "0"
+      }
+    ],
+    "difficulty": "zor"
+  },
+  {
+    "id": 173,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-10-13",
+    "correctPlayer": "Rhaldney",
+    "career": [
+      {
+        "season": "2018-2022",
+        "team": "Nautico",
+        "apps": "120",
+        "goals": "4"
+      },
+      {
+        "season": "2022-2025",
+        "team": "Atletico Goianense",
+        "apps": "140",
+        "goals": "6"
+      },
+      {
+        "season": "2025-",
+        "team": "Göztepe",
+        "apps": "26",
+        "goals": "2"
+      },
+      {
+        "season": "2026-2026",
+        "team": "Alverca (kiralık)",
+        "apps": "14",
+        "goals": "1"
+      }
+    ],
+    "difficulty": "zor"
+  },
+  {
+    "id": 174,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-10-14",
+    "correctPlayer": "Jakub Kaluzinski",
+    "career": [
+      {
+        "season": "2018-2020",
+        "team": "Lechia Gdansk U19",
+        "apps": "19",
+        "goals": "3"
+      },
+      {
+        "season": "2020–2023",
+        "team": "Lechia Gdansk",
+        "apps": "67",
+        "goals": "3"
+      },
+      {
+        "season": "2023–2025",
+        "team": "Antalyaspor",
+        "apps": "79",
+        "goals": "0"
+      },
+      {
+        "season": "2025-",
+        "team": "Başakşehir",
+        "apps": "18",
+        "goals": "0"
+      }
+    ],
+    "difficulty": "zor"
+  },
+  {
+    "id": 175,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-10-15",
+    "correctPlayer": "Atınç Nukan",
+    "career": [
+      {
+        "season": "2009-2015",
+        "team": "Beşiktaş",
+        "apps": "21",
+        "goals": "1"
+      },
+      {
+        "season": "2013–2014",
+        "team": "Dardanelspor (kiralık)",
+        "apps": "20",
+        "goals": "1"
+      },
+      {
+        "season": "2015–2016",
+        "team": "Leipzig",
+        "apps": "14",
+        "goals": "1"
+      },
+      {
+        "season": "2016–2018",
+        "team": "Beşiktaş (kiralık)",
+        "apps": "16",
+        "goals": "1"
+      },
+      {
+        "season": "2019–2024",
+        "team": "Göztepe",
+        "apps": "108",
+        "goals": "10"
+      },
+      {
+        "season": "2024–2026",
+        "team": "Bandırmaspor",
+        "apps": "74",
+        "goals": "6"
+      },
+      {
+        "season": "2026-",
+        "team": "Fatih Karagümrük",
+        "apps": "3",
+        "goals": "0"
+      }
+    ],
+    "difficulty": "zor"
+  },
+  {
+    "id": 176,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-04-20",
+    "correctPlayer": "Ryan Mendes",
+    "career": [
+      {
+        "season": "2009-2012",
+        "team": "Le Havre",
+        "apps": "95",
+        "goals": "24"
+      },
+      {
+        "season": "2012–2017",
+        "team": "Lille",
+        "apps": "74",
+        "goals": "9"
+      },
+      {
+        "season": "2015–2016",
+        "team": "Nottingham Forest(kiralık)",
+        "apps": "32",
+        "goals": "2"
+      },
+      {
+        "season": "2017–2018",
+        "team": "Kayserispor",
+        "apps": "46",
+        "goals": "8"
+      },
+      {
+        "season": "2018-2020",
+        "team": "Al Sharjah",
+        "apps": "50",
+        "goals": "22"
+      },
+      {
+        "season": "2020-2023",
+        "team": "Al-Nasr (BAE)",
+        "apps": "86",
+        "goals": "17"
+      },
+      {
+        "season": "2023–2024",
+        "team": "Fatih Karagümrük",
+        "apps": "26",
+        "goals": "6"
+      },
+      {
+        "season": "2024-2025",
+        "team": "Kocaelispor",
+        "apps": "39",
+        "goals": "12"
+      },
+      {
+        "season": "2025-2026",
+        "team": "Iğdır FK",
+        "apps": "33",
+        "goals": "5"
+      },
+      {
+        "season": "2026-",
+        "team": "RS Berkane",
+        "apps": "2",
+        "goals": "0"
+      }
+    ],
+    "difficulty": "zor"
+  },
+  {
+    "id": 177,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-10-17",
+    "correctPlayer": "Sébastien Frey",
+    "career": [
+      {
+        "season": "1997–1998",
+        "team": "Cannes",
+        "apps": "23",
+        "goals": "0"
+      },
+      {
+        "season": "1998–2003",
+        "team": "Inter",
+        "apps": "47",
+        "goals": "0"
+      },
+      {
+        "season": "1999–2000",
+        "team": "Hellas Verona (kiralık)",
+        "apps": "31",
+        "goals": "0"
+      },
+      {
+        "season": "2001–2003",
+        "team": "Parma (kiralık)",
+        "apps": "78",
+        "goals": "0"
+      },
+      {
+        "season": "2003–2005",
+        "team": "Parma",
+        "apps": "80",
+        "goals": "0"
+      },
+      {
+        "season": "2005–2006",
+        "team": "Fiorentina (kiralık)",
+        "apps": "23",
+        "goals": "0"
+      },
+      {
+        "season": "2006–2011",
+        "team": "Fiorentina",
+        "apps": "195",
+        "goals": "0"
+      },
+      {
+        "season": "2011–2013",
+        "team": "Genoa",
+        "apps": "76",
+        "goals": "0"
+      },
+      {
+        "season": "2013–2015",
+        "team": "Bursaspor",
+        "apps": "39",
+        "goals": "0"
+      }
+    ],
+    "difficulty": "zor"
+  },
+  {
+    "id": 178,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-10-18",
+    "correctPlayer": "Rafael Luis",
+    "career": [
+      {
+        "season": "2022–",
+        "team": "Benfica B",
+        "apps": "59",
+        "goals": "0"
+      },
+      {
+        "season": "2025-2026",
+        "team": "Strasbourg (kiralık)",
+        "apps": "18",
+        "goals": "0"
+      },
+      {
+        "season": "2026-",
+        "team": "Gençlerbirliği (kiralık)",
+        "apps": "5",
+        "goals": "1"
+      }
+    ],
+    "difficulty": "zor"
+  },
+  {
+    "id": 179,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-10-19",
+    "correctPlayer": "Andrei Borza",
+    "career": [
+      {
+        "season": "2022–2023",
+        "team": "Farul",
+        "apps": "45",
+        "goals": "3"
+      },
+      {
+        "season": "2023-2026",
+        "team": "Rapid 1923",
+        "apps": "100",
+        "goals": "3"
+      },
+      {
+        "season": "2026-",
+        "team": "Çorum FK",
+        "apps": "8",
+        "goals": "1"
+      }
+    ],
+    "difficulty": "zor"
+  },
+  {
+    "id": 180,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-10-20",
+    "correctPlayer": "Baran Gezek",
+    "career": [
+      {
+        "season": "2022–2026",
+        "team": "Kayserispor",
+        "apps": "41",
+        "goals": "1"
+      },
+      {
+        "season": "2025-2026",
+        "team": "Eyüpspor (kiralık)",
+        "apps": "19",
+        "goals": "0"
+      },
+      {
+        "season": "2026-",
+        "team": "Alanyaspor",
+        "apps": "8",
+        "goals": "0"
+      }
+    ],
+    "difficulty": "zor"
+  },
+  {
+    "id": 181,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-10-21",
+    "correctPlayer": "Josh Simpson",
+    "career": [
+      {
+        "season": "2004–2006",
+        "team": "Millwall",
+        "apps": "48",
+        "goals": "2"
+      },
+      {
+        "season": "2006-2009",
+        "team": "Kaiserslautern",
+        "apps": "65",
+        "goals": "12"
+      },
+      {
+        "season": "2009-2012",
+        "team": "Manisaspor",
+        "apps": "89",
+        "goals": "23"
+      },
+      {
+        "season": "2012-2014",
+        "team": "Young Boys",
+        "apps": "11",
+        "goals": "0"
+      }
+    ],
+    "difficulty": "zor"
+  },
+  {
+    "id": 182,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-10-22",
+    "correctPlayer": "Darius Vassell",
+    "career": [
+      {
+        "season": "1998–2006",
+        "team": "Aston Villa",
+        "apps": "201",
+        "goals": "45"
+      },
+      {
+        "season": "2006–2009",
+        "team": "Manchester City",
+        "apps": "124",
+        "goals": "22"
+      },
+      {
+        "season": "2009–2010",
+        "team": "Ankaragücü",
+        "apps": "25",
+        "goals": "4"
+      },
+      {
+        "season": "2010–2011",
+        "team": "Leicester City",
+        "apps": "45",
+        "goals": "6"
+      }
+    ],
+    "difficulty": "zor"
+  },
+  {
+    "id": 183,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-10-23",
+    "correctPlayer": "Nacer Chadli",
+    "career": [
+      {
+        "season": "2007–2010",
+        "team": "AGOVV",
+        "apps": "95",
+        "goals": "29"
+      },
+      {
+        "season": "2010–2013",
+        "team": "Twente",
+        "apps": "123",
+        "goals": "40"
+      },
+      {
+        "season": "2013–2016",
+        "team": "Tottenham",
+        "apps": "119",
+        "goals": "25"
+      },
+      {
+        "season": "2016–2018",
+        "team": "West Brom",
+        "apps": "38",
+        "goals": "6"
+      },
+      {
+        "season": "2018–2020",
+        "team": "Monaco",
+        "apps": "22",
+        "goals": "0"
+      },
+      {
+        "season": "2019–2020",
+        "team": "Anderlecht (kiralık)",
+        "apps": "19",
+        "goals": "8"
+      },
+      {
+        "season": "2020–2023",
+        "team": "Başakşehir",
+        "apps": "51",
+        "goals": "6"
+      },
+      {
+        "season": "2022–2023",
+        "team": "Westerlo (kiralık)",
+        "apps": "27",
+        "goals": "6"
+      },
+      {
+        "season": "2023–2024",
+        "team": "Westerlo",
+        "apps": "19",
+        "goals": "0"
+      }
+    ],
+    "difficulty": "zor"
+  },
+  {
+    "id": 184,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-10-24",
+    "correctPlayer": "Patryk Szysz",
+    "career": [
+      {
+        "season": "2014–2018",
+        "team": "Gornik Leczna",
+        "apps": "57",
+        "goals": "23"
+      },
+      {
+        "season": "2016–2017",
+        "team": "Motor Lublin (kiralık)",
+        "apps": "24",
+        "goals": "4"
+      },
+      {
+        "season": "2018–2022",
+        "team": "Zaglebie Lubin",
+        "apps": "107",
+        "goals": "25"
+      },
+      {
+        "season": "2022–2025",
+        "team": "Başakşehir",
+        "apps": "44",
+        "goals": "6"
+      },
+      {
+        "season": "2025–2026",
+        "team": "Arka Gdynia",
+        "apps": "25",
+        "goals": "0"
+      },
+      {
+        "season": "2026–",
+        "team": "Odra Opole",
+        "apps": "12",
+        "goals": "3"
+      }
+    ],
+    "difficulty": "zor"
+  },
+  {
+    "id": 185,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-10-25",
+    "correctPlayer": "Attila Mocsi",
+    "career": [
+      {
+        "season": "2017–2020",
+        "team": "Videoton",
+        "apps": "3",
+        "goals": "0"
+      },
+      {
+        "season": "2020–2022",
+        "team": "Haladas",
+        "apps": "56",
+        "goals": "2"
+      },
+      {
+        "season": "2022–2023",
+        "team": "Zalaegerszeg",
+        "apps": "51",
+        "goals": "1"
+      },
+      {
+        "season": "2023–",
+        "team": "Rizespor",
+        "apps": "100",
+        "goals": "4"
+      }
+    ],
+    "difficulty": "zor"
+  },
+  {
+    "id": 186,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-10-26",
+    "correctPlayer": "Arda Kızıldağ",
+    "career": [
+      {
+        "season": "2017–2022",
+        "team": "Gençlerbirliği",
+        "apps": "62",
+        "goals": "2"
+      },
+      {
+        "season": "2017–2019",
+        "team": "Hacettepe (kiralık)",
+        "apps": "36",
+        "goals": "1"
+      },
+      {
+        "season": "2022–",
+        "team": "Gaziantep FK",
+        "apps": "100",
+        "goals": "9"
+      },
+      {
+        "season": "2023–2023",
+        "team": "Ankaragücü (kiralık)",
+        "apps": "9",
+        "goals": "0"
+      }
+    ],
+    "difficulty": "zor"
+  },
+  {
+    "id": 187,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-10-27",
+    "correctPlayer": "Pedro Malheiro",
+    "career": [
+      {
+        "season": "2020–2024",
+        "team": "Boavista",
+        "apps": "79",
+        "goals": "2"
+      },
+      {
+        "season": "2024–2025",
+        "team": "Trabzonspor",
+        "apps": "43",
+        "goals": "6"
+      },
+      {
+        "season": "2025–",
+        "team": "Al Wasl",
+        "apps": "44",
+        "goals": "5"
+      }
+    ],
+    "difficulty": "zor"
+  },
+  {
+    "id": 188,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-10-28",
+    "correctPlayer": "Arif Kocaman",
+    "career": [
+      {
+        "season": "2021–2022",
+        "team": "Sakaryaspor",
+        "apps": "3",
+        "goals": "0"
+      },
+      {
+        "season": "2022–2026",
+        "team": "Kayserispor",
+        "apps": "59",
+        "goals": "2"
+      },
+      {
+        "season": "2026–2026",
+        "team": "Sakaryaspor (kiralık)",
+        "apps": "12",
+        "goals": "0"
+      },
+      {
+        "season": "2026–",
+        "team": "Antalyaspor",
+        "apps": "0",
+        "goals": "0"
+      }
+    ],
+    "difficulty": "zor"
+  },
+  {
+    "id": 189,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-10-29",
+    "correctPlayer": "Taha Şahin",
+    "career": [
+      {
+        "season": "2018–2019",
+        "team": "Kasımpaşa U21",
+        "apps": "25",
+        "goals": "0"
+      },
+      {
+        "season": "2019–2021",
+        "team": "Aksaray Belediyespor",
+        "apps": "61",
+        "goals": "4"
+      },
+      {
+        "season": "2021–2022",
+        "team": "Manisa FK",
+        "apps": "54",
+        "goals": "2"
+      },
+      {
+        "season": "2023–",
+        "team": "Rizespor",
+        "apps": "107",
+        "goals": "2"
+      }
+    ],
+    "difficulty": "zor"
+  },
+  {
+    "id": 190,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-10-30",
+    "correctPlayer": "Engin İpekoğlu",
+    "career": [
+      {
+        "season": "1978–1982",
+        "team": "Prater SV",
+        "apps": "48",
+        "goals": "0"
+      },
+      {
+        "season": "1982–1989",
+        "team": "Sakaryaspor",
+        "apps": "105",
+        "goals": "0"
+      },
+      {
+        "season": "1989–1991",
+        "team": "Beşiktaş",
+        "apps": "75",
+        "goals": "0"
+      },
+      {
+        "season": "1991–1996",
+        "team": "Fenerbahçe",
+        "apps": "131",
+        "goals": "0"
+      },
+      {
+        "season": "1996–1999",
+        "team": "Dardanelspor",
+        "apps": "99",
+        "goals": "0"
+      },
+      {
+        "season": "1999–2000",
+        "team": "Fenerbahçe",
+        "apps": "7",
+        "goals": "0"
+      }
+    ],
+    "difficulty": "zor"
+  },
+  {
+    "id": 191,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-10-31",
+    "correctPlayer": "Roman Neustadter",
+    "career": [
+      {
+        "season": "2006-2008",
+        "team": "Mainz II",
+        "apps": "71",
+        "goals": "9"
+      },
+      {
+        "season": "2008-2009",
+        "team": "Mainz",
+        "apps": "19",
+        "goals": "0"
+      },
+      {
+        "season": "2009-2012",
+        "team": "Monchengladbach",
+        "apps": "68",
+        "goals": "1"
+      },
+      {
+        "season": "2012-2016",
+        "team": "Schalke 04",
+        "apps": "161",
+        "goals": "8"
+      },
+      {
+        "season": "2016-2019",
+        "team": "Fenerbahçe",
+        "apps": "108",
+        "goals": "7"
+      },
+      {
+        "season": "2019-2021",
+        "team": "Dinamo Moskova",
+        "apps": "38",
+        "goals": "0"
+      },
+      {
+        "season": "2022-2026",
+        "team": "Westerlo",
+        "apps": "109",
+        "goals": "2"
+      }
+    ],
+    "difficulty": "zor"
+  },
+  {
+    "id": 192,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-11-01",
+    "correctPlayer": "Roman Neustadter",
+    "career": [
+      {
+        "season": "2006-2008",
+        "team": "Mainz II",
+        "apps": "71",
+        "goals": "9"
+      },
+      {
+        "season": "2008-2009",
+        "team": "Mainz",
+        "apps": "19",
+        "goals": "0"
+      },
+      {
+        "season": "2009-2012",
+        "team": "Monchengladbach",
+        "apps": "68",
+        "goals": "1"
+      },
+      {
+        "season": "2012-2016",
+        "team": "Schalke 04",
+        "apps": "161",
+        "goals": "8"
+      },
+      {
+        "season": "2016-2019",
+        "team": "Fenerbahçe",
+        "apps": "108",
+        "goals": "7"
+      },
+      {
+        "season": "2019-2021",
+        "team": "Dinamo Moskova",
+        "apps": "38",
+        "goals": "0"
+      },
+      {
+        "season": "2022-2026",
+        "team": "Westerlo",
+        "apps": "109",
+        "goals": "2"
+      }
+    ],
+    "difficulty": "zor"
+  },
+  {
+    "id": 191,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-11-01",
+    "correctPlayer": "Hakan Arslan",
+    "career": [
+      {
+        "season": "2007-2011",
+        "team": "Güngören Belediyespor",
+        "apps": "52",
+        "goals": "9"
+      },
+      {
+        "season": "2011-2013",
+        "team": "Samsunspor",
+        "apps": "42",
+        "goals": "3"
+      },
+      {
+        "season": "2013-2024",
+        "team": "Sivasspor",
+        "apps": "365",
+        "goals": "50"
+      },
+      {
+        "season": "2015-2016",
+        "team": "Kasımpaşa (kiralık)",
+        "apps": "31",
+        "goals": "6"
+      },
+      {
+        "season": "2024-2025",
+        "team": "Serik Belediyespor",
+        "apps": "30",
+        "goals": "5"
+      }
+    ],
+    "difficulty": "zor"
+  },
+  {
+    "id": 192,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-11-02",
+    "correctPlayer": "Arda Usluoğlu",
+    "career": [
+      {
+        "season": "2023-2024",
+        "team": "Bucaspor",
+        "apps": "33",
+        "goals": "4"
+      },
+      {
+        "season": "2024-",
+        "team": "Alanyaspor",
+        "apps": "32",
+        "goals": "8"
+      },
+      {
+        "season": "2025-2026",
+        "team": "Boluspor (kiralık)",
+        "apps": "20",
+        "goals": "5"
+      }
+    ],
+    "difficulty": "zor"
+  },
+  {
+    "id": 193,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-11-03",
+    "correctPlayer": "Hamza Güreler",
+    "career": [
+      {
+        "season": "2022-2024",
+        "team": "Başakşehir U19",
+        "apps": "46",
+        "goals": "5"
+      },
+      {
+        "season": "2024-",
+        "team": "Başakşehir",
+        "apps": "54",
+        "goals": "3"
+      }
+    ],
+    "difficulty": "zor"
+  },
+  {
+    "id": 194,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-11-04",
+    "correctPlayer": "Efkan Bekiroğlu",
+    "career": [
+      {
+        "season": "2014-2015",
+        "team": "FC Unterföhring",
+        "apps": "33",
+        "goals": "21"
+      },
+      {
+        "season": "2015-2018",
+        "team": "FC Augsburg II",
+        "apps": "87",
+        "goals": "30"
+      },
+      {
+        "season": "2018-2020",
+        "team": "TSV 1860 Münih",
+        "apps": "63",
+        "goals": "17"
+      },
+      {
+        "season": "2020-2023",
+        "team": "Alanyaspor",
+        "apps": "89",
+        "goals": "9"
+      },
+      {
+        "season": "2023-2025",
+        "team": "Ankaragücü",
+        "apps": "54",
+        "goals": "16"
+      },
+      {
+        "season": "2025-2025",
+        "team": "Sivasspor (kiralık)",
+        "apps": "15",
+        "goals": "3"
+      },
+      {
+        "season": "2025-",
+        "team": "Göztepe",
+        "apps": "35",
+        "goals": "5"
+      }
+    ],
+    "difficulty": "zor"
+  },
+  {
+    "id": 195,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-11-05",
+    "correctPlayer": "Faouzi Ghoulam",
+    "career": [
+      {
+        "season": "2009-2010",
+        "team": "AS Saint-Étienne B",
+        "apps": "20",
+        "goals": "2"
+      },
+      {
+        "season": "2010-2014",
+        "team": "AS Saint-Étienne",
+        "apps": "97",
+        "goals": "1"
+      },
+      {
+        "season": "2014-2022",
+        "team": "SSC Napoli",
+        "apps": "216",
+        "goals": "3"
+      },
+      {
+        "season": "2022-2023",
+        "team": "Angers SCO",
+        "apps": "8",
+        "goals": "0"
+      },
+      {
+        "season": "2023-2024",
+        "team": "Hatayspor",
+        "apps": "24",
+        "goals": "1"
+      }
+    ],
+    "difficulty": "zor"
+  },
+  {
+    "id": 196,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-11-06",
+    "correctPlayer": "Vincent Janssen",
+    "career": [
+      {
+        "season": "2011–2013",
+        "team": "Feyenoord U19",
+        "apps": "20",
+        "goals": "7"
+      },
+      {
+        "season": "2013–2015",
+        "team": "Almere City",
+        "apps": "76",
+        "goals": "33"
+      },
+      {
+        "season": "2015–2016",
+        "team": "AZ Alkmaar",
+        "apps": "49",
+        "goals": "31"
+      },
+      {
+        "season": "2016–2019",
+        "team": "Tottenham",
+        "apps": "42",
+        "goals": "6"
+      },
+      {
+        "season": "2017–2018",
+        "team": "Fenerbahçe (kiralık)",
+        "apps": "18",
+        "goals": "5"
+      },
+      {
+        "season": "2019–2022",
+        "team": "Monterrey",
+        "apps": "94",
+        "goals": "24"
+      },
+      {
+        "season": "2022–2026",
+        "team": "Antwerp",
+        "apps": "173",
+        "goals": "64"
+      },
+      {
+        "season": "2026-",
+        "team": "Portland Timbers",
+        "apps": "15",
+        "goals": "5"
+      }
+    ],
+    "difficulty": "zor"
+  },
+  {
+    "id": 197,
+    "difficulty": "zor",
+    "game": "kariyer-yolu",
+    "activeDate": "2026-11-07",
+    "correctPlayer": "Giray Kaçar",
+    "career": [
+      {
+        "team": "Gençlerbirliği Oftaşspor",
+        "season": "2004-2008",
+        "apps": "67",
+        "goals": "2"
+      },
+      {
+        "team": "Trabzonspor",
+        "season": "2008-2014",
+        "apps": "171",
+        "goals": "8"
+      },
+      {
+        "team": "Antalyaspor",
+        "season": "2014-2014",
+        "apps": "16",
+        "goals": "0"
+      },
+      {
+        "team": "Çaykur Rizespor",
+        "season": "2014-2015",
+        "apps": "29",
+        "goals": "1"
+      },
+      {
+        "team": "Göztepe",
+        "season": "2015-2016",
+        "apps": "19",
+        "goals": "1"
+      }
+    ]
+  },
+  {
+    "id": 198,
+    "difficulty": "zor",
+    "game": "kariyer-yolu",
+    "activeDate": "2026-11-09",
+    "correctPlayer": "Hakan Özmert",
+    "career": [
+      {
+        "team": "Sakaryaspor",
+        "season": "2003-2007",
+        "apps": "56",
+        "goals": "1"
+      },
+      {
+        "team": "Karşıyaka (kiralık)",
+        "season": "2005-2005",
+        "apps": "12",
+        "goals": "1"
+      },
+      {
+        "team": "Antalyaspor",
+        "season": "2007-2010",
+        "apps": "73",
+        "goals": "7"
+      },
+      {
+        "team": "Kardemir Karabükspor",
+        "season": "2010-2011",
+        "apps": "32",
+        "goals": "3"
+      },
+      {
+        "team": "Orduspor",
+        "season": "2011-2012",
+        "apps": "30",
+        "goals": "2"
+      },
+      {
+        "team": "Kasımpaşa",
+        "season": "2012-2013",
+        "apps": "13",
+        "goals": "1"
+      },
+      {
+        "team": "Kardemir Karabükspor",
+        "season": "2013-2015",
+        "apps": "58",
+        "goals": "2"
+      },
+      {
+        "team": "Sivasspor",
+        "season": "2015-2016",
+        "apps": "8",
+        "goals": "0"
+      },
+      {
+        "team": "Başakşehir",
+        "season": "2016-2018",
+        "apps": "26",
+        "goals": "2"
+      },
+      {
+        "team": "Antalyaspor",
+        "season": "2018-2023",
+        "apps": "144",
+        "goals": "11"
+      },
+      {
+        "team": "Bodrum FK",
+        "season": "2023-2023",
+        "apps": "18",
+        "goals": "2"
+      },
+      {
+        "team": "Sarıyer",
+        "season": "2023-2024",
+        "apps": "21",
+        "goals": "1"
+      }
+    ]
+  },
+  {
+    "id": 199,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-11-10",
+    "correctPlayer": "Stephane Badji",
+    "career": [
+      {
+        "season": "2009–2011",
+        "team": "Casa Sport",
+        "apps": "0",
+        "goals": "0"
+      },
+      {
+        "season": "2011–2013",
+        "team": "Sogndal",
+        "apps": "25",
+        "goals": "0"
+      },
+      {
+        "season": "2013–2015",
+        "team": "Brann",
+        "apps": "55",
+        "goals": "0"
+      },
+      {
+        "season": "2015–2016",
+        "team": "Başakşehir",
+        "apps": "39",
+        "goals": "0"
+      },
+      {
+        "season": "2016–2017",
+        "team": "Anderlecht",
+        "apps": "36",
+        "goals": "0"
+      },
+      {
+        "season": "2017–2018",
+        "team": "Kayserispor (kiralık)",
+        "apps": "35",
+        "goals": "3"
+      },
+      {
+        "season": "2018–2019",
+        "team": "Bursaspor",
+        "apps": "30",
+        "goals": "0"
+      },
+      {
+        "season": "2019–2022",
+        "team": "Ludogorets",
+        "apps": "99",
+        "goals": "0"
+      },
+      {
+        "season": "2022–2023",
+        "team": "Eyüpspor",
+        "apps": "14",
+        "goals": "0"
+      },
+      {
+        "season": "2023–2024",
+        "team": "Olympiacos Nicosia",
+        "apps": "27",
+        "goals": "0"
+      },
+      {
+        "season": "2024–2025",
+        "team": "Omonia Aradippou",
+        "apps": "9",
+        "goals": "0"
+      }
+    ],
+    "difficulty": "zor"
+  },
+  {
+    "id": 200,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-11-11",
+    "correctPlayer": "Heliton",
+    "career": [
+      {
+        "season": "2019–2021",
+        "team": "EC Santo André",
+        "apps": "6",
+        "goals": "0"
+      },
+      {
+        "season": "2019–2020",
+        "team": "Figueirense (kiralık)",
+        "apps": "5",
+        "goals": "0"
+      },
+      {
+        "season": "2020–2021",
+        "team": "ABC FC",
+        "apps": "28",
+        "goals": "4"
+      },
+      {
+        "season": "2021–2022",
+        "team": "SC Covilhã",
+        "apps": "35",
+        "goals": "6"
+      },
+      {
+        "season": "2022–2024",
+        "team": "CSKA 1948",
+        "apps": "53",
+        "goals": "6"
+      },
+      {
+        "season": "2024–2026",
+        "team": "Göztepe",
+        "apps": "90",
+        "goals": "3"
+      },
+      {
+        "season": "2026–",
+        "team": "Karlsruhe",
+        "apps": "2",
+        "goals": "0"
+      }
+    ],
+    "difficulty": "zor"
+  },
+  {
+    "id": 201,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-11-12",
+    "correctPlayer": "Michael Petkovic",
+    "career": [
+      {
+        "season": "1995–2002",
+        "team": "South Melbourne",
+        "apps": "228",
+        "goals": "0"
+      },
+      {
+        "season": "2001–2002",
+        "team": "Lillestrøm SK (kiralık)",
+        "apps": "0",
+        "goals": "0"
+      },
+      {
+        "season": "2002–2005",
+        "team": "Trabzonspor",
+        "apps": "103",
+        "goals": "0"
+      },
+      {
+        "season": "2005–2010",
+        "team": "Sivasspor",
+        "apps": "130",
+        "goals": "1"
+      },
+      {
+        "season": "2010–2011",
+        "team": "Melbourne Victory",
+        "apps": "33",
+        "goals": "0"
+      }
+    ],
+    "difficulty": "zor"
+  },
+  {
+    "id": 202,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-11-13",
+    "correctPlayer": "Michal Pazdan",
+    "career": [
+      {
+        "season": "2007–2012",
+        "team": "Górnik Zabrze",
+        "apps": "130",
+        "goals": "3"
+      },
+      {
+        "season": "2012–2015",
+        "team": "Jagiellonia",
+        "apps": "96",
+        "goals": "3"
+      },
+      {
+        "season": "2015–2019",
+        "team": "Legia Varşova",
+        "apps": "122",
+        "goals": "1"
+      },
+      {
+        "season": "2019–2021",
+        "team": "Ankaragücü",
+        "apps": "60",
+        "goals": "2"
+      },
+      {
+        "season": "2021–2023",
+        "team": "Jagiellonia",
+        "apps": "43",
+        "goals": "1"
+      },
+      {
+        "season": "2023–2026",
+        "team": "Wieczysta Krakow",
+        "apps": "85",
+        "goals": "6"
+      }
+    ],
+    "difficulty": "zor"
+  },
+  {
+    "id": 203,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-11-15",
+    "correctPlayer": "Sander Van de Streek",
+    "career": [
+      {
+        "season": "2011-2014",
+        "team": "Vitesse U21",
+        "apps": "21",
+        "goals": "6"
+      },
+      {
+        "season": "2013-2013",
+        "team": "Flora (kiralık)",
+        "apps": "38",
+        "goals": "10"
+      },
+      {
+        "season": "2014-2017",
+        "team": "Cambuur",
+        "apps": "105",
+        "goals": "34"
+      },
+      {
+        "season": "2017-2023",
+        "team": "Utrecht",
+        "apps": "212",
+        "goals": "57"
+      },
+      {
+        "season": "2023-",
+        "team": "Antalyaspor",
+        "apps": "119",
+        "goals": "17"
+      }
+    ],
+    "difficulty": "zor"
+  },
+  {
+    "id": 204,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-11-16",
+    "correctPlayer": "Miroslav Karhan",
+    "career": [
+      {
+        "season": "1994–1999",
+        "team": "Spartak Trnava",
+        "apps": "152",
+        "goals": "21"
+      },
+      {
+        "season": "1999–2000",
+        "team": "Real Betis",
+        "apps": "34",
+        "goals": "2"
+      },
+      {
+        "season": "2000–2001",
+        "team": "Beşiktaş",
+        "apps": "37",
+        "goals": "3"
+      },
+      {
+        "season": "2001–2007",
+        "team": "VfL Wolfsburg",
+        "apps": "201",
+        "goals": "13"
+      },
+      {
+        "season": "2007–2011",
+        "team": "1.FSV Mainz 05",
+        "apps": "119",
+        "goals": "11"
+      },
+      {
+        "season": "2011–2013",
+        "team": "Spartak Trnava",
+        "apps": "90",
+        "goals": "8"
+      }
+    ],
+    "difficulty": "zor"
+  },
+  {
+    "id": 205,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-11-17",
+    "correctPlayer": "Ousseynou Ba",
+    "career": [
+      {
+        "season": "2017–2019",
+        "team": "GFC Ajaccio",
+        "apps": "66",
+        "goals": "1"
+      },
+      {
+        "season": "2019–2024",
+        "team": "Olympiakos",
+        "apps": "113",
+        "goals": "1"
+      },
+      {
+        "season": "2023–2024",
+        "team": "Başakşehir (kiralık)",
+        "apps": "25",
+        "goals": "0"
+      },
+      {
+        "season": "2024–",
+        "team": "Başakşehir",
+        "apps": "65",
+        "goals": "1"
+      }
+    ],
+    "difficulty": "zor"
+  },
+  {
+    "id": 206,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-11-18",
+    "correctPlayer": "David Akintola",
+    "career": [
+      {
+        "season": "2015–2021",
+        "team": "FC Midtjylland",
+        "apps": "3",
+        "goals": "0"
+      },
+      {
+        "season": "2016–2017",
+        "team": "FK Jerv (kiralık)",
+        "apps": "28",
+        "goals": "9"
+      },
+      {
+        "season": "2017–2018",
+        "team": "FK Haugesund (kiralık)",
+        "apps": "34",
+        "goals": "9"
+      },
+      {
+        "season": "2018–2019",
+        "team": "Rosenborg BK (kiralık)",
+        "apps": "36",
+        "goals": "8"
+      },
+      {
+        "season": "2019–2020",
+        "team": "Omonia Lefkoşa (kiralık)",
+        "apps": "7",
+        "goals": "1"
+      },
+      {
+        "season": "2020–2021",
+        "team": "Hatayspor (kiralık)",
+        "apps": "37",
+        "goals": "7"
+      },
+      {
+        "season": "2021–2024",
+        "team": "Adana Demirspor",
+        "apps": "77",
+        "goals": "13"
+      },
+      {
+        "season": "2024–2025",
+        "team": "Çaykur Rizespor",
+        "apps": "49",
+        "goals": "4"
+      },
+      {
+        "season": "2025–2026",
+        "team": "Hull City",
+        "apps": "22",
+        "goals": "1"
+      },
+      {
+        "season": "2026–",
+        "team": "Omonia Lefkoşa",
+        "apps": "3",
+        "goals": "0"
+      }
+    ],
+    "difficulty": "zor"
+  },
+  {
+    "id": 207,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-11-19",
+    "correctPlayer": "Deniz Kadah",
+    "career": [
+      {
+        "season": "2005–2006",
+        "team": "Rotenburger SV",
+        "apps": "26",
+        "goals": "8"
+      },
+      {
+        "season": "2006–2007",
+        "team": "TuS Heeslingen",
+        "apps": "24",
+        "goals": "13"
+      },
+      {
+        "season": "2007–2008",
+        "team": "VfB Lübeck",
+        "apps": "29",
+        "goals": "6"
+      },
+      {
+        "season": "2008–2010",
+        "team": "Fortuna Düsseldorf",
+        "apps": "39",
+        "goals": "8"
+      },
+      {
+        "season": "2010–2011",
+        "team": "FC Oberneuland",
+        "apps": "15",
+        "goals": "2"
+      },
+      {
+        "season": "2011–2012",
+        "team": "VfB Lübeck",
+        "apps": "26",
+        "goals": "20"
+      },
+      {
+        "season": "2012–2013",
+        "team": "Hannover 96 II",
+        "apps": "31",
+        "goals": "30"
+      },
+      {
+        "season": "2013–2014",
+        "team": "Hannover 96",
+        "apps": "6",
+        "goals": "0"
+      },
+      {
+        "season": "2014–2016",
+        "team": "Çaykur Rizespor",
+        "apps": "92",
+        "goals": "30"
+      },
+      {
+        "season": "2016–2018",
+        "team": "Antalyaspor",
+        "apps": "60",
+        "goals": "20"
+      },
+      {
+        "season": "2018–2020",
+        "team": "Göztepe",
+        "apps": "47",
+        "goals": "9"
+      },
+      {
+        "season": "2021–",
+        "team": "Altay SK",
+        "apps": "103",
+        "goals": "14"
+      }
+    ],
+    "difficulty": "zor"
+  },
+  {
+    "id": 208,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-11-20",
+    "correctPlayer": "Devrim Şahin",
+    "career": [
+      {
+        "season": "2024–2025",
+        "team": "Beşiktaş U19",
+        "apps": "42",
+        "goals": "15"
+      },
+      {
+        "season": "2025–",
+        "team": "Beşiktaş",
+        "apps": "6",
+        "goals": "0"
+      },
+      {
+        "season": "2026–",
+        "team": "Bodrum FK (kiralık)",
+        "apps": "5",
+        "goals": "0"
+      }
+    ],
+    "difficulty": "zor"
+  },
+  {
+    "id": 209,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-11-21",
+    "correctPlayer": "Mustafa Fettahoğlu",
+    "career": [
+      {
+        "season": "2018–2021",
+        "team": "Galatasaray U19",
+        "apps": "38",
+        "goals": "9"
+      },
+      {
+        "season": "2021–2024",
+        "team": "Ankara Demirspor",
+        "apps": "63",
+        "goals": "9"
+      },
+      {
+        "season": "2022–2023",
+        "team": "Arnavutköy Bld (kiralık)",
+        "apps": "15",
+        "goals": "0"
+      },
+      {
+        "season": "2022–2023",
+        "team": "Bayrampaşa (kiralık)",
+        "apps": "13",
+        "goals": "4"
+      },
+      {
+        "season": "2024–",
+        "team": "Erzurumspor FK",
+        "apps": "55",
+        "goals": "11"
+      },
+      {
+        "season": "2025–2025",
+        "team": "1461 Trabzon FK (kiralık)",
+        "apps": "16",
+        "goals": "2"
+      }
+    ],
+    "difficulty": "zor"
+  },
+  {
+    "id": 69,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-11-22",
+    "correctPlayer": "Adam Arous",
+    "career": [
+      {
+        "season": "2023-2025",
+        "team": "Stade Tunisien",
+        "apps": "45",
+        "goals": "1"
+      },
+      {
+        "season": "2024-2025",
+        "team": "AS Oued Ellil (kiralık)",
+        "apps": "0",
+        "goals": "0"
+      },
+      {
+        "season": "2025–",
+        "team": "Kasımpaşa",
+        "apps": "31",
+        "goals": "3"
+      }
+    ],
+    "difficulty": "zor"
+  },
+  {
+    "id": 210,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-11-23",
+    "correctPlayer": "Makana Baku",
+    "career": [
+      {
+        "season": "2017–2019",
+        "team": "SG Sonnenhof Großaspach",
+        "apps": "72",
+        "goals": "6"
+      },
+      {
+        "season": "2019–2021",
+        "team": "Holstein Kiel",
+        "apps": "22",
+        "goals": "7"
+      },
+      {
+        "season": "2020–2021",
+        "team": "Warta Poznań (kiralık)",
+        "apps": "13",
+        "goals": "6"
+      },
+      {
+        "season": "2021–2022",
+        "team": "Göztepe",
+        "apps": "22",
+        "goals": "3"
+      },
+      {
+        "season": "2022–2024",
+        "team": "Legia Varşova",
+        "apps": "40",
+        "goals": "1"
+      },
+      {
+        "season": "2023–2024",
+        "team": "OFI Girit (kiralık)",
+        "apps": "17",
+        "goals": "2"
+      },
+      {
+        "season": "2024–2026",
+        "team": "Atromitos",
+        "apps": "74",
+        "goals": "20"
+      },
+      {
+        "season": "2026–",
+        "team": "Kocaelispor",
+        "apps": "13",
+        "goals": "1"
+      }
+    ],
+    "difficulty": "zor"
+  },
+  {
+    "id": 211,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-11-24",
+    "correctPlayer": "Tom De Sutter",
+    "career": [
+      {
+        "season": "2006–2009",
+        "team": "Cercle Brugge",
+        "apps": "66",
+        "goals": "26"
+      },
+      {
+        "season": "2009–2013",
+        "team": "RSC Anderlecht",
+        "apps": "159",
+        "goals": "48"
+      },
+      {
+        "season": "2013–2015",
+        "team": "Club Brugge",
+        "apps": "89",
+        "goals": "31"
+      },
+      {
+        "season": "2015–2016",
+        "team": "Bursaspor",
+        "apps": "17",
+        "goals": "2"
+      },
+      {
+        "season": "2016–2018",
+        "team": "KSC Lokeren",
+        "apps": "65",
+        "goals": "12"
+      },
+      {
+        "season": "2018–2019",
+        "team": "KV Oostende",
+        "apps": "18",
+        "goals": "4"
+      },
+      {
+        "season": "2019–2020",
+        "team": "R Knokke FC",
+        "apps": "21",
+        "goals": "15"
+      }
+    ],
+    "difficulty": "zor"
+  },
+  {
+    "id": 212,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-11-25",
+    "correctPlayer": "Tomislav Glumac",
+    "career": [
+      {
+        "season": "2009–2012",
+        "team": "HNK Hajduk Split",
+        "apps": "1",
+        "goals": "0"
+      },
+      {
+        "season": "2009–2011",
+        "team": "NK Zadar (kiralık)",
+        "apps": "35",
+        "goals": "1"
+      },
+      {
+        "season": "2012–2015",
+        "team": "RNK Split",
+        "apps": "72",
+        "goals": "8"
+      },
+      {
+        "season": "2015–2020",
+        "team": "Balıkesirspor",
+        "apps": "138",
+        "goals": "5"
+      },
+      {
+        "season": "2020–",
+        "team": "Ümraniyespor",
+        "apps": "216",
+        "goals": "13"
+      }
+    ],
+    "difficulty": "zor"
+  },
+  {
+    "id": 213,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-11-26",
+    "correctPlayer": "Gökhan Güleç",
+    "career": [
+      {
+        "season": "2003–2005",
+        "team": "İnegölspor",
+        "apps": "28",
+        "goals": "11"
+      },
+      {
+        "season": "2005–2006",
+        "team": "Gaziantepspor",
+        "apps": "20",
+        "goals": "6"
+      },
+      {
+        "season": "2006–2008",
+        "team": "Beşiktaş",
+        "apps": "48",
+        "goals": "14"
+      },
+      {
+        "season": "2007–2008",
+        "team": "Denizlispor (kiralık)",
+        "apps": "16",
+        "goals": "3"
+      },
+      {
+        "season": "2008–2009",
+        "team": "Bursaspor",
+        "apps": "32",
+        "goals": "6"
+      },
+      {
+        "season": "2009–2012",
+        "team": "Kasımpaşa",
+        "apps": "75",
+        "goals": "18"
+      },
+      {
+        "season": "2012–2013",
+        "team": "Şanlıurfaspor",
+        "apps": "16",
+        "goals": "2"
+      },
+      {
+        "season": "2013–2013",
+        "team": "Hazar Lenkeran",
+        "apps": "11",
+        "goals": "2"
+      },
+      {
+        "season": "2013–2015",
+        "team": "İnegölspor",
+        "apps": "21",
+        "goals": "1"
+      }
+    ],
+    "difficulty": "zor"
+  },
+  {
+    "id": 214,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-11-27",
+    "correctPlayer": "Ramazan Civelek",
+    "career": [
+      {
+        "season": "2014–2019",
+        "team": "Fenerbahçe",
+        "apps": "18",
+        "goals": "4"
+      },
+      {
+        "season": "2017–2017",
+        "team": "Gaziantep BB (kiralık)",
+        "apps": "15",
+        "goals": "3"
+      },
+      {
+        "season": "2017–2018",
+        "team": "Sakaryaspor (kiralık)",
+        "apps": "21",
+        "goals": "0"
+      },
+      {
+        "season": "2018–2019",
+        "team": "Fatih Karagümrük (kiralık)",
+        "apps": "34",
+        "goals": "4"
+      },
+      {
+        "season": "2019–2021",
+        "team": "Fatih Karagümrük",
+        "apps": "52",
+        "goals": "6"
+      },
+      {
+        "season": "2021–2026",
+        "team": "Kayserispor",
+        "apps": "178",
+        "goals": "7"
+      },
+      {
+        "season": "2026–",
+        "team": "Fatih Karagümrük",
+        "apps": "12",
+        "goals": "1"
+      }
+    ],
+    "difficulty": "zor"
+  },
+  {
+    "id": 215,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-11-30",
+    "correctPlayer": "Berkant Göktan",
+    "career": [
+      {
+        "season": "1998–2001",
+        "team": "Bayern München",
+        "apps": "3",
+        "goals": "0"
+      },
+      {
+        "season": "1998–2001",
+        "team": "Bayern München II",
+        "apps": "42",
+        "goals": "22"
+      },
+      {
+        "season": "1998–1999",
+        "team": "Borussia Mönchengladbach (kiralık)",
+        "apps": "5",
+        "goals": "0"
+      },
+      {
+        "season": "1999–2000",
+        "team": "Arminia Bielefeld (kiralık)",
+        "apps": "16",
+        "goals": "1"
+      },
+      {
+        "season": "2001–2004",
+        "team": "Galatasaray",
+        "apps": "57",
+        "goals": "8"
+      },
+      {
+        "season": "2004–2005",
+        "team": "Beşiktaş",
+        "apps": "7",
+        "goals": "2"
+      },
+      {
+        "season": "2005–2006",
+        "team": "1.FC Kaiserslautern",
+        "apps": "7",
+        "goals": "1"
+      },
+      {
+        "season": "2007–2008",
+        "team": "TSV 1860 München",
+        "apps": "39",
+        "goals": "21"
+      },
+      {
+        "season": "2013–2014",
+        "team": "SV Heimstetten",
+        "apps": "1",
+        "goals": "0"
+      }
+    ],
+    "difficulty": "zor"
+  },
+  {
+    "id": 216,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-12-01",
+    "correctPlayer": "İbrahim Öztürk",
+    "career": [
+      {
+        "season": "2002–2003",
+        "team": "Kayseri Erciyesspor",
+        "apps": "24",
+        "goals": "0"
+      },
+      {
+        "season": "2003–2005",
+        "team": "Karamanspor",
+        "apps": "41",
+        "goals": "3"
+      },
+      {
+        "season": "2005–2006",
+        "team": "MKE Kırıkkalespor",
+        "apps": "28",
+        "goals": "5"
+      },
+      {
+        "season": "2006–2008",
+        "team": "Altay",
+        "apps": "49",
+        "goals": "4"
+      },
+      {
+        "season": "2008–2015",
+        "team": "Bursaspor",
+        "apps": "131",
+        "goals": "5"
+      },
+      {
+        "season": "2015–2017",
+        "team": "Sivasspor",
+        "apps": "52",
+        "goals": "0"
+      },
+      {
+        "season": "2017–2024",
+        "team": "Altay",
+        "apps": "157",
+        "goals": "10"
+      }
+    ],
+    "difficulty": "zor"
+  },
+  {
+    "id": 217,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-12-02",
+    "correctPlayer": "Muzzy İzzet",
+    "career": [
+      {
+        "season": "1993–1996",
+        "team": "Chelsea",
+        "apps": "0",
+        "goals": "0"
+      },
+      {
+        "season": "1996–2004",
+        "team": "Leicester City",
+        "apps": "307",
+        "goals": "46"
+      },
+      {
+        "season": "2004–2006",
+        "team": "Birmingham City",
+        "apps": "28",
+        "goals": "1"
+      }
+    ],
+    "difficulty": "zor"
+  },
+  {
+    "id": 218,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-12-03",
+    "correctPlayer": "Yaser Asprilla",
+    "career": [
+      {
+        "season": "2021–2022",
+        "team": "Envigado",
+        "apps": "40",
+        "goals": "6"
+      },
+      {
+        "season": "2022–2024",
+        "team": "Watford",
+        "apps": "86",
+        "goals": "7"
+      },
+      {
+        "season": "2024–",
+        "team": "Girona",
+        "apps": "64",
+        "goals": "10"
+      },
+      {
+        "season": "2026–2026",
+        "team": "Galatasaray (kiralık)",
+        "apps": "9",
+        "goals": "0"
+      }
+    ],
+    "difficulty": "zor"
+  },
+  {
+    "id": 219,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-12-04",
+    "correctPlayer": "Robin Yalçın",
+    "career": [
+      {
+        "season": "2011–2013",
+        "team": "VfB Stuttgart U19",
+        "apps": "52",
+        "goals": "8"
+      },
+      {
+        "season": "2013–2014",
+        "team": "VfB Stuttgart II",
+        "apps": "31",
+        "goals": "0"
+      },
+      {
+        "season": "2014–2015",
+        "team": "VfB Stuttgart",
+        "apps": "3",
+        "goals": "0"
+      },
+      {
+        "season": "2015–2019",
+        "team": "Çaykur Rizespor",
+        "apps": "113",
+        "goals": "7"
+      },
+      {
+        "season": "2019–2020",
+        "team": "Yeni Malatyaspor",
+        "apps": "49",
+        "goals": "4"
+      },
+      {
+        "season": "2020–2021",
+        "team": "Sivasspor",
+        "apps": "43",
+        "goals": "1"
+      },
+      {
+        "season": "2021–2022",
+        "team": "SC Paderborn 07",
+        "apps": "25",
+        "goals": "0"
+      },
+      {
+        "season": "2022–2023",
+        "team": "Sivasspor",
+        "apps": "31",
+        "goals": "1"
+      },
+      {
+        "season": "2023–2026",
+        "team": "Eyüpspor",
+        "apps": "85",
+        "goals": "2"
+      },
+      {
+        "season": "2026–2026",
+        "team": "Iğdır FK",
+        "apps": "14",
+        "goals": "0"
+      },
+      {
+        "season": "2026–",
+        "team": "Fatih Karagümrük",
+        "apps": "13",
+        "goals": "0"
       }
     ],
     "difficulty": "zor"
