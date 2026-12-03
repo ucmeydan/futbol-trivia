@@ -248,7 +248,6 @@ function JerseySvg({
       {secondaryColor ? (
         <>
           <rect x="0" y="0" width="56" height="58" fill={`url(#${patternId})`} clipPath={`url(#${clipId})`} />
-          <rect x="15.68" y="0" width="24.64" height="58" fill={fill} clipPath={`url(#${clipId})`} />
           <path d={bodyPath} fill="none" stroke="rgba(0,0,0,0.18)" strokeWidth="0.9" strokeLinejoin="round" />
         </>
       ) : (
@@ -272,18 +271,23 @@ function JerseySvg({
         strokeLinecap="round"
       />
       {showNumber && (
-        <text
-          x="28"
-          y="37"
-          textAnchor="middle"
-          fill={numColor}
-          fontSize={size === 'lg' ? 17 : 16}
-          fontWeight="900"
-          fontFamily="system-ui,-apple-system,sans-serif"
-          opacity="0.95"
-        >
-          {number}
-        </text>
+        <>
+          {secondaryColor && (
+            <rect x="17" y="23" width="22" height="16" rx="3" fill={fill} opacity="0.85" clipPath={`url(#${clipId})`} />
+          )}
+          <text
+            x="28"
+            y="37"
+            textAnchor="middle"
+            fill={numColor}
+            fontSize={size === 'lg' ? 17 : 16}
+            fontWeight="900"
+            fontFamily="system-ui,-apple-system,sans-serif"
+            opacity="0.95"
+          >
+            {number}
+          </text>
+        </>
       )}
     </svg>
   );
@@ -310,8 +314,6 @@ function Jersey({
   const fillSecondary = status === 'failed' ? undefined : secondaryColor;
   const ringClass = isActive
     ? 'ring-2 ring-white ring-offset-1 ring-offset-transparent scale-110'
-    : status === 'solved'
-    ? 'ring-1 ring-green-500/50'
     : status === 'failed'
     ? 'ring-1 ring-slate-600/50'
     : '';
@@ -1091,7 +1093,7 @@ export default function KadroBulClient({ difficulty }: { difficulty: 'kolay' | '
                     <div className="flex flex-row items-center justify-center gap-1" style={{ minWidth: 46 }}>
                       <div className="flex flex-col items-center flex-1">
                         {ps.status === 'solved' ? (
-                          <span className="leading-none text-center" style={{ fontSize: 10, color: '#4ade80', fontWeight: 700 }}>{player.answer}</span>
+                          <span className="leading-none text-center" style={{ fontSize: 10, color: '#ffffff', fontWeight: 700 }}>{player.answer}</span>
                         ) : ps.status === 'failed' ? (
                           <span className="leading-none text-center" style={{ fontSize: 10, color: '#64748b', fontWeight: 600 }}>{player.answer}</span>
                         ) : (
@@ -1103,7 +1105,7 @@ export default function KadroBulClient({ difficulty }: { difficulty: 'kolay' | '
                           minWidth: 14, height: 14, backgroundColor: '#000000',
                           borderRadius: 2, display: 'flex', alignItems: 'center', justifyContent: 'center', padding: '0 2px',
                         }}>
-                          <span style={{ fontSize: 8, fontWeight: 900, color: ps.status === 'solved' ? '#4ade80' : '#94a3b8' }}>
+                          <span style={{ fontSize: 8, fontWeight: 900, color: '#ffffff' }}>
                             {ps.guesses.length}
                           </span>
                         </div>
