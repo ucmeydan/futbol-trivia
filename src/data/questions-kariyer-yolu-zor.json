@@ -9129,21 +9129,15 @@
         "goals": "13"
       },
       {
-        "season": "2017–2018",
+        "season": "2017–2020",
         "team": "Başakşehir",
-        "apps": "7",
+        "apps": "11",
         "goals": "0"
       },
       {
         "season": "2018–2019",
-        "team": "Bursaspor",
+        "team": "Bursaspor (kiralık)",
         "apps": "26",
-        "goals": "0"
-      },
-      {
-        "season": "2019–2020",
-        "team": "Başakşehir",
-        "apps": "4",
         "goals": "0"
       },
       {
@@ -9162,6 +9156,57 @@
         "season": "2022–2023",
         "team": "Kasımpaşa",
         "apps": "22",
+        "goals": "0"
+      }
+    ],
+    "difficulty": "zor"
+  },
+  {
+    "id": 225,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-12-06",
+    "correctPlayer": "Ali Zitouni",
+    "career": [
+      {
+        "season": "2001–2007",
+        "team": "Esperance Tunis",
+        "apps": "74",
+        "goals": "19"
+      },
+      {
+        "season": "2004–2005",
+        "team": "Al-Ahli Dubai (kiralık)",
+        "apps": "2",
+        "goals": "0"
+      },
+      {
+        "season": "2005–2006",
+        "team": "ESTAC Troyes (kiralık)",
+        "apps": "1",
+        "goals": "0"
+      },
+      {
+        "season": "2006–2012",
+        "team": "Antalyaspor",
+        "apps": "166",
+        "goals": "24"
+      },
+      {
+        "season": "2012–2013",
+        "team": "Konyaspor",
+        "apps": "7",
+        "goals": "0"
+      },
+      {
+        "season": "2013–2013",
+        "team": "Kartalspor",
+        "apps": "13",
+        "goals": "1"
+      },
+      {
+        "season": "2013–2014",
+        "team": "CS Hammam-Lif",
+        "apps": "18",
         "goals": "0"
       }
     ],
