@@ -4773,6 +4773,27 @@
   },
 
   {
+    "id": 238,
+    "game": "top10",
+    "title": "2010 yılında piyasa değeri en yüksek 10 Türk futbolcu?",
+    "type": "player",
+    "activeDate": "2026-12-06",
+    "targets": [
+      "Arda Turan",
+      "Nuri Şahin",
+      "Emre Belözoğlu",
+      "Mevlüt Erdinç",
+      "Volkan Demirel",
+      "Servet Çetin",
+      "Gökdeniz Karadeniz",
+      "Gökhan Gönül",
+      "Tuncay Şanlı",
+      "Mehmet Topal"
+    ],
+    "difficulty": "zor"
+  },
+
+  {
     "id": 241,
     "game": "top10",
     "title": "Galatasaray'ın transfer ettiği son 10 Afrikalı futbolcu?",
