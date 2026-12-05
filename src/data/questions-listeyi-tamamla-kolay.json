@@ -4001,6 +4001,25 @@
 
     ],
     "difficulty": "kolay"
+  },
+
+  {
+    "id": 226,
+    "game": "listeyi-tamamla",
+    "title": "Alvaro Morata'nın futbolculuk kariyerinde formasını giydiği kulüpler?",
+    "type": "team-all",
+    "activeDate": "2026-12-06",
+    "targets": [
+      "Juventus",
+      "Real Madrid",
+      "Milan",
+      "Chelsea",
+      "Como",
+      "Galatasaray",
+      "Atletico Madrid",
+      "Leganes"
+    ],
+    "difficulty": "kolay"
   }
 
 
