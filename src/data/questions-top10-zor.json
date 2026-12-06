@@ -4794,7 +4794,7 @@
   },
 
   {
-    "id": 238,
+    "id": 239,
     "game": "top10",
     "title": "Süper Lig tarihinde en fazla gol atan 10 Güney Amerikalı futbolcu?",
     "type": "player",
@@ -4810,6 +4810,27 @@
       "Jaba",
       "Pablo Batalla",
       "Enner Valencia"
+    ],
+    "difficulty": "zor"
+  },
+
+  {
+    "id": 240,
+    "game": "top10",
+    "title": "Süper Lig tarihinde en fazla gol atan 10 Portekizli futbolcu?",
+    "type": "player",
+    "activeDate": "2026-12-08",
+    "targets": [
+      "Hugo Almeida",
+      "Ariza Makukula",
+      "Andre Castro",
+      "Ricardo Quaresma",
+      "Miguel Cardoso",
+      "Edinho",
+      "Ricardo Vaz Te",
+      "Rafa Silva",
+      "Gedson Fernandes",
+      "Daniel Candeias"
     ],
     "difficulty": "zor"
   },
