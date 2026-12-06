@@ -4794,6 +4794,27 @@
   },
 
   {
+    "id": 238,
+    "game": "top10",
+    "title": "Süper Lig tarihinde en fazla gol atan 10 Güney Amerikalı futbolcu?",
+    "type": "player",
+    "activeDate": "2026-12-07",
+    "targets": [
+      "Alex De Souza",
+      "Marcio Nobre",
+      "Bobo",
+      "Mauro Icardi",
+      "Fernandao",
+      "Tita",
+      "Anderson Talisca",
+      "Jaba",
+      "Pablo Batalla",
+      "Enner Valencia"
+    ],
+    "difficulty": "zor"
+  },
+
+  {
     "id": 241,
     "game": "top10",
     "title": "Galatasaray'ın transfer ettiği son 10 Afrikalı futbolcu?",

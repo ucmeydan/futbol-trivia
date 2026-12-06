@@ -4315,6 +4315,28 @@
     ],
     "difficulty": "kolay"
   },
+
+  {
+    "id": 218,
+    "game": "top10",
+    "title": "Şampiyonlar Ligi tarihinde grup/lig aşamasına en fazla kez katılan 10 takım?",
+    "type": "team-all",
+    "activeDate": "2026-12-07",
+    "targets": [
+      "Barcelona",
+      "Real Madrid",
+      "Bayern Münih",
+      "Porto",
+      "Manchester United",
+      "Juventus",
+      "Arsenal",
+      "Dortmund",
+      "Milan",
+      "Olympiakos"
+
+    ],
+    "difficulty": "kolay"
+  },
   
 
   {

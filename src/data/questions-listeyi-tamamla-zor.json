@@ -4741,5 +4741,32 @@
       "Melbourne Victory"
     ],
     "difficulty": "zor"
+  },
+
+  {
+    "id": 236,
+    "game": "listeyi-tamamla",
+    "title": "Bu sezon TFF 1.Lig'de en az 1 takımla temsil edilen şehirler?",
+    "type": "city",
+    "activeDate": "2026-12-07",
+    "targets": [
+      "İstanbul",
+      "Ankara",
+      "Bursa",
+      "Sivas",
+      "Kayseri",
+      "Batman",
+      "Mardin",
+      "Balıkesir",
+      "Bolu",
+      "Van",
+      "Muğla",
+      "Iğdır",
+      "Antalya",
+      "Manisa"
+
+
+    ],
+    "difficulty": "zor"
   }
 ]
