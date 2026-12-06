@@ -9211,5 +9211,38 @@
       }
     ],
     "difficulty": "zor"
+  },
+  {
+    "id": 226,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-12-07",
+    "correctPlayer": "Zafer Görgen",
+    "career": [
+      {
+        "season": "2018–2019",
+        "team": "Manisaspor",
+        "apps": "20",
+        "goals": "0"
+      },
+      {
+        "season": "2019–",
+        "team": "Çaykur Rizespor",
+        "apps": "25",
+        "goals": "0"
+      },
+      {
+        "season": "2024–2025",
+        "team": "Bandırma Spor (Kiralık)",
+        "apps": "34",
+        "goals": "0"
+      },
+      {
+        "season": "2025–2026",
+        "team": "Gaziantep FK (Kiralık)",
+        "apps": "22",
+        "goals": "0"
+      }
+    ],
+    "difficulty": "zor"
   }
 ]

@@ -3964,6 +3964,49 @@
   },
 
   {
+    "id": 216,
+    "game": "listeyi-tamamla",
+    "title": "Alvaro Morata'nın futbolculuk kariyerinde formasını giydiği kulüpler?",
+    "type": "team-all",
+    "activeDate": "2026-12-06",
+    "targets": [
+      "Juventus",
+      "Real Madrid",
+      "Milan",
+      "Chelsea",
+      "Como",
+      "Galatasaray",
+      "Atletico Madrid",
+      "Leganes"
+    ],
+    "difficulty": "kolay"
+  },
+
+  {
+    "id": 217,
+    "game": "listeyi-tamamla",
+    "title": "Bu sezon Süper Lig'de en az 1 takımla temsil ediken şehirler?",
+    "type": "city",
+    "activeDate": "2026-12-07",
+    "targets": [
+      "İstanbul",
+      "Ankara",
+      "Diyarbakır",
+      "Trabzon",
+      "Samsun",
+      "Antalya",
+      "Konya",
+      "Rize",
+      "Gaziantep",
+      "Erzurum",
+      "Kocaeli",
+      "İzmir",
+      "Çorum"
+    ],
+    "difficulty": "kolay"
+  },
+
+  {
     "id": 220,
     "game": "listeyi-tamamla",
     "type": "player",
@@ -4001,26 +4044,9 @@
 
     ],
     "difficulty": "kolay"
-  },
-
-  {
-    "id": 226,
-    "game": "listeyi-tamamla",
-    "title": "Alvaro Morata'nın futbolculuk kariyerinde formasını giydiği kulüpler?",
-    "type": "team-all",
-    "activeDate": "2026-12-06",
-    "targets": [
-      "Juventus",
-      "Real Madrid",
-      "Milan",
-      "Chelsea",
-      "Como",
-      "Galatasaray",
-      "Atletico Madrid",
-      "Leganes"
-    ],
-    "difficulty": "kolay"
   }
+
+  
 
 
 ]
