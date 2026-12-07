@@ -4768,5 +4768,35 @@
 
     ],
     "difficulty": "zor"
+  },
+
+  {
+    "id": 237,
+    "game": "listeyi-tamamla",
+    "title": "Bu sezon Şampiyonlar Ligi'nde en az bir takımla temsil edilen ülkeler?",
+    "type": "country",
+    "activeDate": "2026-12-08",
+    "targets": [
+      "İngiltere",
+      "Fransa",
+      "Almanya",
+      "İtalya",
+      "İspanya",
+      "Portekiz",
+      "Hollanda",
+      "Türkiye",
+      "Çekya",
+      "Yunanistan",
+      "Ukrayna",
+      "Slovakya",
+      "Azerbaycan",
+      "Norveç",
+      "Belçika",
+      "Avusturya"
+
+
+
+    ],
+    "difficulty": "zor"
   }
 ]

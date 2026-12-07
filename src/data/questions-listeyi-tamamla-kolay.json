@@ -4007,6 +4007,24 @@
   },
 
   {
+    "id": 218,
+    "game": "listeyi-tamamla",
+    "title": "Son 10 sezonun tamamında Şampiyonlar Ligi grup/lig aşamasında mücadele eden takımlar?",
+    "type": "team-all",
+    "activeDate": "2026-12-08",
+    "targets": [
+      "Bayern Münih",
+      "Barcelona",
+      "Real Madrid",
+      "Atletico Madrid",
+      "PSG",
+      "Manchester City"
+
+    ],
+    "difficulty": "kolay"
+  },
+
+  {
     "id": 220,
     "game": "listeyi-tamamla",
     "type": "player",

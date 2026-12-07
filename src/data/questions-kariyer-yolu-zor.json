@@ -9244,5 +9244,62 @@
       }
     ],
     "difficulty": "zor"
+  },
+  {
+    "id": 227,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-12-08",
+    "correctPlayer": "Rick van Drongelen",
+    "career": [
+      {
+        "season": "2015–2016",
+        "team": "Sparta Rotterdam U21",
+        "apps": "11",
+        "goals": "2"
+      },
+      {
+        "season": "2016–2017",
+        "team": "Sparta Rotterdam",
+        "apps": "49",
+        "goals": "1"
+      },
+      {
+        "season": "2017–2021",
+        "team": "Hamburger SV",
+        "apps": "95",
+        "goals": "2"
+      },
+      {
+        "season": "2021–2023",
+        "team": "Union Berlin",
+        "apps": "0",
+        "goals": "0"
+      },
+      {
+        "season": "2022-2022",
+        "team": "KV Mechelen (Kiralık)",
+        "apps": "10",
+        "goals": "0"
+      },
+      {
+        "season": "2022–2023",
+        "team": "Hansa Rostock (Kiralık)",
+        "apps": "23",
+        "goals": "1"
+      },
+      {
+        "season": "2023–2026",
+        "team": "Samsunspor",
+        "apps": "112",
+        "goals": "8"
+      },
+      {
+        "season": "2026-",
+        "team": "Panathinaikos",
+        "apps": "23",
+        "goals": "0"
+      }
+    ],
+    "difficulty": "zor"
   }
 ]
