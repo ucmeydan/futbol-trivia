@@ -8327,5 +8327,68 @@
       }
     ],
     "difficulty": "kolay"
+  },
+  {
+    "id": 213,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-12-08",
+    "correctPlayer": "Roberto Carlos",
+    "career": [
+      {
+        "season": "1991–1993",
+        "team": "União São João",
+        "apps": "21",
+        "goals": "3"
+      },
+      {
+        "season": "1992–1993",
+        "team": "Atlético Mineiro (Kiralık)",
+        "apps": "3",
+        "goals": "0"
+      },
+      {
+        "season": "1993–1995",
+        "team": "Palmeiras",
+        "apps": "44",
+        "goals": "3"
+      },
+      {
+        "season": "1995–1996",
+        "team": "Inter Milan",
+        "apps": "30",
+        "goals": "5"
+      },
+      {
+        "season": "1996–2007",
+        "team": "Real Madrid",
+        "apps": "370",
+        "goals": "47"
+      },
+      {
+        "season": "2007–2009",
+        "team": "Fenerbahçe",
+        "apps": "65",
+        "goals": "6"
+      },
+      {
+        "season": "2010–2011",
+        "team": "Corinthians",
+        "apps": "35",
+        "goals": "1"
+      },
+      {
+        "season": "2011–2012",
+        "team": "Anzhi Makhachkala",
+        "apps": "25",
+        "goals": "4"
+      },
+      {
+        "season": "2015–2016",
+        "team": "Delhi Dynamos",
+        "apps": "3",
+        "goals": "0"
+      }
+    ],
+    "difficulty": "kolay"
   }
 ]

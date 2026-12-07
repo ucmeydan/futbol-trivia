@@ -4337,6 +4337,28 @@
     ],
     "difficulty": "kolay"
   },
+
+  {
+    "id": 219,
+    "game": "top10",
+    "title": "Geride kalan 14 hafta itibarıyla Süper Lig'de ilk 10 sırada yer alan takımlar?",
+    "type": "team-tr",
+    "activeDate": "2026-12-08",
+    "targets": [
+      "Galatasaray",
+      "Trabzonspor",
+      "Beşiktaş",
+      "Amed SK",
+      "Fenerbahçe",
+      "Başakşehir",
+      "Kasımpaşa",
+      "Kocaelispor",
+      "Rizespor",
+      "Göztepe"
+
+    ],
+    "difficulty": "kolay"
+  },
   
 
   {

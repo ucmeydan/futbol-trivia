@@ -2505,6 +2505,69 @@
       }
     ],
     "difficulty": "kolay"
+  },
+  {
+    "id": 38,
+    "game": "kadro-bul",
+    "activeDate": "2026-12-08",
+    "season": "2024/25",
+    "homeTeam": "Galatasaray",
+    "awayTeam": "PAOK",
+    "homeScore": 3,
+    "awayScore": 1,
+    "matchDate": "25.09.2024",
+    "league": "Avrupa Ligi",
+    "targetTeam": "Galatasaray",
+    "teamColor": "#E8211B",
+    "teamColorSecondary": "#FDB913",
+    "formation": [1, 4, 2, 3, 1],
+    "players": [
+      {
+        "answer": "GÜNAY",
+        "number": 19
+      },
+      {
+        "answer": "JAKOBS",
+        "number": 4
+      },
+      {
+        "answer": "ABDÜLKERİM",
+        "number": 42
+      },
+      {
+        "answer": "SANCHEZ",
+        "number": 6
+      },
+      {
+        "answer": "KAAN",
+        "number": 23
+      },
+      {
+        "answer": "TORREIRA",
+        "number": 34
+      },
+      {
+        "answer": "SARA",
+        "number": 20
+      },
+      {
+        "answer": "YUNUS",
+        "number": 11
+      },
+      {
+        "answer": "MERTENS",
+        "number": 10
+      },
+      {
+        "answer": "BARIŞ ALPER",
+        "number": 53
+      },
+      {
+        "answer": "OSİMHEN",
+        "number": 45
+      }
+    ],
+    "difficulty": "kolay"
   }
-  
+
 ]
