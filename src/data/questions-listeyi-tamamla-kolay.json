@@ -4025,6 +4025,29 @@
   },
 
   {
+    "id": 219,
+    "game": "listeyi-tamamla",
+    "title": "Bu sezon Galatasaray formasıyla en az 2 gole katkı yapan (gol + asist) oyuncular?",
+    "type": "player",
+    "activeDate": "2026-12-09",
+    "targets": [
+      "Victor Osimhen",
+      "Barış Alper Yılmaz",
+      "Aleksey Batrakov",
+      "Yunus Akgün",
+      "Deniz Gül",
+      "Gabriel Sara",
+      "Lucas Torreira",
+      "Abdülkerim Bardakcı",
+      "Rafael Leao",
+      "Davinson Sanchez",
+      "Roland Sallai"
+
+    ],
+    "difficulty": "kolay"
+  },
+
+  {
     "id": 220,
     "game": "listeyi-tamamla",
     "type": "player",

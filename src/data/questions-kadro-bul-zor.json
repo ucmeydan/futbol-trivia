@@ -2565,5 +2565,68 @@
       }
     ],
     "difficulty": "zor"
+  },
+  {
+    "id": 39,
+    "game": "kadro-bul",
+    "activeDate": "2026-12-09",
+    "season": "2017/18",
+    "homeTeam": "Sturm Graz",
+    "awayTeam": "Fenerbahçe",
+    "homeScore": 1,
+    "awayScore": 2,
+    "matchDate": "27.07.2017",
+    "league": "Avrupa Ligi Elemeleri",
+    "targetTeam": "Fenerbahçe",
+    "teamColor": "#FFDD00",
+    "teamColorSecondary": "#1A2F6B",
+    "formation": [1, 4, 2, 3, 1],
+    "players": [
+      {
+        "answer": "VOLKAN",
+        "number": 1
+      },
+      {
+        "answer": "HASAN ALİ",
+        "number": 3
+      },
+      {
+        "answer": "NEUSTADTER",
+        "number": 33
+      },
+      {
+        "answer": "SKRTEL",
+        "number": 37
+      },
+      {
+        "answer": "ŞENER",
+        "number": 19
+      },
+      {
+        "answer": "OZAN",
+        "number": 8
+      },
+      {
+        "answer": "SOUZA",
+        "number": 89
+      },
+      {
+        "answer": "VALBUENA",
+        "number": 28
+      },
+      {
+        "answer": "ALPER",
+        "number": 7
+      },
+      {
+        "answer": "DİRAR",
+        "number": 17
+      },
+      {
+        "answer": "AHMETHAN",
+        "number": 39
+      }
+    ],
+    "difficulty": "zor"
   }
 ]

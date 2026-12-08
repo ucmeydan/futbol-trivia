@@ -4798,5 +4798,23 @@
 
     ],
     "difficulty": "zor"
+  },
+
+  {
+    "id": 238,
+    "game": "listeyi-tamamla",
+    "title": "Türk takımlarının 21.yüzyılda, resmi maçlarda en az 1 defa karşılaştıkları Avusturya takımları?",
+    "type": "team-eu",
+    "activeDate": "2026-12-09",
+    "targets": [
+      "Rapid Wien",
+      "Salzburg",
+      "Sturm Graz",
+      "LASK",
+      "Wolfsberger",
+      "Austria Wien"
+
+    ],
+    "difficulty": "zor"
   }
 ]
