@@ -4382,6 +4382,27 @@
     "difficulty": "kolay"
   },
 
+  {
+    "id": 221,
+    "game": "top10",
+    "title": "Dünyada güncel piyasa değeri en yüksek 10 futbolcu?",
+    "type": "player",
+    "activeDate": "2026-12-10",
+    "targets": [
+      "Lamine Yamal",
+      "Erling Haaland",
+      "Kylian Mbappé",
+      "Michael Olise",
+      "Jude Bellingham",
+      "Pedri",
+      "Joao Neves",
+      "Vitinha",
+      "Khvicha Kvaratskhelia",
+      "Vinicius Junior"
+    ],
+    "difficulty": "kolay"
+  },
+
    {
     "id": 228,
     "game": "top10",
