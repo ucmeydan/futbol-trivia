@@ -8161,5 +8161,324 @@
       }
     ],
     "difficulty": "kolay"
+  },
+  {
+    "id": 210,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-12-05",
+    "correctPlayer": "Hasan Ali Kaldırım",
+    "career": [
+      {
+        "season": "2008–2009",
+        "team": "Kaiserslautern II",
+        "apps": "43",
+        "goals": "2"
+      },
+      {
+        "season": "2009–2010",
+        "team": "Mainz II",
+        "apps": "19",
+        "goals": "1"
+      },
+      {
+        "season": "2010–2012",
+        "team": "Kayserispor",
+        "apps": "76",
+        "goals": "0"
+      },
+      {
+        "season": "2012–2020",
+        "team": "Fenerbahçe",
+        "apps": "246",
+        "goals": "8"
+      },
+      {
+        "season": "2020–2023",
+        "team": "Başakşehir",
+        "apps": "63",
+        "goals": "1"
+      },
+      {
+        "season": "2023–2023",
+        "team": "Ankaragücü",
+        "apps": "9",
+        "goals": "0"
+      },
+      {
+        "season": "2023–2025",
+        "team": "Kayserispor",
+        "apps": "48",
+        "goals": "2"
+      },
+      {
+        "season": "2025–2026",
+        "team": "Amed SK",
+        "apps": "22",
+        "goals": "1"
+      }
+    ],
+    "difficulty": "kolay"
+  },
+
+  {
+    "id": 211,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-12-06",
+    "correctPlayer": "Jackson Muleka",
+    "career": [
+      {
+        "season": "2017–2020",
+        "team": "TP Mazembe",
+        "apps": "31",
+        "goals": "14"
+      },
+      {
+        "season": "2020–2022",
+        "team": "Standard Liege",
+        "apps": "54",
+        "goals": "15"
+      },
+      {
+        "season": "2022-2022",
+        "team": "Kasımpaşa (kiralık)",
+        "apps": "14",
+        "goals": "12"
+      },
+      {
+        "season": "2022–2025",
+        "team": "Beşiktaş",
+        "apps": "80",
+        "goals": "15"
+      },
+      {
+        "season": "2024–2025",
+        "team": "AL Kholood (kiralık)",
+        "apps": "30",
+        "goals": "7"
+      },
+      {
+        "season": "2025-",
+        "team": "Konyaspor",
+        "apps": "49",
+        "goals": "10"
+      }
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 212,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-12-07",
+    "correctPlayer": "Mehmet Batdal",
+    "career": [
+      {
+        "season": "2005–2010",
+        "team": "Bucaspor",
+        "apps": "109",
+        "goals": "39"
+      },
+      {
+        "season": "2008",
+        "team": "Altay SK (Kiralık)",
+        "apps": "10",
+        "goals": "1"
+      },
+      {
+        "season": "2010–2013",
+        "team": "Galatasaray",
+        "apps": "11",
+        "goals": "1"
+      },
+      {
+        "season": "2011-2011",
+        "team": "Konyaspor (Kiralık)",
+        "apps": "3",
+        "goals": "0"
+      },
+      {
+        "season": "2011–2012",
+        "team": "Kardemir Karabükspor (Kiralık)",
+        "apps": "9",
+        "goals": "1"
+      },
+      {
+        "season": "2012–2013",
+        "team": "Bucaspor (Kiralık)",
+        "apps": "33",
+        "goals": "12"
+      },
+      {
+        "season": "2013–2018",
+        "team": "Başakşehir",
+        "apps": "126",
+        "goals": "39"
+      },
+      {
+        "season": "2018-2018",
+        "team": "Osmanlıspor FK (Kiralık)",
+        "apps": "8",
+        "goals": "2"
+      },
+      {
+        "season": "2018–2020",
+        "team": "Fatih Karagümrük",
+        "apps": "19",
+        "goals": "5"
+      }
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 213,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-12-08",
+    "correctPlayer": "Roberto Carlos",
+    "career": [
+      {
+        "season": "1991–1993",
+        "team": "União São João",
+        "apps": "21",
+        "goals": "3"
+      },
+      {
+        "season": "1992–1993",
+        "team": "Atlético Mineiro (Kiralık)",
+        "apps": "3",
+        "goals": "0"
+      },
+      {
+        "season": "1993–1995",
+        "team": "Palmeiras",
+        "apps": "44",
+        "goals": "3"
+      },
+      {
+        "season": "1995–1996",
+        "team": "Inter Milan",
+        "apps": "30",
+        "goals": "5"
+      },
+      {
+        "season": "1996–2007",
+        "team": "Real Madrid",
+        "apps": "370",
+        "goals": "47"
+      },
+      {
+        "season": "2007–2009",
+        "team": "Fenerbahçe",
+        "apps": "65",
+        "goals": "6"
+      },
+      {
+        "season": "2010–2011",
+        "team": "Corinthians",
+        "apps": "35",
+        "goals": "1"
+      },
+      {
+        "season": "2011–2012",
+        "team": "Anzhi Makhachkala",
+        "apps": "25",
+        "goals": "4"
+      },
+      {
+        "season": "2015–2016",
+        "team": "Delhi Dynamos",
+        "apps": "3",
+        "goals": "0"
+      }
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 214,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-12-09",
+    "correctPlayer": "Romain Saïss",
+    "career": [
+      {
+        "season": "2011–2013",
+        "team": "Clermont",
+        "apps": "53",
+        "goals": "1"
+      },
+      {
+        "season": "2013–2015",
+        "team": "Le Havre",
+        "apps": "65",
+        "goals": "3"
+      },
+      {
+        "season": "2015–2016",
+        "team": "Angers",
+        "apps": "37",
+        "goals": "2"
+      },
+      {
+        "season": "2016–2022",
+        "team": "Wolverhampton Wanderers",
+        "apps": "206",
+        "goals": "15"
+      },
+      {
+        "season": "2022–2023",
+        "team": "Beşiktaş",
+        "apps": "26",
+        "goals": "1"
+      },
+      {
+        "season": "2023–2026",
+        "team": "Al Sadd",
+        "apps": "35",
+        "goals": "2"
+      },
+      {
+        "season": "2023–2024",
+        "team": "Al-Shabab (Kiralık)",
+        "apps": "28",
+        "goals": "4"
+      }
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 215,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-12-10",
+    "correctPlayer": "Matias Delgado",
+    "career": [
+      {
+        "season": "2000–2003",
+        "team": "Chacarita Jrs",
+        "apps": "56",
+        "goals": "5"
+      },
+      {
+        "season": "2003–2006",
+        "team": "Basel",
+        "apps": "114",
+        "goals": "43"
+      },
+      {
+        "season": "2006–2010",
+        "team": "Beşiktaş",
+        "apps": "116",
+        "goals": "27"
+      },
+      {
+        "season": "2010–2013",
+        "team": "Al-Jazira",
+        "apps": "80",
+        "goals": "18"
+      },
+      {
+        "season": "2013–2017",
+        "team": "Basel",
+        "apps": "152",
+        "goals": "40"
+      }
+    ],
+    "difficulty": "kolay"
   }
 ]

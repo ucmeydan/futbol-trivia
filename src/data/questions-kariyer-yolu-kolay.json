@@ -8441,5 +8441,44 @@
       }
     ],
     "difficulty": "kolay"
+  },
+  {
+    "id": 215,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-12-10",
+    "correctPlayer": "Matias Delgado",
+    "career": [
+      {
+        "season": "2000–2003",
+        "team": "Chacarita Jrs",
+        "apps": "56",
+        "goals": "5"
+      },
+      {
+        "season": "2003–2006",
+        "team": "Basel",
+        "apps": "114",
+        "goals": "43"
+      },
+      {
+        "season": "2006–2010",
+        "team": "Beşiktaş",
+        "apps": "116",
+        "goals": "27"
+      },
+      {
+        "season": "2010–2013",
+        "team": "Al-Jazira",
+        "apps": "80",
+        "goals": "18"
+      },
+      {
+        "season": "2013–2017",
+        "team": "Basel",
+        "apps": "152",
+        "goals": "40"
+      }
+    ],
+    "difficulty": "kolay"
   }
 ]

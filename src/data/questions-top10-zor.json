@@ -4857,6 +4857,30 @@
     "difficulty": "zor"
   },
 
+   {
+    "id": 242,
+    "game": "top10",
+    "title": "Süper Lig'de görevi sona eren son 10 teknik direktör? (Geçici teknik direktörler hariç)",
+    "type": "td",
+    "activeDate": "2026-12-10",
+    "targets": [
+      "Bernd Storck",
+      "Joao Pereira",
+      "Orhan Ak",
+      "Emre Belözoğlu",
+      "İsmail Kartal",
+      "Thorsten Fink",
+      "Metin Diyadin",
+      "Uğur Uçar",
+      "Özhan Pulat",
+      "Fatih Tekke"
+
+
+
+    ],
+    "difficulty": "zor"
+  },
+
   {
     "id": 246,
     "game": "top10",

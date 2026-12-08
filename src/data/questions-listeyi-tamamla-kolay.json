@@ -4068,6 +4068,26 @@
   },
 
   {
+    "id": 221,
+    "game": "listeyi-tamamla",
+    "type": "team-tr",
+    "title": "Süper Lig'de sezon başından bu yana teknik direktör değişikliği yapmayan takımlar?",
+    "activeDate": "2026-12-11",
+    "targets": [
+      "Galatasaray",
+      "Beşiktaş",
+      "Amed SK",
+      "Başakşehir",
+      "Kocaelispor",
+      "Rizespor",
+      "Göztepe",
+      "Erzurumspor",
+      "Konyaspor"
+    ],
+    "difficulty": "kolay"
+  },
+
+  {
     "id": 225,
     "game": "listeyi-tamamla",
     "type": "player",

@@ -2628,5 +2628,34 @@
       }
     ],
     "difficulty": "zor"
+  },
+  {
+    "id": 40,
+    "game": "kadro-bul",
+    "activeDate": "2026-12-10",
+    "season": "2006/07",
+    "homeTeam": "Bayer Leverkusen",
+    "awayTeam": "Beşiktaş",
+    "homeScore": 2,
+    "awayScore": 1,
+    "matchDate": "14.12.2006",
+    "league": "UEFA Kupası",
+    "targetTeam": "Beşiktaş",
+    "teamColor": "#1a1a1a",
+    "formation": [1, 4, 2, 3, 1],
+    "players": [
+      { "answer": "RUNJE", "number": 1 },
+      { "answer": "İBRAHİM", "number": 19 },
+      { "answer": "BAKİ", "number": 8 },
+      { "answer": "KORAY", "number": 41 },
+      { "answer": "İBRAHİM", "number": 58 },
+      { "answer": "KLEBERSON", "number": 15 },
+      { "answer": "SERDAR", "number": 2 },
+      { "answer": "BURAK", "number": 7 },
+      { "answer": "RICARDINHO", "number": 17 },     
+      { "answer": "ALİ", "number": 22 },
+      { "answer": "BOBÔ", "number": 13 }
+    ],
+    "difficulty": "zor"
   }
 ]

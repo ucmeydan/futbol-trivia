@@ -4816,5 +4816,23 @@
 
     ],
     "difficulty": "zor"
+  },
+
+  {
+    "id": 239,
+    "game": "listeyi-tamamla",
+    "title": "Türk takımlarının 21.yüzyılda, resmi maçlarda en az 1 defa karşılaştıkları Çekya / Çek Cumhuriyeti takımları?",
+    "type": "team-eu",
+    "activeDate": "2026-12-10",
+    "targets": [
+     "Sparta Prag",
+     "Slavia Prag",
+     "Viktoria Plzen",
+     "Slovacko",
+     "Mlada Boleslav",
+     "Hradec Kralove"
+
+    ],
+    "difficulty": "zor"
   }
 ]

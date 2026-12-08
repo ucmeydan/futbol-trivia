@@ -2631,6 +2631,36 @@
       }
     ],
     "difficulty": "kolay"
+  },
+  {
+    "id": 40,
+    "game": "kadro-bul",
+    "activeDate": "2026-12-10",
+    "season": "2017/18",
+    "homeTeam": "Bayern Münih",
+    "awayTeam": "Beşiktaş",
+    "homeScore": 5,
+    "awayScore": 0,
+    "matchDate": "20.02.2018",
+    "league": "Şampiyonlar Ligi",
+    "targetTeam": "Bayern Münih",
+    "teamColor": "#bf2424",
+    "formation": [1, 4, 2, 3, 1],
+    "players": [
+      { "answer": "ULREICH", "number": 26 },
+      { "answer": "ALABA", "number": 27 },
+      { "answer": "BOATENG", "number": 17 },
+      { "answer": "HUMMELS", "number": 5 },
+      { "answer": "KİMMİCH", "number": 32 },
+      { "answer": "MARTİNEZ", "number": 8 },
+      { "answer": "VİDAL", "number": 23 },
+      { "answer": "COMAN", "number": 29 },
+      { "answer": "RODRİGUEZ", "number": 11 },
+      { "answer": "MÜLLER", "number": 25 },
+      { "answer": "LEWANDOWSKI", "number": 9 }
+     
+    ],
+    "difficulty": "kolay"
   }
 
 ]

@@ -4722,5 +4722,117 @@
 
     ],
     "difficulty": "zor"
+  },
+
+  {
+    "id": 235,
+    "game": "listeyi-tamamla",
+    "title": "Juan Mata'nın futbolculuk kariyerinde formasını giydiği kulüpler?",
+    "type": "team-all",
+    "activeDate": "2026-12-06",
+    "targets": [
+      "Galatasaray",
+      "Valencia",
+      "Chelsea",
+      "Manchester United",
+      "Real Madrid",
+      "Vissel Kobe",
+      "Western Sydney Wanderers",
+      "Melbourne Victory"
+    ],
+    "difficulty": "zor"
+  },
+
+  {
+    "id": 236,
+    "game": "listeyi-tamamla",
+    "title": "Bu sezon TFF 1.Lig'de en az 1 takımla temsil edilen şehirler?",
+    "type": "city",
+    "activeDate": "2026-12-07",
+    "targets": [
+      "İstanbul",
+      "Ankara",
+      "Bursa",
+      "Sivas",
+      "Kayseri",
+      "Batman",
+      "Mardin",
+      "Balıkesir",
+      "Bolu",
+      "Van",
+      "Muğla",
+      "Iğdır",
+      "Antalya",
+      "Manisa"
+
+
+    ],
+    "difficulty": "zor"
+  },
+
+  {
+    "id": 237,
+    "game": "listeyi-tamamla",
+    "title": "Bu sezon Şampiyonlar Ligi'nde en az bir takımla temsil edilen ülkeler?",
+    "type": "country",
+    "activeDate": "2026-12-08",
+    "targets": [
+      "İngiltere",
+      "Fransa",
+      "Almanya",
+      "İtalya",
+      "İspanya",
+      "Portekiz",
+      "Hollanda",
+      "Türkiye",
+      "Çekya",
+      "Yunanistan",
+      "Ukrayna",
+      "Slovakya",
+      "Azerbaycan",
+      "Norveç",
+      "Belçika",
+      "Avusturya"
+
+
+
+    ],
+    "difficulty": "zor"
+  },
+
+  {
+    "id": 238,
+    "game": "listeyi-tamamla",
+    "title": "Türk takımlarının 21.yüzyılda, resmi maçlarda en az 1 defa karşılaştıkları Avusturya takımları?",
+    "type": "team-eu",
+    "activeDate": "2026-12-09",
+    "targets": [
+      "Rapid Wien",
+      "Salzburg",
+      "Sturm Graz",
+      "LASK",
+      "Wolfsberger",
+      "Austria Wien"
+
+    ],
+    "difficulty": "zor"
+  },
+
+  {
+    "id": 239,
+    "game": "listeyi-tamamla",
+    "title": "Türk takımlarının 21.yüzyılda, resmi maçlarda en az 1 defa karşılaştıkları Çekya / Çek Cumhuriyeti takımları?",
+    "type": "team-eu",
+    "activeDate": "2026-12-10",
+    "targets": [
+     "Sparta Prag",
+     "Slavia Prag",
+     "Viktoria Plzen",
+     "Slovacko",
+     "Mlada Boleslav",
+     "Hradec Kralove"
+
+    ],
+    "difficulty": "zor"
   }
 ]
