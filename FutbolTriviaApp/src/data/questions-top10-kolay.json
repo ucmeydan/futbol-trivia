@@ -4295,6 +4295,73 @@
   },
 
   {
+    "id": 217,
+    "game": "top10",
+    "title": "Süper Lig'de güncel piyasa değeri en yüksek 10 takım?",
+    "type": "team-tr",
+    "activeDate": "2026-12-06",
+    "targets": [
+      "Galatasaray",
+      "Beşiktaş",
+      "Fenerbahçe",
+      "Trabzonspor",
+      "Başakşehir",
+      "Göztepe",
+      "Çorum FK",
+      "Samsunspor",
+      "Rizespor",
+      "Kasımpaşa"
+
+    ],
+    "difficulty": "kolay"
+  },
+
+  {
+    "id": 218,
+    "game": "top10",
+    "title": "Şampiyonlar Ligi tarihinde grup/lig aşamasına en fazla kez katılan 10 takım?",
+    "type": "team-all",
+    "activeDate": "2026-12-07",
+    "targets": [
+      "Barcelona",
+      "Real Madrid",
+      "Bayern Münih",
+      "Porto",
+      "Manchester United",
+      "Juventus",
+      "Arsenal",
+      "Dortmund",
+      "Milan",
+      "Olympiakos"
+
+    ],
+    "difficulty": "kolay"
+  },
+
+  {
+    "id": 219,
+    "game": "top10",
+    "title": "Geride kalan 14 hafta itibarıyla Süper Lig'de ilk 10 sırada yer alan takımlar?",
+    "type": "team-tr",
+    "activeDate": "2026-12-08",
+    "targets": [
+      "Galatasaray",
+      "Trabzonspor",
+      "Beşiktaş",
+      "Amed SK",
+      "Fenerbahçe",
+      "Başakşehir",
+      "Kasımpaşa",
+      "Kocaelispor",
+      "Rizespor",
+      "Göztepe"
+
+    ],
+    "difficulty": "kolay"
+  },
+  
+
+  {
     "id": 220,
     "game": "top10",
     "title": "Galatasaray'ın Süper Lig tarihinde en çok mağlup olduğu 10 takım?",
@@ -4311,6 +4378,27 @@
       "Göztepe",
       "Gaziantepspor",
       "Eskişehirspor"
+    ],
+    "difficulty": "kolay"
+  },
+
+  {
+    "id": 221,
+    "game": "top10",
+    "title": "Dünyada güncel piyasa değeri en yüksek 10 futbolcu?",
+    "type": "player",
+    "activeDate": "2026-12-10",
+    "targets": [
+      "Lamine Yamal",
+      "Erling Haaland",
+      "Kylian Mbappé",
+      "Michael Olise",
+      "Jude Bellingham",
+      "Pedri",
+      "Joao Neves",
+      "Vitinha",
+      "Khvicha Kvaratskhelia",
+      "Vinicius Junior"
     ],
     "difficulty": "kolay"
   },
