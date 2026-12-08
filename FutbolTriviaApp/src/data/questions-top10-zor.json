@@ -4773,6 +4773,69 @@
   },
 
   {
+    "id": 238,
+    "game": "top10",
+    "title": "2010 yılında piyasa değeri en yüksek 10 Türk futbolcu?",
+    "type": "player",
+    "activeDate": "2026-12-06",
+    "targets": [
+      "Arda Turan",
+      "Nuri Şahin",
+      "Emre Belözoğlu",
+      "Mevlüt Erdinç",
+      "Volkan Demirel",
+      "Servet Çetin",
+      "Gökdeniz Karadeniz",
+      "Gökhan Gönül",
+      "Tuncay Şanlı",
+      "Mehmet Topal"
+    ],
+    "difficulty": "zor"
+  },
+
+  {
+    "id": 239,
+    "game": "top10",
+    "title": "Süper Lig tarihinde en fazla gol atan 10 Güney Amerikalı futbolcu?",
+    "type": "player",
+    "activeDate": "2026-12-07",
+    "targets": [
+      "Alex De Souza",
+      "Marcio Nobre",
+      "Bobo",
+      "Mauro Icardi",
+      "Fernandao",
+      "Tita",
+      "Anderson Talisca",
+      "Jaba",
+      "Pablo Batalla",
+      "Enner Valencia"
+    ],
+    "difficulty": "zor"
+  },
+
+  {
+    "id": 240,
+    "game": "top10",
+    "title": "Süper Lig tarihinde en fazla gol atan 10 Portekizli futbolcu?",
+    "type": "player",
+    "activeDate": "2026-12-08",
+    "targets": [
+      "Hugo Almeida",
+      "Ariza Makukula",
+      "Andre Castro",
+      "Ricardo Quaresma",
+      "Miguel Cardoso",
+      "Edinho",
+      "Ricardo Vaz Te",
+      "Rafa Silva",
+      "Gedson Fernandes",
+      "Daniel Candeias"
+    ],
+    "difficulty": "zor"
+  },
+
+  {
     "id": 241,
     "game": "top10",
     "title": "Galatasaray'ın transfer ettiği son 10 Afrikalı futbolcu?",
@@ -4789,6 +4852,30 @@
       "Wilfried Zaha",
       "Mostafa Mohamed",
       "Oghenekaro Etebo"
+
+    ],
+    "difficulty": "zor"
+  },
+
+   {
+    "id": 242,
+    "game": "top10",
+    "title": "Süper Lig'de görevi sona eren son 10 teknik direktör? (Geçici teknik direktörler hariç)",
+    "type": "td",
+    "activeDate": "2026-12-10",
+    "targets": [
+      "Bernd Storck",
+      "Joao Pereira",
+      "Orhan Ak",
+      "Emre Belözoğlu",
+      "İsmail Kartal",
+      "Thorsten Fink",
+      "Metin Diyadin",
+      "Uğur Uçar",
+      "Özhan Pulat",
+      "Fatih Tekke"
+
+
 
     ],
     "difficulty": "zor"

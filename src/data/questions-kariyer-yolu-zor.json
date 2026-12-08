@@ -9346,5 +9346,62 @@
       }
     ],
     "difficulty": "zor"
+  },
+  {
+    "id": 229,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-12-10",
+    "correctPlayer": "Alexandros Kyziridis",
+    "career": [
+      {
+        "season": "2019-2019",
+        "team": "Iraklis",
+        "apps": "1",
+        "goals": "0"
+      },
+      {
+        "season": "2019–2020",
+        "team": "Volos",
+        "apps": "8",
+        "goals": "1"
+      },
+      {
+        "season": "2020–2022",
+        "team": "Zlate Moravce",
+        "apps": "70",
+        "goals": "15"
+      },
+      {
+        "season": "2022–2024",
+        "team": "Debrecen",
+        "apps": "34",
+        "goals": "2"
+      },
+      {
+        "season": "2024",
+        "team": "NS Mura (Kiralık)",
+        "apps": "12",
+        "goals": "0"
+      },
+      {
+        "season": "2024–2025",
+        "team": "Michalovce",
+        "apps": "30",
+        "goals": "16"
+      },
+      {
+        "season": "2025–2026",
+        "team": "Hearts",
+        "apps": "45",
+        "goals": "6"
+      },
+      {
+        "season": "2026–",
+        "team": "Çorum FK",
+        "apps": "12",
+        "goals": "4"
+      }
+    ],
+    "difficulty": "zor"
   }
 ]

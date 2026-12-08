@@ -3559,7 +3559,6 @@
     ],
     "difficulty": "kolay"
   },
-
   {
     "id": 192,
     "game": "listeyi-tamamla",
@@ -3567,49 +3566,46 @@
     "type": "player",
     "activeDate": "2026-11-11",
     "targets": [
-     "Beşiktaş",
-     "Fenerbahçe",
-     "Galatasaray",
-     "Trabzonspor",
-     "Manisaspor",
-     "Eskişehirspor"
+      "Beşiktaş",
+      "Fenerbahçe",
+      "Galatasaray",
+      "Trabzonspor",
+      "Manisaspor",
+      "Eskişehirspor"
     ],
     "difficulty": "kolay"
   },
-
-   {
+  {
     "id": 193,
     "game": "listeyi-tamamla",
     "title": "Okan Buruk'un Süper Lig'de teknik direktör olarak görev aldığı takımlar?",
     "type": "team-tr",
     "activeDate": "2026-11-12",
     "targets": [
-     "Galatasaray",
-     "Başakşehir",
-     "Elazığspor",
-     "Akhisar Belediyespor",
-     "Gaziantepspor",
-     "Rizespor",
-     "Sivasspor"
+      "Galatasaray",
+      "Başakşehir",
+      "Elazığspor",
+      "Akhisar Belediyespor",
+      "Gaziantepspor",
+      "Rizespor",
+      "Sivasspor"
     ],
     "difficulty": "kolay"
   },
-
-   {
+  {
     "id": 194,
     "game": "listeyi-tamamla",
     "title": "21.yüzyılda Süper Lig'de şampiyonluk yaşamış yabancı teknik direktörler?",
     "type": "td",
     "activeDate": "2026-11-13",
     "targets": [
-     "Christoph Daum",
-     "Mircea Lucescu",
-     "Eric Gerets",
-     "Zico"
+      "Christoph Daum",
+      "Mircea Lucescu",
+      "Eric Gerets",
+      "Zico"
     ],
     "difficulty": "kolay"
   },
-
   {
     "id": 195,
     "game": "listeyi-tamamla",
@@ -3637,7 +3633,6 @@
     ],
     "difficulty": "kolay"
   },
-
   {
     "id": 196,
     "game": "listeyi-tamamla",
@@ -3664,7 +3659,6 @@
     ],
     "difficulty": "kolay"
   },
-
   {
     "id": 197,
     "game": "listeyi-tamamla",
@@ -3682,8 +3676,7 @@
     ],
     "difficulty": "kolay"
   },
-
-   {
+  {
     "id": 198,
     "game": "listeyi-tamamla",
     "title": "Bu sezon Galatasaray'ın oynadığı 15 resmi maçın tamamında süre alan futbolcular?",
@@ -3698,7 +3691,6 @@
     ],
     "difficulty": "kolay"
   },
-
   {
     "id": 199,
     "game": "listeyi-tamamla",
@@ -3715,7 +3707,6 @@
     ],
     "difficulty": "kolay"
   },
-
   {
     "id": 200,
     "game": "listeyi-tamamla",
@@ -3737,7 +3728,6 @@
     ],
     "difficulty": "kolay"
   },
-
   {
     "id": 201,
     "game": "listeyi-tamamla",
@@ -3756,7 +3746,6 @@
     ],
     "difficulty": "kolay"
   },
-
   {
     "id": 202,
     "game": "listeyi-tamamla",
@@ -3776,23 +3765,21 @@
     ],
     "difficulty": "kolay"
   },
-
-   {
+  {
     "id": 203,
     "game": "listeyi-tamamla",
     "title": "Süper Lig'in son 10 sezonunda, bir sezonda 25 ve üzeri sayıda gol atan oyuncular?",
     "type": "player",
     "activeDate": "2026-11-23",
     "targets": [
-     "Victor Osimhen",
-     "Mauro Icardi",
-     "Enner Valencia",
-     "Mbaye Diagne",
-     "Bafetimbi Gomis"
+      "Victor Osimhen",
+      "Mauro Icardi",
+      "Enner Valencia",
+      "Mbaye Diagne",
+      "Bafetimbi Gomis"
     ],
     "difficulty": "kolay"
   },
-
   {
     "id": 204,
     "game": "listeyi-tamamla",
@@ -3800,19 +3787,17 @@
     "type": "team-eu",
     "activeDate": "2026-11-24",
     "targets": [
-     "Liverpool",
-     "Manchester United",
-     "Arsenal",
-     "Tottenham",
-     "Chelsea",
-     "Manchester City",
-     "Leeds United",
-     "West Brom"
-
+      "Liverpool",
+      "Manchester United",
+      "Arsenal",
+      "Tottenham",
+      "Chelsea",
+      "Manchester City",
+      "Leeds United",
+      "West Brom"
     ],
     "difficulty": "kolay"
   },
-
   {
     "id": 205,
     "game": "listeyi-tamamla",
@@ -3820,23 +3805,21 @@
     "type": "player",
     "activeDate": "2026-11-25",
     "targets": [
-     "Victor Osimhen",
-     "Aleksey Batrakov",
-     "Yunus Akgün",
-     "Barış Alper Yılmaz",
-     "Gabriel Sara",
-     "Lucas Torreira",
-     "Abdülkerim Bardakcı",
-     "Rafael Leao",
-     "Davinson Sanchez",
-     "Roland Sallai",
-     "Mario Lemina",
-     "Deniz Gül"
-
+      "Victor Osimhen",
+      "Aleksey Batrakov",
+      "Yunus Akgün",
+      "Barış Alper Yılmaz",
+      "Gabriel Sara",
+      "Lucas Torreira",
+      "Abdülkerim Bardakcı",
+      "Rafael Leao",
+      "Davinson Sanchez",
+      "Roland Sallai",
+      "Mario Lemina",
+      "Deniz Gül"
     ],
     "difficulty": "kolay"
   },
-
   {
     "id": 206,
     "game": "listeyi-tamamla",
@@ -3852,7 +3835,6 @@
     ],
     "difficulty": "kolay"
   },
-
   {
     "id": 207,
     "game": "listeyi-tamamla",
@@ -3868,12 +3850,10 @@
       "Portekiz",
       "Türkiye",
       "Hollanda"
-
     ],
     "difficulty": "kolay"
   },
-
-   {
+  {
     "id": 210,
     "game": "listeyi-tamamla",
     "title": "Burak Yılmaz'ın kariyerinde kalesine 10 ve üzeri sayıda gol attığı takımlar?",
@@ -3889,11 +3869,9 @@
       "Gaziantepspor",
       "Kasımpaşa",
       "Akhisar Belediyespor"
-
     ],
     "difficulty": "kolay"
   },
-
   {
     "id": 211,
     "game": "listeyi-tamamla",
@@ -3910,11 +3888,9 @@
       "Eldor Shomurodov",
       "Juan",
       "Ernest Muçi"
-
     ],
     "difficulty": "kolay"
   },
-
   {
     "id": 212,
     "game": "listeyi-tamamla",
@@ -3930,11 +3906,9 @@
       "Ricardo Quaresma",
       "Anderson Talisca",
       "Hugo Almeida"
-
     ],
     "difficulty": "kolay"
   },
-
   {
     "id": 213,
     "game": "listeyi-tamamla",
@@ -3953,7 +3927,6 @@
     ],
     "difficulty": "kolay"
   },
-
   {
     "id": 214,
     "game": "listeyi-tamamla",
@@ -3970,12 +3943,171 @@
       "Esenler Erokspor"
     ],
     "difficulty": "kolay"
+  },
+  {
+    "id": 215,
+    "game": "listeyi-tamamla",
+    "type": "player",
+    "title": "Son 10 sezonda (2016/17–2025/26) Galatasaray'da sezonun en golcü futbolcuları? (Eşitlik durumunda daha az süre alan oyuncu listede yer alır)",
+    "activeDate": "2026-12-05",
+    "targets": [
+      "Lukas Podolski",
+      "Bafetimbi Gomis",
+      "Henry Onyekuru",
+      "Radamel Falcao",
+      "Mbaye Diagne",
+      "Kerem Aktürkoğlu",
+      "Mauro Icardi",
+      "Victor Osimhen"
+    ],
+    "difficulty": "kolay"
+  },
+
+  {
+    "id": 216,
+    "game": "listeyi-tamamla",
+    "title": "Alvaro Morata'nın futbolculuk kariyerinde formasını giydiği kulüpler?",
+    "type": "team-all",
+    "activeDate": "2026-12-06",
+    "targets": [
+      "Juventus",
+      "Real Madrid",
+      "Milan",
+      "Chelsea",
+      "Como",
+      "Galatasaray",
+      "Atletico Madrid",
+      "Leganes"
+    ],
+    "difficulty": "kolay"
+  },
+
+  {
+    "id": 217,
+    "game": "listeyi-tamamla",
+    "title": "Bu sezon Süper Lig'de en az 1 takımla temsil ediken şehirler?",
+    "type": "city",
+    "activeDate": "2026-12-07",
+    "targets": [
+      "İstanbul",
+      "Ankara",
+      "Diyarbakır",
+      "Trabzon",
+      "Samsun",
+      "Antalya",
+      "Konya",
+      "Rize",
+      "Gaziantep",
+      "Erzurum",
+      "Kocaeli",
+      "İzmir",
+      "Çorum"
+    ],
+    "difficulty": "kolay"
+  },
+
+  {
+    "id": 218,
+    "game": "listeyi-tamamla",
+    "title": "Son 10 sezonun tamamında Şampiyonlar Ligi grup/lig aşamasında mücadele eden takımlar?",
+    "type": "team-all",
+    "activeDate": "2026-12-08",
+    "targets": [
+      "Bayern Münih",
+      "Barcelona",
+      "Real Madrid",
+      "Atletico Madrid",
+      "PSG",
+      "Manchester City"
+
+    ],
+    "difficulty": "kolay"
+  },
+
+  {
+    "id": 219,
+    "game": "listeyi-tamamla",
+    "title": "Bu sezon Galatasaray formasıyla en az 2 gole katkı yapan (gol + asist) oyuncular?",
+    "type": "player",
+    "activeDate": "2026-12-09",
+    "targets": [
+      "Victor Osimhen",
+      "Barış Alper Yılmaz",
+      "Aleksey Batrakov",
+      "Yunus Akgün",
+      "Deniz Gül",
+      "Gabriel Sara",
+      "Lucas Torreira",
+      "Abdülkerim Bardakcı",
+      "Rafael Leao",
+      "Davinson Sanchez",
+      "Roland Sallai"
+
+    ],
+    "difficulty": "kolay"
+  },
+
+  {
+    "id": 220,
+    "game": "listeyi-tamamla",
+    "type": "player",
+    "title": "Son 10 sezonda (2016/17–2025/26) Fenerbahçe'de sezonun en golcü futbolcuları? (Eşitlik durumunda daha az süre alan oyuncu listede yer alır)",
+    "activeDate": "2026-12-10",
+    "targets": [
+      "Anderson Talisca",
+      "Youssef En Nesyri",
+      "Edin Dzeko",
+      "Enner Valencia",
+      "Serdar Dursun",
+      "Vedat Muriqi",
+      "Roberto Soldado",
+      "Giuliano",
+      "Moussa Sow"
+    ],
+    "difficulty": "kolay"
+  },
+
+  {
+    "id": 221,
+    "game": "listeyi-tamamla",
+    "type": "team-tr",
+    "title": "Süper Lig'de sezon başından bu yana teknik direktör değişikliği yapmayan takımlar?",
+    "activeDate": "2026-12-11",
+    "targets": [
+      "Galatasaray",
+      "Beşiktaş",
+      "Amed SK",
+      "Başakşehir",
+      "Kocaelispor",
+      "Rizespor",
+      "Göztepe",
+      "Erzurumspor",
+      "Konyaspor"
+    ],
+    "difficulty": "kolay"
+  },
+
+  {
+    "id": 225,
+    "game": "listeyi-tamamla",
+    "type": "player",
+    "title": "Son 10 sezonda (2016/17–2025/26) Beşiktaş'ta sezonun en golcü futbolcuları? (Eşitlik durumunda daha az süre alan oyuncu listede yer alır)",
+    "activeDate": "2026-12-15",
+    "targets": [
+      "Tammy Abraham",
+      "Ciro Immobile",
+      "Vincent Aboubakar",
+      "Cenk Tosun",
+      "Michy Batshuayi",
+      "Cyle Larin",
+      "Burak Yılmaz",
+      "Anderson Talisca"
+
+    ],
+    "difficulty": "kolay"
   }
-
-
 
   
 
 
- 
 ]

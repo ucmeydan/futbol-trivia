@@ -79,6 +79,7 @@
     "matchDate": "22.10.2009",
     "targetTeam": "Fenerbahçe",
     "teamColor": "#FFDD00",
+    "teamColorSecondary": "#1A2F6B",
     "formation": [
       1,
       4,
@@ -346,6 +347,7 @@
     "matchDate": "13.10.2022",
     "targetTeam": "Trabzonspor",
     "teamColor": "#8B1C2E",
+    "teamColorSecondary": "#1565C0",
     "formation": [
       1,
       4,
@@ -413,6 +415,7 @@
     "matchDate": "12.03.2009",
     "targetTeam": "Galatasaray",
     "teamColor": "#E8211B",
+    "teamColorSecondary": "#FDB913",
     "formation": [
       1,
       4,
@@ -547,6 +550,7 @@
     "matchDate": "26.02.2004",
     "targetTeam": "Galatasaray",
     "teamColor": "#E8211B",
+    "teamColorSecondary": "#FDB913",
     "formation": [
       1,
       4,
@@ -1423,6 +1427,7 @@
     "matchDate": "25.02.2010",
     "targetTeam": "Galatasaray",
     "teamColor": "#E8192C",
+    "teamColorSecondary": "#FDB913",
     "formation": [
       1,
       4,
@@ -1491,6 +1496,7 @@
     "league": "Süper Lig",
     "targetTeam": "Fenerbahçe",
     "teamColor": "#FFDD00",
+    "teamColorSecondary": "#1A2F6B",
     "formation": [
       1,
       4,
@@ -1966,6 +1972,7 @@
     "league": "Süper Lig",
     "targetTeam": "Galatasaray",
     "teamColor": "#E8192C",
+    "teamColorSecondary": "#FDB913",
     "formation": [
       1,
       4,
@@ -2237,6 +2244,7 @@
     "league": "Süper Lig",
     "targetTeam": "Galatasaray",
     "teamColor": "#C8102E",
+    "teamColorSecondary": "#FDB913",
     "formation": [
       1,
       4,
@@ -2359,6 +2367,75 @@
     ],
     "difficulty": "zor"
   },
+
+  {
+    "id": 36,
+    "game": "kadro-bul",
+    "activeDate": "2026-12-06",
+    "season": "2003/04",
+    "homeTeam": "Beşiktaş",
+    "awayTeam": "Samsunspor",
+    "homeScore": 0,
+    "awayScore": 4,
+    "penaltyNote": "Hükmen",
+    "matchDate": "25.01.2004",
+    "league": "Süper Lig",
+    "targetTeam": "Beşiktaş",
+    "teamColor": "#1a1a1a",
+    "formation": [
+      1,
+      3,
+      5,
+      2
+    ],
+    "players": [
+      {
+        "answer": "CÓRDOBA",
+        "number": 1
+      },
+      {
+        "answer": "TAYFUR",
+        "number": 3
+      },
+      {
+        "answer": "ZAGO",
+        "number": 30
+      },
+      {
+        "answer": "AHMET",
+        "number": 4
+      },
+      {
+        "answer": "İBRAHİM",
+        "number": 19
+      },
+      {
+        "answer": "YASİN",
+        "number": 6
+      },
+      {
+        "answer": "TÜMER",
+        "number": 67
+      },
+      {
+        "answer": "GİUNTİ",
+        "number": 20
+      },
+      {
+        "answer": "DABROWSKİ",
+        "number": 17
+      },
+      {
+        "answer": "İLHAN",
+        "number": 26
+      },
+      {
+        "answer": "PANCU",
+        "number": 9
+      }
+    ],
+    "difficulty": "zor"
+  },
   {
     "id": 37,
     "game": "kadro-bul",
@@ -2423,6 +2500,161 @@
         "answer": "STURRIDGE",
         "number": 15
       }
+    ],
+    "difficulty": "zor"
+  },
+  {
+    "id": 38,
+    "game": "kadro-bul",
+    "activeDate": "2026-12-08",
+    "season": "2019/20",
+    "homeTeam": "AEK Atina",
+    "awayTeam": "Trabzonspor",
+    "homeScore": 1,
+    "awayScore": 3,
+    "matchDate": "22.08.2019",
+    "league": "Avrupa Ligi Elemeleri",
+    "targetTeam": "Trabzonspor",
+    "teamColor": "#8B1C2E",
+    "teamColorSecondary": "#1565C0",
+    "formation": [1, 4, 4, 2],
+    "players": [
+      {
+        "answer": "UĞURCAN",
+        "number": 1
+      },
+      {
+        "answer": "NOVAK",
+        "number": 77
+      },
+      {
+        "answer": "HOSSEİNİ",
+        "number": 5
+      },
+      {
+        "answer": "AHMET",
+        "number": 4
+      },
+      {
+        "answer": "PEREİRA",
+        "number": 47
+      },
+      {
+        "answer": "NWAKAEME",
+        "number": 9
+      },
+      {
+        "answer": "ABDÜLKADİR",
+        "number": 61
+      },
+      {
+        "answer": "SOSA",
+        "number": 8
+      },
+      {
+        "answer": "ABDÜLKADİR",
+        "number": 10
+      },
+      {
+        "answer": "EKUBAN",
+        "number": 18
+      },
+      {
+        "answer": "SØRLOTH",
+        "number": 11
+      }
+    ],
+    "difficulty": "zor"
+  },
+  {
+    "id": 39,
+    "game": "kadro-bul",
+    "activeDate": "2026-12-09",
+    "season": "2017/18",
+    "homeTeam": "Sturm Graz",
+    "awayTeam": "Fenerbahçe",
+    "homeScore": 1,
+    "awayScore": 2,
+    "matchDate": "27.07.2017",
+    "league": "Avrupa Ligi Elemeleri",
+    "targetTeam": "Fenerbahçe",
+    "teamColor": "#FFDD00",
+    "teamColorSecondary": "#1A2F6B",
+    "formation": [1, 4, 2, 3, 1],
+    "players": [
+      {
+        "answer": "VOLKAN",
+        "number": 1
+      },
+      {
+        "answer": "HASAN ALİ",
+        "number": 3
+      },
+      {
+        "answer": "NEUSTADTER",
+        "number": 33
+      },
+      {
+        "answer": "SKRTEL",
+        "number": 37
+      },
+      {
+        "answer": "ŞENER",
+        "number": 19
+      },
+      {
+        "answer": "OZAN",
+        "number": 8
+      },
+      {
+        "answer": "SOUZA",
+        "number": 89
+      },
+      {
+        "answer": "VALBUENA",
+        "number": 28
+      },
+      {
+        "answer": "ALPER",
+        "number": 7
+      },
+      {
+        "answer": "DİRAR",
+        "number": 17
+      },
+      {
+        "answer": "AHMETHAN",
+        "number": 39
+      }
+    ],
+    "difficulty": "zor"
+  },
+  {
+    "id": 40,
+    "game": "kadro-bul",
+    "activeDate": "2026-12-10",
+    "season": "2006/07",
+    "homeTeam": "Bayer Leverkusen",
+    "awayTeam": "Beşiktaş",
+    "homeScore": 2,
+    "awayScore": 1,
+    "matchDate": "14.12.2006",
+    "league": "UEFA Kupası",
+    "targetTeam": "Beşiktaş",
+    "teamColor": "#1a1a1a",
+    "formation": [1, 4, 2, 3, 1],
+    "players": [
+      { "answer": "RUNJE", "number": 1 },
+      { "answer": "İBRAHİM", "number": 19 },
+      { "answer": "BAKİ", "number": 8 },
+      { "answer": "KORAY", "number": 41 },
+      { "answer": "İBRAHİM", "number": 58 },
+      { "answer": "KLEBERSON", "number": 15 },
+      { "answer": "SERDAR", "number": 2 },
+      { "answer": "BURAK", "number": 7 },
+      { "answer": "RICARDINHO", "number": 17 },     
+      { "answer": "ALİ", "number": 22 },
+      { "answer": "BOBÔ", "number": 13 }
     ],
     "difficulty": "zor"
   }

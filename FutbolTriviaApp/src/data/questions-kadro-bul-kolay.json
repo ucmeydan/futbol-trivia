@@ -12,6 +12,7 @@
     "matchDate": "29.11.2023",
     "targetTeam": "Galatasaray",
     "teamColor": "#F7A014",
+    "teamColorSecondary": "#FDB913",
     "formation": [
       1,
       4,
@@ -213,6 +214,7 @@
     "matchDate": "07.03.2024",
     "targetTeam": "Fenerbahçe",
     "teamColor": "#FFDD00",
+    "teamColorSecondary": "#1A2F6B",
     "formation": [
       1,
       4,
@@ -413,6 +415,7 @@
     "matchDate": "19.09.2007",
     "targetTeam": "Fenerbahçe",
     "teamColor": "#FFDD00",
+    "teamColorSecondary": "#1A2F6B",
     "formation": [
       1,
       4,
@@ -614,6 +617,7 @@
     "matchDate": "22.05.2026",
     "targetTeam": "Trabzonspor",
     "teamColor": "#8B1C2E",
+    "teamColorSecondary": "#1565C0",
     "formation": [
       1,
       4,
@@ -680,6 +684,7 @@
     "matchDate": "09.04.2013",
     "targetTeam": "Galatasaray",
     "teamColor": "#E8211B",
+    "teamColorSecondary": "#FDB913",
     "formation": [
       1,
       4,
@@ -881,6 +886,7 @@
     "matchDate": "25.04.2013",
     "targetTeam": "Fenerbahçe",
     "teamColor": "#FFED00",
+    "teamColorSecondary": "#1A2F6B",
     "formation": [
       1,
       4,
@@ -1014,6 +1020,7 @@
     "matchDate": "19.05.2019",
     "targetTeam": "Galatasaray",
     "teamColor": "#E30A17",
+    "teamColorSecondary": "#FDB913",
     "formation": [
       1,
       4,
@@ -1285,6 +1292,7 @@
     "matchDate": "24.10.2024",
     "targetTeam": "Fenerbahçe",
     "teamColor": "#FFED00",
+    "teamColorSecondary": "#1A2F6B",
     "formation": [
       1,
       4,
@@ -1419,6 +1427,7 @@
     "matchDate": "23.01.2022",
     "targetTeam": "Trabzonspor",
     "teamColor": "#7B1E34",
+    "teamColorSecondary": "#1565C0",
     "formation": [
       1,
       4,
@@ -1487,6 +1496,7 @@
     "matchDate": "16.09.2023",
     "targetTeam": "Galatasaray",
     "teamColor": "#E8192C",
+    "teamColorSecondary": "#FDB913",
     "formation": [
       1,
       4,
@@ -1692,6 +1702,7 @@
     "league": "Şampiyonlar Ligi Elemeleri",
     "targetTeam": "Fenerbahçe",
     "teamColor": "#FFDD00",
+    "teamColorSecondary": "#1A2F6B",
     "formation": [
       1,
       4,
@@ -1760,6 +1771,7 @@
     "league": "Şampiyonlar Ligi Elemeleri",
     "targetTeam": "Fenerbahçe",
     "teamColor": "#FFDD00",
+    "teamColorSecondary": "#1A2F6B",
     "formation": [
       1,
       4,
@@ -1896,6 +1908,7 @@
     "league": "Avrupa Süper Kupası",
     "targetTeam": "Galatasaray",
     "teamColor": "#E8192C",
+    "teamColorSecondary": "#FDB913",
     "formation": [
       1,
       4,
@@ -2032,6 +2045,7 @@
     "league": "Türkiye Kupası Finali",
     "targetTeam": "Fenerbahçe",
     "teamColor": "#FFDD00",
+    "teamColorSecondary": "#1A2F6B",
     "formation": [
       1,
       4,
@@ -2236,6 +2250,7 @@
     "league": "Süper Lig",
     "targetTeam": "Galatasaray",
     "teamColor": "#C8102E",
+    "teamColorSecondary": "#FDB913",
     "formation": [
       1,
       4,
@@ -2304,6 +2319,7 @@
     "league": "Süper Lig",
     "targetTeam": "Fenerbahçe",
     "teamColor": "#FFDD00",
+    "teamColorSecondary": "#1A2F6B",
     "formation": [
       1,
       4,
@@ -2355,6 +2371,69 @@
       {
         "answer": "SOLDADO",
         "number": 99
+      }
+    ],
+    "difficulty": "kolay"
+  },
+
+  {
+    "id": 36,
+    "game": "kadro-bul",
+    "activeDate": "2026-12-06",
+    "season": "2024/25",
+    "homeTeam": "Beşiktaş",
+    "awayTeam": "Samsunspor",
+    "homeScore": 0,
+    "awayScore": 0,
+    "matchDate": "18.01.2025",
+    "league": "Süper Lig",
+    "targetTeam": "Beşiktaş",
+    "teamColor": "#1a1a1a",
+    "formation": [1, 4, 2, 3, 1],
+    "players": [
+      {
+        "answer": "ERSİN",
+        "number": 34
+      },
+      {
+        "answer": "MASUAKU",
+        "number": 26
+      },
+      {
+        "answer": "EMİRHAN",
+        "number": 53
+      },
+      {
+        "answer": "UDUOKHAI",
+        "number": 14
+      },
+      {
+        "answer": "SVENSSON",
+        "number": 2
+      },
+      {
+        "answer": "AL MUSRATİ",
+        "number": 6
+      },
+      {
+        "answer": "FERNANDES",
+        "number": 83
+      },
+      {
+        "answer": "RAFA SİLVA",
+        "number": 27
+      },
+      {
+        "answer": "JOÃO MARİO",
+        "number": 18
+      },
+      {
+        "answer": "RASHİCA",
+        "number": 7
+      },
+      {
+        "answer": "İMMOBİLE",
+        "number": 17
       }
     ],
     "difficulty": "kolay"
@@ -2426,5 +2505,162 @@
       }
     ],
     "difficulty": "kolay"
+  },
+  {
+    "id": 38,
+    "game": "kadro-bul",
+    "activeDate": "2026-12-08",
+    "season": "2024/25",
+    "homeTeam": "Galatasaray",
+    "awayTeam": "PAOK",
+    "homeScore": 3,
+    "awayScore": 1,
+    "matchDate": "25.09.2024",
+    "league": "Avrupa Ligi",
+    "targetTeam": "Galatasaray",
+    "teamColor": "#E8211B",
+    "teamColorSecondary": "#FDB913",
+    "formation": [1, 4, 2, 3, 1],
+    "players": [
+      {
+        "answer": "GÜNAY",
+        "number": 19
+      },
+      {
+        "answer": "JAKOBS",
+        "number": 4
+      },
+      {
+        "answer": "ABDÜLKERİM",
+        "number": 42
+      },
+      {
+        "answer": "SANCHEZ",
+        "number": 6
+      },
+      {
+        "answer": "KAAN",
+        "number": 23
+      },
+      {
+        "answer": "TORREIRA",
+        "number": 34
+      },
+      {
+        "answer": "SARA",
+        "number": 20
+      },
+      {
+        "answer": "YUNUS",
+        "number": 11
+      },
+      {
+        "answer": "MERTENS",
+        "number": 10
+      },
+      {
+        "answer": "BARIŞ ALPER",
+        "number": 53
+      },
+      {
+        "answer": "OSİMHEN",
+        "number": 45
+      }
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 39,
+    "game": "kadro-bul",
+    "activeDate": "2026-12-09",
+    "season": "2013/14",
+    "homeTeam": "Fenerbahçe",
+    "awayTeam": "Salzburg",
+    "homeScore": 3,
+    "awayScore": 1,
+    "matchDate": "06.08.2013",
+    "league": "Şampiyonlar Ligi Elemeleri",
+    "targetTeam": "Fenerbahçe",
+    "teamColor": "#FFDD00",
+    "teamColorSecondary": "#1A2F6B",
+    "formation": [1, 4, 2, 3, 1],
+    "players": [
+      {
+        "answer": "VOLKAN",
+        "number": 1
+      },
+      {
+        "answer": "KADLEC",
+        "number": 24
+      },
+      {
+        "answer": "ALVES",
+        "number": 22
+      },
+      {
+        "answer": "YOBO",
+        "number": 6
+      },
+      {
+        "answer": "MEHMET",
+        "number": 38
+      },
+      {
+        "answer": "MEHMET",
+        "number": 5
+      },
+      {
+        "answer": "MEİRELES",
+        "number": 14
+      },
+      {
+        "answer": "SOW",
+        "number": 7
+      },
+      {
+        "answer": "BARONİ",
+        "number": 16
+      },
+      {
+        "answer": "KUYT",
+        "number": 11
+      },
+      {
+        "answer": "WEBO",
+        "number": 99
+      }
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 40,
+    "game": "kadro-bul",
+    "activeDate": "2026-12-10",
+    "season": "2017/18",
+    "homeTeam": "Bayern Münih",
+    "awayTeam": "Beşiktaş",
+    "homeScore": 5,
+    "awayScore": 0,
+    "matchDate": "20.02.2018",
+    "league": "Şampiyonlar Ligi",
+    "targetTeam": "Bayern Münih",
+    "teamColor": "#bf2424",
+    "formation": [1, 4, 2, 3, 1],
+    "players": [
+      { "answer": "ULREICH", "number": 26 },
+      { "answer": "ALABA", "number": 27 },
+      { "answer": "BOATENG", "number": 17 },
+      { "answer": "HUMMELS", "number": 5 },
+      { "answer": "KİMMİCH", "number": 32 },
+      { "answer": "MARTİNEZ", "number": 8 },
+      { "answer": "VİDAL", "number": 23 },
+      { "answer": "COMAN", "number": 29 },
+      { "answer": "RODRİGUEZ", "number": 11 },
+      { "answer": "MÜLLER", "number": 25 },
+      { "answer": "LEWANDOWSKI", "number": 9 }
+     
+    ],
+    "difficulty": "kolay"
   }
+
 ]
