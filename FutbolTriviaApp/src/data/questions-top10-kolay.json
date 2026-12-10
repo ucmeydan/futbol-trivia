@@ -4403,6 +4403,27 @@
     "difficulty": "kolay"
   },
 
+  {
+    "id": 222,
+    "game": "top10",
+    "title": "Bu sezon Fenerbahçe formasıyla en çok gol katkısı (Gol + Asist) yapan 10 oyuncu? (10 Aralık itibarıyla)",
+    "type": "player",
+    "activeDate": "2026-12-11",
+    "targets": [
+      "Mason Greenwood",
+      "Vedat Muriqi",
+      "Oğuz Aydın",
+      "İrfan Can Kahveci",
+      "Kerem Aktürkoğlu",
+      "Archie Brown",
+      "Anderson Talisca",
+      "Milan Skriniar",
+      "Matteo Guendouzi",
+      "Romelu Lukaku"
+    ],
+    "difficulty": "kolay"
+  },
+
    {
     "id": 228,
     "game": "top10",

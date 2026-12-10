@@ -9403,5 +9403,149 @@
       }
     ],
     "difficulty": "zor"
+  },
+  {
+    "id": 230,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-12-11",
+    "correctPlayer": "Angelo Sagal",
+    "career": [
+      {
+        "season": "2011–2013",
+        "team": "Rangers de Talca",
+        "apps": "27",
+        "goals": "0"
+      },
+      {
+        "season": "2013–2017",
+        "team": "Huachipato",
+        "apps": "67",
+        "goals": "17"
+      },
+      {
+        "season": "2017–2020",
+        "team": "Pachuca",
+        "apps": "75",
+        "goals": "14"
+      },
+      {
+        "season": "2019–2020",
+        "team": "FC Juárez (Kiralık)",
+        "apps": "27",
+        "goals": "3"
+      },
+      {
+        "season": "2020–2021",
+        "team": "Denizlispor",
+        "apps": "36",
+        "goals": "1"
+      },
+      {
+        "season": "2021–2023",
+        "team": "Gaziantep FK",
+        "apps": "51",
+        "goals": "6"
+      },
+      {
+        "season": "2023",
+        "team": "Ferencváros (Kiralık)",
+        "apps": "7",
+        "goals": "0"
+      },
+      {
+        "season": "2023–2025",
+        "team": "Apollon",
+        "apps": "51",
+        "goals": "12"
+      },
+      {
+        "season": "2025–2026",
+        "team": "AE Larisa",
+        "apps": "31",
+        "goals": "6"
+      },
+      {
+        "season": "2026–",
+        "team": "Kifisia",
+        "apps": "15",
+        "goals": "6"
+      }
+    ],
+    "difficulty": "zor"
+  },
+  {
+    "id": 231,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-12-12",
+    "correctPlayer": "Ze Luis",
+    "career": [
+      {
+        "season": "2009–2011",
+        "team": "Gil Vicente",
+        "apps": "32",
+        "goals": "16"
+      },
+      {
+        "season": "2011–2015",
+        "team": "Braga",
+        "apps": "47",
+        "goals": "15"
+      },
+      {
+        "season": "2012",
+        "team": "Gil Vicente (Kiralık)",
+        "apps": "16",
+        "goals": "5"
+      },
+      {
+        "season": "2013–2014",
+        "team": "Videoton FC (Kiralık)",
+        "apps": "29",
+        "goals": "10"
+      },
+      {
+        "season": "2015–2019",
+        "team": "Spartak Moskova",
+        "apps": "109",
+        "goals": "35"
+      },
+      {
+        "season": "2019–2020",
+        "team": "Porto",
+        "apps": "32",
+        "goals": "10"
+      },
+      {
+        "season": "2020–2022",
+        "team": "Lokomotiv Moskova",
+        "apps": "16",
+        "goals": "1"
+      },
+      {
+        "season": "2022",
+        "team": "Al-Taawoun",
+        "apps": "8",
+        "goals": "1"
+      },
+      {
+        "season": "2022–2023",
+        "team": "Hatayspor",
+        "apps": "15",
+        "goals": "2"
+      },
+      {
+        "season": "2023–2024",
+        "team": "Farense",
+        "apps": "18",
+        "goals": "3"
+      },
+      {
+        "season": "2024–2025",
+        "team": "AVS",
+        "apps": "28",
+        "goals": "5"
+      }
+    ],
+    "difficulty": "zor"
   }
 ]

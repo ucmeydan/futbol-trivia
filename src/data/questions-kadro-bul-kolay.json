@@ -2661,6 +2661,36 @@
      
     ],
     "difficulty": "kolay"
+  },
+  {
+    "id": 41,
+    "game": "kadro-bul",
+    "activeDate": "2026-12-11",
+    "season": "2019/20",
+    "homeTeam": "Real Madrid",
+    "awayTeam": "Galatasaray",
+    "homeScore": 6,
+    "awayScore": 0,
+    "matchDate": "06.11.2019",
+    "league": "Şampiyonlar Ligi",
+    "targetTeam": "Real Madrid",
+    "teamColor": "#FFFFFF",
+    "teamColorSecondary": "#00529F",
+    "formation": [1, 4, 3, 3],
+    "players": [
+      { "answer": "COURTOIS", "number": 13 },
+      { "answer": "MARCELO", "number": 12 },
+      { "answer": "RAMOS", "number": 4 },
+      { "answer": "VARANE", "number": 5 },
+      { "answer": "CARVAJAL", "number": 2 },
+      { "answer": "VALVERDE", "number": 15 },
+      { "answer": "CASEMİRO", "number": 14 },
+      { "answer": "KROOS", "number": 8 },
+      { "answer": "HAZARD", "number": 7 },
+      { "answer": "BENZEMA", "number": 9 },
+      { "answer": "RODRYGO", "number": 27 }
+    ],
+    "difficulty": "kolay"
   }
 
 ]

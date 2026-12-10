@@ -8480,5 +8480,62 @@
       }
     ],
     "difficulty": "kolay"
+  },
+  {
+    "id": 216,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-12-11",
+    "correctPlayer": "Marcao",
+    "career": [
+      {
+        "season": "2015–2018",
+        "team": "Atlético Paranaense",
+        "apps": "23",
+        "goals": "1"
+      },
+      {
+        "season": "2015",
+        "team": "Guaratinguetá (Kiralık)",
+        "apps": "8",
+        "goals": "0"
+      },
+      {
+        "season": "2016",
+        "team": "Ferroviária (Kiralık)",
+        "apps": "14",
+        "goals": "0"
+      },
+      {
+        "season": "2017",
+        "team": "Atlético Goianiense (Kiralık)",
+        "apps": "1",
+        "goals": "0"
+      },
+      {
+        "season": "2017–2018",
+        "team": "Rio Ave (Kiralık)",
+        "apps": "25",
+        "goals": "1"
+      },
+      {
+        "season": "2018–2019",
+        "team": "Chaves",
+        "apps": "24",
+        "goals": "3"
+      },
+      {
+        "season": "2019–2022",
+        "team": "Galatasaray",
+        "apps": "141",
+        "goals": "2"
+      },
+      {
+        "season": "2022–2026",
+        "team": "Sevilla",
+        "apps": "49",
+        "goals": "2"
+      }
+    ],
+    "difficulty": "kolay"
   }
 ]
