@@ -8537,5 +8537,50 @@
       }
     ],
     "difficulty": "kolay"
+  },
+  {
+    "id": 217,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-12-12",
+    "correctPlayer": "Paul Onuachu",
+    "career": [
+      {
+        "season": "2013–2019",
+        "team": "Midtjylland",
+        "apps": "181",
+        "goals": "74"
+      },
+      {
+        "season": "2015",
+        "team": "Vejle (Kiralık)",
+        "apps": "13",
+        "goals": "5"
+      },
+      {
+        "season": "2019–2023",
+        "team": "Genk",
+        "apps": "134",
+        "goals": "85"
+      },
+      {
+        "season": "2023–2025",
+        "team": "Southampton",
+        "apps": "40",
+        "goals": "4"
+      },
+      {
+        "season": "2023–2024",
+        "team": "Trabzonspor (Kiralık)",
+        "apps": "25",
+        "goals": "17"
+      },
+      {
+        "season": "2025–",
+        "team": "Trabzonspor",
+        "apps": "54",
+        "goals": "31"
+      }
+    ],
+    "difficulty": "kolay"
   }
 ]
