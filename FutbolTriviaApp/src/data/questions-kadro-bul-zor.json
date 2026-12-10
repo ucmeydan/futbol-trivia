@@ -2657,5 +2657,35 @@
       { "answer": "BOBÔ", "number": 13 }
     ],
     "difficulty": "zor"
+  },
+  {
+    "id": 41,
+    "game": "kadro-bul",
+    "activeDate": "2026-12-11",
+    "season": "2011/12",
+    "homeTeam": "Inter",
+    "awayTeam": "Trabzonspor",
+    "homeScore": 0,
+    "awayScore": 1,
+    "matchDate": "14.09.2011",
+    "league": "Şampiyonlar Ligi",
+    "targetTeam": "Trabzonspor",
+    "teamColor": "#8B1C2E",
+    "teamColorSecondary": "#1565C0",
+    "formation": [1, 4, 2, 3, 1],
+    "players": [
+      { "answer": "TOLGA", "number": 29 },
+      { "answer": "CECH", "number": 5 },
+      { "answer": "GLOWACKI", "number": 6 },
+      { "answer": "GİRAY", "number": 23 },
+      { "answer": "CELUSTKA", "number": 28 },
+      { "answer": "ZOKORA", "number": 15 },
+      { "answer": "COLMAN", "number": 20 },
+      { "answer": "HALİL", "number": 9 },
+      { "answer": "ALANZINHO", "number": 25 },
+      { "answer": "SERKAN", "number": 30 },
+      { "answer": "HENRİQUE", "number": 12 }
+    ],
+    "difficulty": "zor"
   }
 ]

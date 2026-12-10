@@ -4874,9 +4874,27 @@
       "Uğur Uçar",
       "Özhan Pulat",
       "Fatih Tekke"
+    ],
+    "difficulty": "zor"
+  },
 
-
-
+  {
+    "id": 243,
+    "game": "top10",
+    "title": "Fenerbahçe'nin Avrupa kupalarında deplasmanda mağlup ettiği son 10 takım? (Ön elemeler dahil)",
+    "type": "team-eu",
+    "activeDate": "2026-12-11",
+    "targets": [
+      "LASK",
+      "Shakhtar",
+      "Lyon",
+      "Sturm Graz",
+      "Nottingham Forest",
+      "Brann",
+      "Rangers",
+      "Slavia Prag",
+      "Lugano",
+      "Union SG"
     ],
     "difficulty": "zor"
   },
