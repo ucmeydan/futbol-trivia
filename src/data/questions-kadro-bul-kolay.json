@@ -2691,6 +2691,36 @@
       { "answer": "RODRYGO", "number": 27 }
     ],
     "difficulty": "kolay"
+  },
+  {
+    "id": 42,
+    "game": "kadro-bul",
+    "activeDate": "2026-12-12",
+    "season": "2024/25",
+    "homeTeam": "Galatasaray",
+    "awayTeam": "Eyüpspor",
+    "homeScore": 2,
+    "awayScore": 2,
+    "matchDate": "01.12.2024",
+    "league": "Süper Lig",
+    "targetTeam": "Galatasaray",
+    "teamColor": "#F7A014",
+    "teamColorSecondary": "#FDB913",
+    "formation": [1, 3, 4, 1, 2],
+    "players": [
+      { "answer": "MUSLERA", "number": 1 },
+      { "answer": "SÁNCHEZ", "number": 6 },
+      { "answer": "METEHAN", "number": 90 },
+      { "answer": "ABDÜLKERİM", "number": 42 },
+      { "answer": "SALLAI", "number": 7 },
+      { "answer": "TORREİRA", "number": 34 },
+      { "answer": "SARA", "number": 20 },
+      { "answer": "BARIŞ ALPER", "number": 53 },
+      { "answer": "YUNUS", "number": 11 },
+      { "answer": "OSİMHEN", "number": 45 },
+      { "answer": "MERTENS", "number": 10 }
+    ],
+    "difficulty": "kolay"
   }
 
 ]

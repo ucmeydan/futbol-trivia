@@ -2687,5 +2687,35 @@
       { "answer": "HENRİQUE", "number": 12 }
     ],
     "difficulty": "zor"
+  },
+  {
+    "id": 42,
+    "game": "kadro-bul",
+    "activeDate": "2026-12-12",
+    "season": "2024/25",
+    "homeTeam": "Galatasaray",
+    "awayTeam": "Eyüpspor",
+    "homeScore": 2,
+    "awayScore": 2,
+    "matchDate": "01.12.2024",
+    "league": "Süper Lig",
+    "targetTeam": "Eyüpspor",
+    "teamColor": "#FFD700",
+    "teamColorSecondary": "#1C1C1C",
+    "formation": [1, 4, 3, 1, 2],
+    "players": [
+      { "answer": "BERKE", "number": 1 },
+      { "answer": "CANER", "number": 88 },
+      { "answer": "CLARO", "number": 4 },
+      { "answer": "DORUKHAN", "number": 5 },
+      { "answer": "DUBOİS", "number": 15 },
+      { "answer": "TAYFUR", "number": 75 },
+      { "answer": "TAŞKIN", "number": 28 },
+      { "answer": "HALİL", "number": 7 },
+      { "answer": "EMRE", "number": 8 },
+      { "answer": "THİAM", "number": 9 },
+      { "answer": "BRUNO", "number": 99 }
+    ],
+    "difficulty": "zor"
   }
 ]
