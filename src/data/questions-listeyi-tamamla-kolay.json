@@ -4087,6 +4087,28 @@
     "difficulty": "kolay"
   },
 
+   {
+    "id": 222,
+    "game": "listeyi-tamamla",
+    "title": "Son 5 sezonda 5 büyük ligde şampiyonluk yaşayan takımlar?",
+    "type": "team-eu",
+    "activeDate": "2026-12-12",
+    "targets": [
+      "Bayer Leverkusen",
+      "Bayern Münih",
+      "PSG",
+      "Inter",
+      "Napoli",
+      "Manchester City",
+      "Liverpool",
+      "Arsenal",
+      "Barcelona",
+      "Real Madrid",
+      "Milan"
+    ],
+    "difficulty": "kolay"
+  },
+
   {
     "id": 225,
     "game": "listeyi-tamamla",
@@ -4106,6 +4128,8 @@
     ],
     "difficulty": "kolay"
   }
+
+ 
 
   
 
