@@ -4920,6 +4920,27 @@
     "difficulty": "zor"
   },
 
+   {
+    "id": 245,
+    "game": "top10",
+    "title": "Türkiye Süper Kupası finallerinde gol atan son 10 futbolcu?",
+    "type": "player",
+    "activeDate": "2026-12-13",
+    "targets": [
+      "Jayden Oosterwolde",
+      "Matteo Guendouzi",
+      "Mustafa Hekimoğlu",
+      "Rafa Silva",
+      "Ciro Immobile",
+      "Jonas Svensson",
+      "Mauro Icardi",
+      "Anastasios Bakasetas",
+      "Jens Stryger Larsen",
+      "Andreas Cornelius"
+    ],
+    "difficulty": "zor"
+  },
+
   {
     "id": 246,
     "game": "top10",

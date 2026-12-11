@@ -2717,5 +2717,35 @@
       { "answer": "BRUNO", "number": 99 }
     ],
     "difficulty": "zor"
+  },
+  {
+    "id": 43,
+    "game": "kadro-bul",
+    "activeDate": "2026-12-13",
+    "season": "2023/24",
+    "homeTeam": "Fenerbahçe",
+    "awayTeam": "Trabzonspor",
+    "homeScore": 2,
+    "awayScore": 3,
+    "matchDate": "04.11.2023",
+    "league": "Süper Lig",
+    "targetTeam": "Trabzonspor",
+    "teamColor": "#8B1C2E",
+    "teamColorSecondary": "#1565C0",
+    "formation": [1, 4, 2, 3, 1],
+    "players": [
+      { "answer": "UĞURCAN", "number": 1 },
+      { "answer": "EREN", "number": 18 },
+      { "answer": "DENSWİL", "number": 24 },
+      { "answer": "BANİYA", "number": 2 },
+      { "answer": "MEHMET CAN", "number": 50 },
+      { "answer": "BERAT", "number": 5 },
+      { "answer": "MENDY", "number": 6 },
+      { "answer": "VİSCA", "number": 7 },
+      { "answer": "ABDÜLKADİR", "number": 10 },
+      { "answer": "PEPE", "number": 29 },
+      { "answer": "ONUACHU", "number": 30 }
+    ],
+    "difficulty": "zor"
   }
 ]

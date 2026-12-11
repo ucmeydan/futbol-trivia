@@ -9547,5 +9547,38 @@
       }
     ],
     "difficulty": "zor"
+  },
+  {
+    "id": 232,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-12-13",
+    "correctPlayer": "Tanguy Coulibaly",
+    "career": [
+      {
+        "season": "2018–2019",
+        "team": "PSG U19",
+        "apps": "26",
+        "goals": "8"
+      },
+      {
+        "season": "2019–2023",
+        "team": "Stuttgart",
+        "apps": "74",
+        "goals": "6"
+      },
+      {
+        "season": "2023–2025",
+        "team": "Montpellier",
+        "apps": "48",
+        "goals": "5"
+      },
+      {
+        "season": "2025–",
+        "team": "Samsunspor",
+        "apps": "27",
+        "goals": "6"
+      }
+    ],
+    "difficulty": "zor"
   }
 ]
