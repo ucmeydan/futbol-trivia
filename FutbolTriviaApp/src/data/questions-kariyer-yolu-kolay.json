@@ -8582,5 +8582,38 @@
       }
     ],
     "difficulty": "kolay"
+  },
+  {
+    "id": 218,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-12-13",
+    "correctPlayer": "Elias Jelert",
+    "career": [
+      {
+        "season": "2022–2024",
+        "team": "Kopenhag",
+        "apps": "97",
+        "goals": "1"
+      },
+      {
+        "season": "2024–",
+        "team": "Galatasaray",
+        "apps": "35",
+        "goals": "1"
+      },
+      {
+        "season": "2025–2026",
+        "team": "Southampton (Kiralık)",
+        "apps": "11",
+        "goals": "0"
+      },
+      {
+        "season": "2026–",
+        "team": "Le Havre (Kiralık)",
+        "apps": "6",
+        "goals": "0"
+      }
+    ],
+    "difficulty": "kolay"
   }
 ]
