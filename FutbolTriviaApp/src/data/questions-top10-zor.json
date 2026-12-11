@@ -4900,6 +4900,27 @@
   },
 
   {
+    "id": 244,
+    "game": "top10",
+    "title": "2016 yılının en değerli 10 Türk futbolcusu?",
+    "type": "player",
+    "activeDate": "2026-12-12",
+    "targets": [
+      "Arda Turan",
+      "Ömer Toprak",
+      "Hakan Çalhanoğlu",
+      "Gökhan Töre",
+      "Oğuzhan Özyakup",
+      "Mehmet Topal",
+      "Caner Erkin",
+      "Yunus Mallı",
+      "Cenk Tosun",
+      "Volkan Babacan"
+    ],
+    "difficulty": "zor"
+  },
+
+  {
     "id": 246,
     "game": "top10",
     "title": "Fenerbahçe'nin transfer ettiği son 10 Afrikalı futbolcu?",

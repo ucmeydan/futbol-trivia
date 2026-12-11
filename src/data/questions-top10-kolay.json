@@ -4424,6 +4424,27 @@
     "difficulty": "kolay"
   },
 
+  {
+    "id": 223,
+    "game": "top10",
+    "title": "Süper Lig'in ilk 14 haftası itibarıyla en çok gol beklentisi (xG) üreten 10 takım?",
+    "type": "team-tr",
+    "activeDate": "2026-12-12",
+    "targets": [
+      "Galatasaray",
+      "Fenerbahçe",
+      "Beşiktaş",
+      "Amed SK",
+      "Trabzonspor",
+      "Göztepe",
+      "Başakşehir",
+      "Rizespor",
+      "Kocaelispor",
+      "Kasımpaşa"
+    ],
+    "difficulty": "kolay"
+  },
+
    {
     "id": 228,
     "game": "top10",
@@ -4465,6 +4486,8 @@
     ],
     "difficulty": "kolay"
   }
+
+  
 
   
 
