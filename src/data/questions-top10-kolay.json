@@ -4445,6 +4445,28 @@
     "difficulty": "kolay"
   },
 
+  {
+    "id": 224,
+    "game": "top10",
+    "title": "Süper Lig'de 3 büyük takımın herhangi birinde göreve alan son 10 yabancı teknik direktör? (Geçici göreve gelenler hariç)",
+    "type": "td",
+    "activeDate": "2026-12-13",
+    "targets": [
+      "Vincenzo Italiano",
+      "Domenico Tedesco",
+      "Ole Gunnar Solskjaer",
+      "Jose Mourinho",
+      "Giovanni Van Bronckhorst",
+      "Fernando Santos",
+      "Jorge Jesus",
+      "Valerien Ismael",
+      "Domenec Torrent",
+      "Vitor Pereira"
+
+    ],
+    "difficulty": "kolay"
+  },
+
    {
     "id": 228,
     "game": "top10",

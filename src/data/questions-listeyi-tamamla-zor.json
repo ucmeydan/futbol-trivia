@@ -4885,5 +4885,37 @@
       "Boluspor"
     ],
     "difficulty": "zor"
+  },
+
+  {
+    "id": 242,
+    "game": "listeyi-tamamla",
+    "title": "2026-27 sezonunda profesyonel liglerde yer alan İstanbul takımları?",
+    "type": "team-tr",
+    "activeDate": "2026-12-13",
+    "targets": [
+      "Beşiktaş",
+      "Fenerbahçe",
+      "Galatasaray",
+      "Başakşehir",
+      "Kasımpaşa",
+      "İstanbulspor",
+      "Fatih Karagümrük",
+      "Ümraniyespor",
+      "Esenler Erokspor",
+      "Pendikspor",
+      "Sarıyer",
+      "Eyüpspor",
+      "Arnavutköy Belediyespor",
+      "Beyoğlu Yeni Çarşı",
+      "Beykoz Anadolu",
+      "Büyükçekmece Gücü",
+      "Küçükçekmece Sinopspor",
+      "Silivrispor",
+      "Galata SK",
+      "Bulvarspor",
+      "İnkılapspor"
+    ],
+    "difficulty": "zor"
   }
 ]
