@@ -2747,5 +2747,35 @@
       { "answer": "ONUACHU", "number": 30 }
     ],
     "difficulty": "zor"
+  },
+  {
+    "id": 44,
+    "game": "kadro-bul",
+    "activeDate": "2026-12-14",
+    "season": "2020/21",
+    "homeTeam": "Gaziantep FK",
+    "awayTeam": "Beşiktaş",
+    "homeScore": 3,
+    "awayScore": 1,
+    "matchDate": "06.11.2020",
+    "league": "Süper Lig",
+    "targetTeam": "Gaziantep FK",
+    "teamColor": "#CC0000",
+    "teamColorSecondary": "#000000",
+    "formation": [1, 5, 3, 2],
+    "players": [
+      { "answer": "GÜNAY", "number": 1 },
+      { "answer": "OLKOWSKI", "number": 16 },
+      { "answer": "DJİLOBODJİ", "number": 3 },
+      { "answer": "KANA BIYIK", "number": 76 },
+      { "answer": "TOSCA", "number": 6 },
+      { "answer": "OĞUZ", "number": 17 },
+      { "answer": "MİRALLAS", "number": 27 },
+      { "answer": "VETRİH", "number": 74 },
+      { "answer": "MAXİM", "number": 44 },
+      { "answer": "MUHAMMET", "number": 10 },
+      { "answer": "DİCKO", "number": 94 }
+    ],
+    "difficulty": "zor"
   }
 ]
