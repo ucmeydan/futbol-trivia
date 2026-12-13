@@ -1,6 +1,6 @@
 import React, { useState, useCallback } from 'react';
 import {
-  View, Text, ScrollView, StyleSheet, TouchableOpacity, Linking, Switch,
+  View, Text, ScrollView, StyleSheet, TouchableOpacity, Linking, Switch, Alert,
 } from 'react-native';
 import { storage } from '../utils/storage';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
@@ -147,8 +147,19 @@ export default function StatsScreen() {
     setNotifEnabled(value);
     if (value) {
       const { status } = await Notifications.requestPermissionsAsync();
-      if (status === 'granted') await scheduleDailyNotification();
-      else setNotifEnabled(false);
+      if (status === 'granted') {
+        await scheduleDailyNotification();
+      } else {
+        setNotifEnabled(false);
+        Alert.alert(
+          'Bildirim İzni Gerekli',
+          "Günlük hatırlatmalar için iOS Ayarlar'dan Futbol Trivia'ya bildirim izni ver.",
+          [
+            { text: 'İptal', style: 'cancel' },
+            { text: "Ayarlar'a Git", onPress: () => Linking.openSettings() },
+          ],
+        );
+      }
     } else {
       await disableNotifications();
     }
@@ -263,7 +274,7 @@ export default function StatsScreen() {
         {/* Uygulama bilgisi */}
         <View style={s.footer}>
           <Text style={s.footerTitle}>Futbol Trivia</Text>
-          <Text style={s.footerVersion}>Sürüm 1.0.0</Text>
+          <Text style={s.footerVersion}>Sürüm 1.0.4</Text>
           <View style={s.footerLinks}>
             <TouchableOpacity onPress={() => Linking.openURL('https://futboltrivia.com.tr/gizlilik')}>
               <Text style={s.footerLink}>Gizlilik Politikası</Text>
