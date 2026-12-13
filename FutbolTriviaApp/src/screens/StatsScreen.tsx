@@ -32,13 +32,15 @@ export default function StatsScreen() {
   const [totalWins, setTotalWins] = useState(0);
 
   const loadStats = useCallback(async () => {
-    const [ltK, ltZ, t10K, t10Z, kyK, kyZ] = await Promise.all([
+    const [ltK, ltZ, t10K, t10Z, kyK, kyZ, kbK, kbZ] = await Promise.all([
       storage.get('listeyi_tamamla_kolay_stats'),
       storage.get('listeyi_tamamla_zor_stats'),
       storage.get('top10_kolay_stats_v2'),
       storage.get('top10_zor_stats_v2'),
       storage.get('kariyer_yolu_kolay_stats_v1'),
       storage.get('kariyer_yolu_zor_stats_v1'),
+      storage.get('kadro_bul_kolay_stats_v1'),
+      storage.get('kadro_bul_zor_stats_v1'),
     ]);
 
     const parse = (raw: string | null) => (raw ? JSON.parse(raw) : null);
@@ -49,6 +51,8 @@ export default function StatsScreen() {
     const t10ZS = parse(t10Z);
     const kyKS  = parse(kyK);
     const kyZS  = parse(kyZ);
+    const kbKS  = parse(kbK);
+    const kbZS  = parse(kbZ);
 
     const result: GameStats[] = [
       {
@@ -98,6 +102,21 @@ export default function StatsScreen() {
           played: kyZS?.totalGames ?? 0,
           wins:   kyZS?.wins ?? 0,
           extra:  kyZS ? `Kazanma: ${pct(kyZS.wins, kyZS.totalGames)}` : '—',
+        },
+      },
+      {
+        label: 'Kadro Bul',
+        color: '#f97316',
+        emoji: '⚽',
+        kolay: {
+          played: kbKS?.totalGames ?? 0,
+          wins:   kbKS?.wins ?? 0,
+          extra:  kbKS ? `Kazanma: ${pct(kbKS.wins, kbKS.totalGames)}` : '—',
+        },
+        zor: {
+          played: kbZS?.totalGames ?? 0,
+          wins:   kbZS?.wins ?? 0,
+          extra:  kbZS ? `Kazanma: ${pct(kbZS.wins, kbZS.totalGames)}` : '—',
         },
       },
     ];
