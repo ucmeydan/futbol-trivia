@@ -2751,6 +2751,36 @@
       { "answer": "DZEKO", "number": 9 }
     ],
     "difficulty": "kolay"
+  },
+  {
+    "id": 44,
+    "game": "kadro-bul",
+    "activeDate": "2026-12-14",
+    "season": "2020/21",
+    "homeTeam": "Gaziantep FK",
+    "awayTeam": "Beşiktaş",
+    "homeScore": 3,
+    "awayScore": 1,
+    "matchDate": "06.11.2020",
+    "league": "Süper Lig",
+    "targetTeam": "Beşiktaş",
+    "teamColor": "#FFFFFF",
+    "teamColorSecondary": "#000000",
+    "formation": [1, 4, 1, 4, 1],
+    "players": [
+      { "answer": "ERSİN", "number": 30 },
+      { "answer": "N'SAKALA", "number": 21 },
+      { "answer": "VİDA", "number": 24 },
+      { "answer": "WELİNTON", "number": 23 },
+      { "answer": "ROSİER", "number": 2 },
+      { "answer": "DORUKHAN", "number": 26 },
+      { "answer": "LARİN", "number": 17 },
+      { "answer": "OĞUZHAN", "number": 10 },
+      { "answer": "HUTCHİNSON", "number": 13 },
+      { "answer": "GHEZZAL", "number": 18 },
+      { "answer": "ABOUBAKAR", "number": 14 }
+    ],
+    "difficulty": "kolay"
   }
 
 ]

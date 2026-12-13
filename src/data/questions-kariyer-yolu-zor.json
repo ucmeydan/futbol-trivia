@@ -9580,5 +9580,74 @@
       }
     ],
     "difficulty": "zor"
+  },
+  {
+    "id": 233,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-12-14",
+    "correctPlayer": "Çağlar Akbaba",
+    "career": [
+      {
+        "season": "2014–2017",
+        "team": "Bucaspor",
+        "apps": "20",
+        "goals": "0"
+      },
+      {
+        "season": "2015–2017",
+        "team": "Elazığspor (Kiralık)",
+        "apps": "36",
+        "goals": "0"
+      },
+      {
+        "season": "2017–2018",
+        "team": "Kardemir Karabükspor",
+        "apps": "12",
+        "goals": "0"
+      },
+      {
+        "season": "2018–2019",
+        "team": "Adana Demirspor",
+        "apps": "30",
+        "goals": "0"
+      },
+      {
+        "season": "2019–2020",
+        "team": "Bursaspor",
+        "apps": "33",
+        "goals": "0"
+      },
+      {
+        "season": "2020–2022",
+        "team": "Gaziantep FK",
+        "apps": "4",
+        "goals": "0"
+      },
+      {
+        "season": "2021–2022",
+        "team": "Eyüpspor (Kiralık)",
+        "apps": "20",
+        "goals": "0"
+      },
+      {
+        "season": "2022–2025",
+        "team": "Boluspor",
+        "apps": "107",
+        "goals": "0"
+      },
+      {
+        "season": "2025–2026",
+        "team": "Van Spor FK",
+        "apps": "32",
+        "goals": "0"
+      },
+      {
+        "season": "2026–",
+        "team": "Batman Petrolspor",
+        "apps": "10",
+        "goals": "0"
+      }
+    ],
+    "difficulty": "zor"
   }
 ]
