@@ -73,8 +73,6 @@ function getQuestionStats(): GameStats[] {
     { key: 'questions-kariyer-yolu-zor',          label: 'Kariyer Yolu — Zor' },
     { key: 'questions-listeyi-tamamla-kolay',     label: 'Listeyi Tamamla — Kolay' },
     { key: 'questions-listeyi-tamamla-zor',       label: 'Listeyi Tamamla — Zor' },
-    { key: 'questions-takim-arkadasi-kolay',      label: 'Takım Arkadaşı — Kolay' },
-    { key: 'questions-takim-arkadasi-zor',        label: 'Takım Arkadaşı — Zor' },
     { key: 'questions-top10-kolay',               label: 'Top 10 — Kolay' },
     { key: 'questions-top10-zor',                 label: 'Top 10 — Zor' },
   ];

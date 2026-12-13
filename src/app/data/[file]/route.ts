@@ -13,8 +13,6 @@ import qKariyerKolay from '../../../data/questions-kariyer-yolu-kolay.json';
 import qKariyerZor from '../../../data/questions-kariyer-yolu-zor.json';
 import qListeyiKolay from '../../../data/questions-listeyi-tamamla-kolay.json';
 import qListeyiZor from '../../../data/questions-listeyi-tamamla-zor.json';
-import qTakimKolay from '../../../data/questions-takim-arkadasi-kolay.json';
-import qTakimZor from '../../../data/questions-takim-arkadasi-zor.json';
 import qTop10Kolay from '../../../data/questions-top10-kolay.json';
 import qTop10Zor from '../../../data/questions-top10-zor.json';
 import td from '../../../data/td.json';
@@ -32,8 +30,6 @@ const FILES: Record<string, unknown> = {
   'questions-kariyer-yolu-zor': qKariyerZor,
   'questions-listeyi-tamamla-kolay': qListeyiKolay,
   'questions-listeyi-tamamla-zor': qListeyiZor,
-  'questions-takim-arkadasi-kolay': qTakimKolay,
-  'questions-takim-arkadasi-zor': qTakimZor,
   'questions-top10-kolay': qTop10Kolay,
   'questions-top10-zor': qTop10Zor,
   'td': td,

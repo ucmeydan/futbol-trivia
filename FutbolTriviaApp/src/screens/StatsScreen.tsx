@@ -32,15 +32,13 @@ export default function StatsScreen() {
   const [totalWins, setTotalWins] = useState(0);
 
   const loadStats = useCallback(async () => {
-    const [ltK, ltZ, t10K, t10Z, kyK, kyZ, taK, taZ] = await Promise.all([
+    const [ltK, ltZ, t10K, t10Z, kyK, kyZ] = await Promise.all([
       storage.get('listeyi_tamamla_kolay_stats'),
       storage.get('listeyi_tamamla_zor_stats'),
       storage.get('top10_kolay_stats_v2'),
       storage.get('top10_zor_stats_v2'),
       storage.get('kariyer_yolu_kolay_stats_v1'),
       storage.get('kariyer_yolu_zor_stats_v1'),
-      storage.get('takim_arkadasi_kolay_stats_v2'),
-      storage.get('takim_arkadasi_zor_stats_v2'),
     ]);
 
     const parse = (raw: string | null) => (raw ? JSON.parse(raw) : null);
@@ -51,8 +49,6 @@ export default function StatsScreen() {
     const t10ZS = parse(t10Z);
     const kyKS  = parse(kyK);
     const kyZS  = parse(kyZ);
-    const taKS  = parse(taK);
-    const taZS  = parse(taZ);
 
     const result: GameStats[] = [
       {
@@ -102,21 +98,6 @@ export default function StatsScreen() {
           played: kyZS?.totalGames ?? 0,
           wins:   kyZS?.wins ?? 0,
           extra:  kyZS ? `Kazanma: ${pct(kyZS.wins, kyZS.totalGames)}` : '—',
-        },
-      },
-      {
-        label: 'Takım Arkadaşı',
-        color: '#dc2626',
-        emoji: '👥',
-        kolay: {
-          played: taKS?.totalGames ?? 0,
-          wins:   taKS?.wins ?? 0,
-          extra:  taKS ? `Kazanma: ${pct(taKS.wins, taKS.totalGames)}` : '—',
-        },
-        zor: {
-          played: taZS?.totalGames ?? 0,
-          wins:   taZS?.wins ?? 0,
-          extra:  taZS ? `Kazanma: ${pct(taZS.wins, taZS.totalGames)}` : '—',
         },
       },
     ];

@@ -136,25 +136,6 @@ const GAMES = [
       </div>
     ),
   },
-  {
-    href: '/takim-arkadasi',
-    title: 'Takım Arkadaşı',
-    description: "Yolu Türkiye'den geçmiş oyuncuları, kulüp ya da milli takım kariyerindeki takım arkadaşlarından bulmaya çalış.",
-    detail: 'Her yanlış tahminde yeni bir takım arkadaşı açılacak. Toplam 7 tahmin hakkın var.',
-    detailHighlight: null,
-    decorNumber: '7',
-    accentColor: 'red',
-    icon: (
-      <div className="w-14 h-14 md:w-16 md:h-16 flex items-center justify-center bg-slate-950/50 rounded-xl border border-slate-800 opacity-90 shrink-0" aria-hidden="true">
-        <svg className="w-7 h-7 text-red-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
-          <circle cx="9" cy="7" r="3" strokeLinecap="round" />
-          <path d="M3 20c0-4 2.7-6 6-6s6 2 6 6" strokeLinecap="round" />
-          <circle cx="17" cy="7" r="3" strokeLinecap="round" />
-          <path d="M14 20c0-2.5 1.2-4 3-5" strokeLinecap="round" />
-        </svg>
-      </div>
-    ),
-  },
 ];
 
 const accentMap: Record<string, string> = {

@@ -24,8 +24,6 @@ import qListeyiKolay from '../data/questions-listeyi-tamamla-kolay.json';
 import qListeyiZor from '../data/questions-listeyi-tamamla-zor.json';
 import qKadroBulKolay from '../data/questions-kadro-bul-kolay.json';
 import qKadroBulZor from '../data/questions-kadro-bul-zor.json';
-import qTakimKolay from '../data/questions-takim-arkadasi-kolay.json';
-import qTakimZor from '../data/questions-takim-arkadasi-zor.json';
 import qTop10Kolay from '../data/questions-top10-kolay.json';
 import qTop10Zor from '../data/questions-top10-zor.json';
 import td from '../data/td.json';
@@ -38,7 +36,6 @@ export type DataKey =
   | 'questions-kadro-bul-kolay' | 'questions-kadro-bul-zor'
   | 'questions-kariyer-yolu-kolay' | 'questions-kariyer-yolu-zor'
   | 'questions-listeyi-tamamla-kolay' | 'questions-listeyi-tamamla-zor'
-  | 'questions-takim-arkadasi-kolay' | 'questions-takim-arkadasi-zor'
   | 'questions-top10-kolay' | 'questions-top10-zor';
 
 const BUNDLED: Record<DataKey, any[]> = {
@@ -55,8 +52,6 @@ const BUNDLED: Record<DataKey, any[]> = {
   'questions-kariyer-yolu-zor': qKariyerZor as any[],
   'questions-listeyi-tamamla-kolay': qListeyiKolay as any[],
   'questions-listeyi-tamamla-zor': qListeyiZor as any[],
-  'questions-takim-arkadasi-kolay': qTakimKolay as any[],
-  'questions-takim-arkadasi-zor': qTakimZor as any[],
   'questions-top10-kolay': qTop10Kolay as any[],
   'questions-top10-zor': qTop10Zor as any[],
 };

@@ -44,12 +44,6 @@ const structuredData = {
 
 const GAMES = [
   {
-    slug: 'takim-arkadasi',
-    title: 'Takım Arkadaşı',
-    description: 'Gizlenen futbolcunun kulüp veya milli takım kariyerindeki eski takım arkadaşları sana ipucu olarak gösteriliyor.',
-    detail: 'Her yanlış tahminde yeni bir takım arkadaşı açılır. Toplam 5 tahmin hakkın var — ne kadarını kullanacaksın?',
-  },
-  {
     slug: 'kariyer-yolu',
     title: 'Kariyer Yolu',
     description: "Yolu Türkiye'den geçmiş oyuncuları daha önce oynadıkları takımlardan bulmaya çalış.",

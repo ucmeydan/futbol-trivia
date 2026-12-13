@@ -6,9 +6,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const pages: { route: string; priority: number; changeFrequency: MetadataRoute.Sitemap[number]['changeFrequency'] }[] = [
     { route: '',                    priority: 1.0, changeFrequency: 'daily'   },
-    { route: '/takim-arkadasi',        priority: 0.9, changeFrequency: 'daily'   },
-    { route: '/takim-arkadasi/kolay',  priority: 0.8, changeFrequency: 'weekly'  },
-    { route: '/takim-arkadasi/zor',    priority: 0.8, changeFrequency: 'weekly'  },
     { route: '/kariyer-yolu',          priority: 0.9, changeFrequency: 'daily'   },
     { route: '/kariyer-yolu/kolay',    priority: 0.8, changeFrequency: 'weekly'  },
     { route: '/kariyer-yolu/zor',      priority: 0.8, changeFrequency: 'weekly'  },
