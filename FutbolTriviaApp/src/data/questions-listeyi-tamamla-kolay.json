@@ -4127,6 +4127,41 @@
 
     ],
     "difficulty": "kolay"
+  },
+
+    {
+    "id": 224,
+    "game": "listeyi-tamamla",
+    "type": "player",
+    "title": "Süper Lig tarihinde en az 30 gol katkısı (Gol + Asist) yapan Hollandalı futbolcular?",
+    "activeDate": "2026-12-14",
+    "targets": [
+      "Ryan Babel",
+      "Pierre Van Hooijdonk",
+      "Robin van Persie",
+      "Dirk Kuyt",
+      "Jeremain Lens",
+      "Wesley Sneijder"
+
+    ],
+    "difficulty": "kolay"
+  },
+
+   {
+    "id": 225,
+    "game": "listeyi-tamamla",
+    "type": "country",
+    "title": "A Milli takımımızın Dünya Kupası'nda mağlup ettiği ülkeler?",
+    "activeDate": "2026-12-15",
+    "targets": [
+      "Çin",
+      "Japonya",
+      "Senegal",
+      "Güney Kore",
+      "Amerika Birleşik Devletleri"
+
+    ],
+    "difficulty": "kolay"
   }
 
  

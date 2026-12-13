@@ -4917,5 +4917,25 @@
       "İnkılapspor"
     ],
     "difficulty": "zor"
+  },
+
+  {
+    "id": 242,
+    "game": "listeyi-tamamla",
+    "title": "Süper Lig'de 3 büyük kulübün herhangi biriisnde oynamış Faslı futbolcular?",
+    "type": "player",
+    "activeDate": "2026-12-14",
+    "targets": [
+      "Romain Saiss",
+      "Hakim Ziyech",
+      "Nordin Amrabat",
+      "Younes Belhanda",
+      "Sofyan Amrabat",
+      "Youssef En Nesyri",
+      "Nabil Dirar",
+      "Aatif Chahechouhe"
+    ],
+    "difficulty": "zor"
   }
+
 ]

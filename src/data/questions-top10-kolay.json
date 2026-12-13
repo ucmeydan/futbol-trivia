@@ -4467,6 +4467,27 @@
     "difficulty": "kolay"
   },
 
+  {
+    "id": 225,
+    "game": "top10",
+    "title": "Galatasaray'ın Süper Lig tarihinde en çok gol yediği 10 takım?",
+    "type": "team-tr",
+    "activeDate": "2026-12-14",
+    "targets": [
+      "Fenerbahçe",
+      "Beşiktaş",
+      "Trabzonspor",
+      "Gençlerbirliği",
+      "Ankaragücü",
+      "Bursaspor",
+      "Altay",
+      "Eskişehirspor",
+      "Samsunspor",
+      "Antalyaspor"
+    ],
+    "difficulty": "kolay"
+  },
+
    {
     "id": 228,
     "game": "top10",
@@ -4486,28 +4507,9 @@
       "Eskişehirspor"
     ],
     "difficulty": "kolay"
-  },
-
-  {
-    "id": 232,
-    "game": "top10",
-    "title": "Galatasaray'ın Süper Lig tarihinde en çok gol yediği 10 takım?",
-    "type": "team-tr",
-    "activeDate": "2026-12-21",
-    "targets": [
-      "Fenerbahçe",
-      "Beşiktaş",
-      "Trabzonspor",
-      "Gençlerbirliği",
-      "Ankaragücü",
-      "Bursaspor",
-      "Altay",
-      "Eskişehirspor",
-      "Samsunspor",
-      "Antalyaspor"
-    ],
-    "difficulty": "kolay"
   }
+
+  
 
   
 
