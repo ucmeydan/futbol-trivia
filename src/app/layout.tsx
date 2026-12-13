@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     template: "%s | FutbolTrivia",
   },
   description:
-    "Her gün yenilenen sorularla futbol bilgini test et! Süper Lig ve Türk futboluna özel Takım Arkadaşı, Kariyer Yolu, Top 10 ve Listeyi Tamamla oyunlarını hemen oyna.",
+    "Her gün yenilenen sorularla futbol bilgini test et! Süper Lig ve Türk futboluna özel Kariyer Yolu, Top 10, Listeyi Tamamla ve Kadro Bul oyunlarını hemen oyna.",
   keywords: [
     "futbol trivia",
     "süper lig bilgi yarışması",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     "türk futbolu",
     "günlük futbol sorusu",
     "kariyer yolu oyunu",
-    "takım arkadaşı oyunu",
+    "kadro bul oyunu",
   ],
   authors: [{ name: "FutbolTrivia" }],
   creator: "FutbolTrivia",

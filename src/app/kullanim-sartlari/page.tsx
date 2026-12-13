@@ -60,7 +60,7 @@ export default function KullanimSartlariPage() {
             <SectionTitle id="kapsam">1. Hizmetin Kapsamı</SectionTitle>
             <p className="text-slate-400">
               FutbolTrivia, Süper Lig ve Türk futbol tarihine odaklanan ücretsiz bir günlük bilgi yarışması
-              platformudur. Takım Arkadaşı, Kariyer Yolu, Top 10 ve Listeyi Tamamla olmak üzere dört farklı
+              platformudur. Kariyer Yolu, Top 10, Listeyi Tamamla ve Kadro Bul olmak üzere dört farklı
               oyun modu sunulmaktadır. Platform, herhangi bir kayıt zorunluluğu olmaksızın tamamen ücretsiz
               olarak kullanılabilir.
             </p>

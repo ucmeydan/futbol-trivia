@@ -4,7 +4,7 @@ import Link from 'next/link';
 export const metadata: Metadata = {
   title: 'Hakkımızda | FutbolTrivia',
   description:
-    'FutbolTrivia, Türkiye\'nin futbol bilgi yarışması platformudur. Takım Arkadaşı, Kariyer Yolu ve Top 10 oyunlarıyla her gün futbol kültürünü test et.',
+    'FutbolTrivia, Türkiye\'nin futbol bilgi yarışması platformudur. Kariyer Yolu, Top 10, Listeyi Tamamla ve Kadro Bul oyunlarıyla her gün futbol kültürünü test et.',
   robots: { index: true, follow: true },
   alternates: { canonical: 'https://futboltrivia.com.tr/hakkimizda' },
   openGraph: {

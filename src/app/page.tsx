@@ -4,7 +4,7 @@ import HomeClient from './HomeClient';
 export const metadata: Metadata = {
   title: 'FutbolTrivia | Türkiye\'nin Futbol Bilgi Yarışması',
   description:
-    'Takım Arkadaşı, Kariyer Yolu, Top 10 ve Listeyi Tamamla oyunlarıyla her gün Süper Lig ve Türk futbolu bilgini test et. Ücretsiz, kayıtsız, her gün yenilenen sorular.',
+    'Kariyer Yolu, Top 10, Listeyi Tamamla ve Kadro Bul oyunlarıyla her gün Süper Lig ve Türk futbolu bilgini test et. Ücretsiz, kayıtsız, her gün yenilenen sorular.',
   robots: { index: true, follow: true },
   alternates: { canonical: 'https://futboltrivia.com.tr' },
   openGraph: {

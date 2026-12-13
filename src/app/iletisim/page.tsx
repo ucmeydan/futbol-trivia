@@ -97,7 +97,7 @@ export default function IletisimPage() {
                 FutbolTrivia'daki sorular ve oyuncu verileri editöryal bir süreçten geçmektedir; ancak hatalar olabilir. Yanlış bir istatistik, eksik bir kariyer durağı veya hatalı bir takım adı fark ederseniz lütfen bize bildirin.
               </p>
               <p>
-                Bildiriminizde oyun adını (Takım Arkadaşı, Kariyer Yolu, Top 10 veya Listeyi Tamamla), soru numarasını ve düzeltme önerinizi belirtmeniz süreci hızlandırır. Her doğru düzeltme veri tabanımıza yansıtılır ve tüm kullanıcılar daha doğru bir deneyim yaşar.
+                Bildiriminizde oyun adını (Kariyer Yolu, Top 10, Listeyi Tamamla veya Kadro Bul), soru numarasını ve düzeltme önerinizi belirtmeniz süreci hızlandırır. Her doğru düzeltme veri tabanımıza yansıtılır ve tüm kullanıcılar daha doğru bir deneyim yaşar.
               </p>
             </section>
 

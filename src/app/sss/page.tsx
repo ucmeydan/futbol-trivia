@@ -26,7 +26,7 @@ const structuredData = {
       name: 'FutbolTrivia nedir?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'FutbolTrivia, Süper Lig ve Türk futbol tarihine odaklanan ücretsiz bir günlük bilgi yarışması platformudur. Takım Arkadaşı, Kariyer Yolu, Top 10 ve Listeyi Tamamla olmak üzere dört farklı oyun modu sunulur. Her oyunda kolay ve zor seçenekleri mevcuttur. Her oyunda günde ikişer yeni soru yayınlanır.',
+        text: 'FutbolTrivia, Süper Lig ve Türk futbol tarihine odaklanan ücretsiz bir günlük bilgi yarışması platformudur. Kariyer Yolu, Top 10, Listeyi Tamamla ve Kadro Bul olmak üzere dört farklı oyun modu sunulur. Her oyunda kolay ve zor seçenekleri mevcuttur. Her oyunda günde ikişer yeni soru yayınlanır.',
       },
     },
     {
@@ -51,14 +51,6 @@ const structuredData = {
       acceptedAnswer: {
         '@type': 'Answer',
         text: 'Evet. Her oyunda yer alan arşiv navigasyonu sayesinde önceki günlerin sorularına ulaşabilirsin.',
-      },
-    },
-    {
-      '@type': 'Question',
-      name: 'Takım Arkadaşı nasıl oynanır?',
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: 'Her gün gizli bir futbolcu belirlenir. Bu futbolcunun eski takım arkadaşları ipucu olarak verilir. 7 tahmin hakkın ve 5 ipucun bulunur. İpuçları zordan kolaya doğru ilerler.',
       },
     },
     {
@@ -142,7 +134,7 @@ const sections = [
     items: [
       {
         q: 'FutbolTrivia nedir?',
-        a: 'FutbolTrivia, Süper Lig ve Türk futbol tarihine odaklanan ücretsiz bir günlük bilgi yarışması platformudur. Takım Arkadaşı, Kariyer Yolu, Top 10 ve Listeyi Tamamla olmak üzere dört farklı oyun modu sunulur. Her oyunda kolay ve zor seçenekleri mevcuttur. Her oyunda günde ikişer yeni soru yayınlanır.',
+        a: 'FutbolTrivia, Süper Lig ve Türk futbol tarihine odaklanan ücretsiz bir günlük bilgi yarışması platformudur. Kariyer Yolu, Top 10, Listeyi Tamamla ve Kadro Bul olmak üzere dört farklı oyun modu sunulur. Her oyunda kolay ve zor seçenekleri mevcuttur. Her oyunda günde ikişer yeni soru yayınlanır.',
       },
       {
         q: 'Oynamak ücretsiz mi?',
@@ -161,10 +153,6 @@ const sections = [
   {
     title: 'Oyunlar',
     items: [
-      {
-        q: 'Takım Arkadaşı nasıl oynanır?',
-        a: 'Her gün gizli bir futbolcu belirlenir. Bu futbolcunun eski takım arkadaşları ipucu olarak verilir. 7 tahmin hakkın ve 5 ipucun bulunur. İpuçları zordan kolaya doğru ilerler.',
-      },
       {
         q: 'Kariyer Yolu nasıl oynanır?',
         a: 'Gizli futbolcunun kariyer tablosu takım takım açılır. Her yanlış tahminde bir sonraki takım görünür. Pas Geç seçeneğiyle tahmin yapmadan da bir sonraki takımı görebilirsin.',

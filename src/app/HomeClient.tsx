@@ -289,12 +289,12 @@ export default function HomeClient() {
               </p>
             </div>
             <div>
-              <h3 className="text-slate-500 font-normal mb-3">Her gün yenilenen beş oyun</h3>
+              <h3 className="text-slate-500 font-normal mb-3">Her gün yenilenen dört oyun</h3>
               <p>
-                Listeyi Tamamla, Top 10, Kariyer Yolu, Takım Arkadaşı ve Kadro Bul olmak üzere
-                beş farklı oyun modülü her gün güncellenir. Her modül farklı bir futbol bilgisi
-                boyutunu test eder: zamana karşı yarışma, istatistik listeleri, kariyer geçmişi,
-                takım arkadaşlıkları ve 11 kişilik kadro tahminleri. Kayıt gerektirmez, ücretsizdir.
+                Listeyi Tamamla, Top 10, Kariyer Yolu ve Kadro Bul olmak üzere dört farklı oyun
+                modülü her gün güncellenir. Her modül farklı bir futbol bilgisi boyutunu test eder:
+                zamana karşı yarışma, istatistik listeleri, kariyer geçmişi ve 11 kişilik kadro
+                tahminleri. Kayıt gerektirmez, ücretsizdir.
               </p>
             </div>
             <div>
@@ -320,10 +320,9 @@ export default function HomeClient() {
             <div>
               <h3 className="text-slate-500 font-normal mb-3">Nasıl oynanır?</h3>
               <p>
-                Ana sayfadaki beş oyundan birini seç ve oynamaya başla. Listeyi Tamamla'da
+                Ana sayfadaki dört oyundan birini seç ve oynamaya başla. Listeyi Tamamla'da
                 90 saniyeyle yarışırsın, Top 10'da 3 yanlış hakkın vardır, Kariyer Yolu'nda
-                kariyer tablosunu adım adım açarsın, Takım Arkadaşı'nda 7 tahmin hakkınla
-                gizlenen futbolcuyu bulmaya çalışırsın. Kadro Bul'da ise gerçek bir maçın
+                kariyer tablosunu adım adım açarsın. Kadro Bul'da ise gerçek bir maçın
                 11 futbolcusunu Wordle mantığıyla tahmin edersin — her oyuncu için 6 hakkın var.
               </p>
             </div>
