@@ -4936,6 +4936,23 @@
       "Aatif Chahechouhe"
     ],
     "difficulty": "zor"
+  },
+
+  {
+    "id": 243,
+    "game": "listeyi-tamamla",
+    "title": "Kariyerinde Trabzonspor formasıyla en az 20 maça çıkmış Nijeryalı futbolcular?",
+    "type": "player",
+    "activeDate": "2026-12-15",
+    "targets": [
+      "Ogenyi Onazi",
+      "Chibuike Nwaiwu",
+      "Paul Onuachu",
+      "John Obi Mikel",
+      "Anthony Nwakaeme",
+      "Isaac Promise"
+    ],
+    "difficulty": "zor"
   }
 
 ]

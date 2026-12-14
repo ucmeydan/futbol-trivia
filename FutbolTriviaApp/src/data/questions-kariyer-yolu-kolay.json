@@ -8690,5 +8690,107 @@
       }
     ],
     "difficulty": "kolay"
+  },
+  {
+    "id": 220,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-12-15",
+    "correctPlayer": "Leo Franco",
+    "career": [
+      {
+        "season": "1995–1997",
+        "team": "Independiente",
+        "apps": "2",
+        "goals": "0"
+      },
+      {
+        "season": "1997–1998",
+        "team": "Mérida",
+        "apps": "0",
+        "goals": "0"
+      },
+      {
+        "season": "1999–2004",
+        "team": "Mallorca",
+        "apps": "148",
+        "goals": "0"
+      },
+      {
+        "season": "2004–2009",
+        "team": "Atlético Madrid",
+        "apps": "153",
+        "goals": "0"
+      },
+      {
+        "season": "2009–2010",
+        "team": "Galatasaray",
+        "apps": "26",
+        "goals": "0"
+      },
+      {
+        "season": "2010–2014",
+        "team": "Zaragoza",
+        "apps": "67",
+        "goals": "0"
+      },
+      {
+        "season": "2014–2015",
+        "team": "San Lorenzo",
+        "apps": "3",
+        "goals": "0"
+      },
+      {
+        "season": "2015–2016",
+        "team": "Huesca",
+        "apps": "28",
+        "goals": "0"
+      }
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 221,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-12-16",
+    "correctPlayer": "Jose Bosingwa",
+    "career": [
+      {
+        "season": "2000–2003",
+        "team": "Boavista",
+        "apps": "61",
+        "goals": "0"
+      },
+      {
+        "season": "2000–2001",
+        "team": "Freamunde (Kiralık)",
+        "apps": "11",
+        "goals": "0"
+      },
+      {
+        "season": "2003–2008",
+        "team": "Porto",
+        "apps": "151",
+        "goals": "3"
+      },
+      {
+        "season": "2008–2012",
+        "team": "Chelsea",
+        "apps": "126",
+        "goals": "3"
+      },
+      {
+        "season": "2012–2013",
+        "team": "QPR",
+        "apps": "24",
+        "goals": "1"
+      },
+      {
+        "season": "2013–2016",
+        "team": "Trabzonspor",
+        "apps": "82",
+        "goals": "0"
+      }
+    ],
+    "difficulty": "kolay"
   }
 ]

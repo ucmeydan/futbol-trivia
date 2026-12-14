@@ -4964,6 +4964,29 @@
   },
 
   {
+    "id": 247,
+    "game": "top10",
+    "title": "2019 yılında piyasa değeri en yüksek 10 Türk futbolcu?",
+    "type": "player",
+    "activeDate": "2026-12-15",
+    "targets": [
+    "Çağlar Söyüncü",
+    "Cengiz Ünder",
+    "Ozan Kabak",
+    "Merih Demiral",
+    "Zeki Çelik",
+    "Hakan Çalhanoğlu",
+    "Cenk Tosun",
+    "Yusuf Yazıcı",
+    "Abdulkadir Ömür",
+    "Okay Yokuşlu"
+
+
+    ],
+    "difficulty": "zor"
+  },
+
+  {
     "id": 251,
     "game": "top10",
     "title": "Beşiktaş'ın transfer ettiği son 10 Güney Amerikalı futbolcu?",
