@@ -9649,5 +9649,137 @@
       }
     ],
     "difficulty": "zor"
+  },
+  {
+    "id": 234,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-12-15",
+    "correctPlayer": "Marjan Mrmic",
+    "career": [
+      {
+        "season": "1983–1988",
+        "team": "Mladost Petrinja",
+        "apps": "111",
+        "goals": "0"
+      },
+      {
+        "season": "1988–1993",
+        "team": "Cibalia",
+        "apps": "106",
+        "goals": "0"
+      },
+      {
+        "season": "1993–1996",
+        "team": "Varteks",
+        "apps": "94",
+        "goals": "0"
+      },
+      {
+        "season": "1996–1998",
+        "team": "Beşiktaş",
+        "apps": "51",
+        "goals": "0"
+      },
+      {
+        "season": "1998–1999",
+        "team": "Varteks",
+        "apps": "15",
+        "goals": "0"
+      },
+      {
+        "season": "1999–2000",
+        "team": "Charleroi",
+        "apps": "7",
+        "goals": "0"
+      }
+    ],
+    "difficulty": "zor"
+  },
+  {
+    "id": 235,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-12-16",
+    "correctPlayer": "Mickael Tırpan",
+    "career": [
+      {
+        "season": "2011–2012",
+        "team": "Dender",
+        "apps": "9",
+        "goals": "0"
+      },
+      {
+        "season": "2013–2014",
+        "team": "R. Francs Borains",
+        "apps": "6",
+        "goals": "0"
+      },
+      {
+        "season": "2014–2015",
+        "team": "Seraing United",
+        "apps": "23",
+        "goals": "3"
+      },
+      {
+        "season": "2015–2017",
+        "team": "Mouscron-Péruwelz",
+        "apps": "37",
+        "goals": "0"
+      },
+      {
+        "season": "2017–2018",
+        "team": "Eupen",
+        "apps": "32",
+        "goals": "1"
+      },
+      {
+        "season": "2018–2020",
+        "team": "Lokeren",
+        "apps": "20",
+        "goals": "1"
+      },
+      {
+        "season": "2020–2021",
+        "team": "Kasımpaşa",
+        "apps": "30",
+        "goals": "1"
+      },
+      {
+        "season": "2021",
+        "team": "Fortuna Sittard (Kiralık)",
+        "apps": "12",
+        "goals": "1"
+      },
+      {
+        "season": "2021–2022",
+        "team": "Fortuna Sittard",
+        "apps": "31",
+        "goals": "0"
+      },
+      {
+        "season": "2022–2023",
+        "team": "Kasımpaşa",
+        "apps": "23",
+        "goals": "0"
+      },
+      {
+        "season": "2023–2024",
+        "team": "Samsunspor",
+        "apps": "7",
+        "goals": "0"
+      },
+      {
+        "season": "2024",
+        "team": "Lierse",
+        "apps": "11",
+        "goals": "0"
+      },
+      {
+        "season": "2024–2025",
+        "team": "Willem II",
+        "apps": "27",
+        "goals": "1"
+      }
+    ],
+    "difficulty": "zor"
   }
 ]

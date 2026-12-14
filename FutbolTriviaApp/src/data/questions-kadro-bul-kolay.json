@@ -2781,6 +2781,36 @@
       { "answer": "ABOUBAKAR", "number": 14 }
     ],
     "difficulty": "kolay"
+  },
+  {
+    "id": 45,
+    "game": "kadro-bul",
+    "activeDate": "2026-12-15",
+    "season": "2023/24",
+    "homeTeam": "Türkiye",
+    "awayTeam": "Portekiz",
+    "homeScore": 0,
+    "awayScore": 3,
+    "matchDate": "22.06.2024",
+    "league": "Euro 2024",
+    "targetTeam": "Portekiz",
+    "teamColor": "#D2001E",
+    "teamColorSecondary": "#006400",
+    "formation": [1, 4, 2, 3, 1],
+    "players": [
+      { "answer": "COSTA", "number": 22 },
+      { "answer": "MENDES", "number": 19 },
+      { "answer": "PEPE", "number": 3 },
+      { "answer": "DİAS", "number": 4 },
+      { "answer": "CANCELO", "number": 20 },
+      { "answer": "PALHİNHA", "number": 6 },
+      { "answer": "VİTİNHA", "number": 23 },
+      { "answer": "LEAO", "number": 17 },
+      { "answer": "FERNANDES", "number": 8 },
+      { "answer": "SİLVA", "number": 10 },
+      { "answer": "RONALDO", "number": 7 }
+    ],
+    "difficulty": "kolay"
   }
 
 ]

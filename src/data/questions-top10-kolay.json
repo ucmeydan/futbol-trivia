@@ -4489,6 +4489,27 @@
   },
 
    {
+    "id": 226,
+    "game": "top10",
+    "title": "Güncel piyasa değeri en yüksek 10 Türk defans oyuncusu?",
+    "type": "player",
+    "activeDate": "2026-12-15",
+    "targets": [
+     "Ferdi Kadıoğlu",
+     "Ozan Kabak",
+     "Zeki Çelik",
+     "Yusuf Akçiçek",
+     "Merih Demiral",
+     "Emirhan Topçu",
+     "Ümit Akdağ",
+     "Mertcan Ayhan",
+     "Ahmetcan Kaplan",
+     "Rıdvan Yılmaz"
+    ],
+    "difficulty": "kolay"
+  },
+
+   {
     "id": 228,
     "game": "top10",
     "title": "Fenerbahçe'nin Süper Lig tarihinde en çok gol yediği 10 takım?",
