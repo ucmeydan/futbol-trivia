@@ -1,14 +1,32 @@
+import AsyncStorage from '@react-native-async-storage/async-storage';
 import { INTERSTITIAL_UNIT_ID } from './ads';
 
-// Very low ad frequency (single-player app): show an interstitial only when a
-// game session ends, at most every Nth game AND never more than once per gap.
-const SHOW_EVERY = 4; // at most every 4th finished game
-const MIN_GAP_MS = 5 * 60 * 1000; // ...and never more often than once / 5 min
+const LAST_SHOWN_KEY = 'ad_last_shown_at';
+const MIN_GAP_MS = 3 * 60 * 1000; // en az 3 dakika arayla reklam göster
 
-let gameCount = 0;
-let lastShownAt = 0;
+let lastShownAt = 0; // bellek önbelleği; uygulama başlangıcında AsyncStorage'dan yüklenir
+let lastShownLoaded = false;
 let initialized = false;
 let pendingAd: any = null; // preloaded at game start, consumed at game end
+
+async function loadLastShown(): Promise<void> {
+  if (lastShownLoaded) return;
+  lastShownLoaded = true;
+  try {
+    const val = await AsyncStorage.getItem(LAST_SHOWN_KEY);
+    if (val) lastShownAt = parseInt(val, 10);
+  } catch {
+    // ignore
+  }
+}
+
+async function saveLastShown(): Promise<void> {
+  try {
+    await AsyncStorage.setItem(LAST_SHOWN_KEY, String(lastShownAt));
+  } catch {
+    // ignore
+  }
+}
 
 async function ensureInit(): Promise<boolean> {
   if (initialized) return true;
@@ -44,13 +62,14 @@ export async function preloadInterstitial(): Promise<void> {
 async function showAd(ad: any): Promise<void> {
   // eslint-disable-next-line @typescript-eslint/no-var-requires
   const { AdEventType } = require('react-native-google-mobile-ads');
+  lastShownAt = Date.now();
+  saveLastShown();
   await new Promise<void>((resolve) => {
     let done = false;
     const finish = () => { if (done) return; done = true; resolve(); };
     ad.addAdEventListener(AdEventType.CLOSED, finish);
     ad.addAdEventListener(AdEventType.ERROR, finish);
     setTimeout(finish, 12000);
-    lastShownAt = Date.now();
     ad.show().catch(finish);
   });
 }
@@ -60,8 +79,7 @@ async function showAd(ad: any): Promise<void> {
  * gösterir; yoksa o an yüklemeyi dener (fallback). Navigasyonu bloklamaz.
  */
 export async function maybeShowInterstitialOnGameEnd(): Promise<void> {
-  gameCount++;
-  if (gameCount % SHOW_EVERY !== 0) return;
+  await loadLastShown();
   if (Date.now() - lastShownAt < MIN_GAP_MS) return;
   if (!(await ensureInit())) return;
 
