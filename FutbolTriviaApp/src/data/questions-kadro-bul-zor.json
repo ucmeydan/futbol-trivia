@@ -2807,5 +2807,35 @@
       { "answer": "OSVALDO", "number": 18 }
     ],
     "difficulty": "zor"
+  },
+  {
+    "id": 46,
+    "game": "kadro-bul",
+    "activeDate": "2026-12-16",
+    "season": "2020",
+    "homeTeam": "Türkiye",
+    "awayTeam": "İtalya",
+    "homeScore": 0,
+    "awayScore": 3,
+    "matchDate": "11.06.2021",
+    "league": "Avrupa Şampiyonası",
+    "targetTeam": "İtalya",
+    "teamColor": "#0066CC",
+    "teamColorSecondary": "#FFFFFF",
+    "formation": [1, 4, 3, 3],
+    "players": [
+      { "answer": "DONNARUMMA", "number": 21 },
+      { "answer": "SPİNAZZOLA", "number": 4 },
+      { "answer": "CHİELLİNİ", "number": 3 },
+      { "answer": "BONUCCİ", "number": 19 },
+      { "answer": "FLORENZİ", "number": 24 },
+      { "answer": "BARELLA", "number": 18 },
+      { "answer": "JORGİNHO", "number": 8 },
+      { "answer": "LOCATELLİ", "number": 5 },
+      { "answer": "İNSİGNE", "number": 10 },
+      { "answer": "İMMOBİLE", "number": 17 },
+      { "answer": "BERARDİ", "number": 11 }
+    ],
+    "difficulty": "zor"
   }
 ]

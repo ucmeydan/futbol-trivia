@@ -4953,6 +4953,26 @@
       "Isaac Promise"
     ],
     "difficulty": "zor"
+  },
+
+  {
+    "id": 244,
+    "game": "listeyi-tamamla",
+    "title": "Güncel piyasa değeri 2M€ ve üzerinde olan 20 yaş ve altındaki Süper Lig oyuncuları?",
+    "type": "player",
+    "activeDate": "2026-12-16",
+    "targets": [
+      "İlhan Fakılı",
+      "Renato Nhaga",
+      "Mustafa Hekimoğlu",
+      "Yasin Özcan",
+      "Taylan Bulut",
+      "Ousmane Diabate",
+      "Goncalo Sousa",
+      "Saba Kharebashvili",
+      "Arda Usluoğlu"
+    ],
+    "difficulty": "zor"
   }
 
 ]

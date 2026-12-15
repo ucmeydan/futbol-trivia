@@ -2811,6 +2811,36 @@
       { "answer": "RONALDO", "number": 7 }
     ],
     "difficulty": "kolay"
+  },
+  {
+    "id": 46,
+    "game": "kadro-bul",
+    "activeDate": "2026-12-16",
+    "season": "2020",
+    "homeTeam": "Türkiye",
+    "awayTeam": "İtalya",
+    "homeScore": 0,
+    "awayScore": 3,
+    "matchDate": "11.06.2021",
+    "league": "Avrupa Şampiyonası",
+    "targetTeam": "Türkiye",
+    "teamColor": "#bf2424",
+    "teamColorSecondary": "#FFFFFF",
+    "formation": [1, 4, 1, 4, 1],
+    "players": [
+      { "answer": "UĞURCAN", "number": 23 },
+      { "answer": "UMUT", "number": 13 },
+      { "answer": "ÇAĞLAR", "number": 4 },
+      { "answer": "MERİH", "number": 3 },
+      { "answer": "ZEKİ", "number": 2 },
+      { "answer": "OKAY", "number": 5 },
+      { "answer": "HAKAN", "number": 10 },
+      { "answer": "OZAN", "number": 6 },
+      { "answer": "YUSUF", "number": 11 },
+      { "answer": "KENAN", "number": 9 },
+      { "answer": "BURAK", "number": 17 }
+    ],
+    "difficulty": "kolay"
   }
 
 ]
