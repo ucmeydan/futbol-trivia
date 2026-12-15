@@ -4162,6 +4162,23 @@
 
     ],
     "difficulty": "kolay"
+  },
+
+   {
+    "id": 226,
+    "game": "listeyi-tamamla",
+    "type": "player",
+    "title": "Kariyerinde hem Juventus hem de Beşiktaş forması giymiş futbolcular?",
+    "activeDate": "2026-12-16",
+    "targets": [
+     "Dusan Vlahovic",
+     "Miralem Pjanic",
+     "Ciro Immobile",
+     "Tiago Djalo",
+     "Fabio Miretti"
+
+    ],
+    "difficulty": "kolay"
   }
 
  

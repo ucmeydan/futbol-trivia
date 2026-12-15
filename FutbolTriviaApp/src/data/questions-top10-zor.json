@@ -4987,6 +4987,29 @@
   },
 
   {
+    "id": 248,
+    "game": "top10",
+    "title": "3 büyük kulüpten herhangi birinin formasıyla en fazla maça çıkan 10 Arjantinli futbolcu?",
+    "type": "player",
+    "activeDate": "2026-12-16",
+    "targets": [
+    "Jose Sosa",
+    "Mauro Icardi",
+    "Matias Delgado",
+    "Leo Franco",
+    "Osvaldo Nartallo",
+    "Marcelo Carrusca",
+    "Ariel Ortega",
+    "Emmanuel Culio",
+    "Emiliano Insua",
+    "Federico Higuain"
+
+
+    ],
+    "difficulty": "zor"
+  },
+
+  {
     "id": 251,
     "game": "top10",
     "title": "Beşiktaş'ın transfer ettiği son 10 Güney Amerikalı futbolcu?",

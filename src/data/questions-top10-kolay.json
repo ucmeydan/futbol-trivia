@@ -4509,6 +4509,27 @@
     "difficulty": "kolay"
   },
 
+  {
+    "id": 227,
+    "game": "top10",
+    "title": "Süper Lig'in ilk 15 haftasında en fazla pas yapan 10 takım?",
+    "type": "team-tr",
+    "activeDate": "2026-12-16",
+    "targets": [
+     "Beşiktaş",
+     "Fenerbahçe",
+     "Galatasaray",
+     "Trabzonspor",
+     "Çorum FK",
+     "Başakşehir",
+     "Samsunspor",
+     "Rizespor",
+     "Gaziantep FK",
+     "Amed SK"
+    ],
+    "difficulty": "kolay"
+  },
+
    {
     "id": 228,
     "game": "top10",
