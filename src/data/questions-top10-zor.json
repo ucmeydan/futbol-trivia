@@ -5010,6 +5010,29 @@
   },
 
   {
+    "id": 249,
+    "game": "top10",
+    "title": "İtalya Serie A tarihinde en fazla maç çıkan 10 Türk futbolcu?",
+    "type": "player",
+    "activeDate": "2026-12-17",
+    "targets": [
+    "Hakan Çalhanoğlu",
+    "Zeki Çelik",
+    "Kenan Yıldız",
+    "Can Bartu",
+    "Merih Demiral",
+    "Mert Müldür",
+    "Emre Belözoğlu",
+    "Şükrü Gülesin",
+    "Bülent Esel",
+    "Cengiz Ünder"
+
+
+    ],
+    "difficulty": "zor"
+  },
+
+  {
     "id": 251,
     "game": "top10",
     "title": "Beşiktaş'ın transfer ettiği son 10 Güney Amerikalı futbolcu?",
