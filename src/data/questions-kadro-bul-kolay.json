@@ -2243,7 +2243,7 @@
     "activeDate": "2026-12-04",
     "season": "2024–2025",
     "homeTeam": "Galatasaray",
-    "awayTeam": "Çaykur Rizespor",
+    "awayTeam": "Rizespor",
     "homeScore": 5,
     "awayScore": 0,
     "matchDate": "14.09.2024",
@@ -2839,6 +2839,36 @@
       { "answer": "YUSUF", "number": 11 },
       { "answer": "KENAN", "number": 9 },
       { "answer": "BURAK", "number": 17 }
+    ],
+    "difficulty": "kolay"
+  },
+  {
+    "id": 47,
+    "game": "kadro-bul",
+    "activeDate": "2026-12-17",
+    "season": "2017/18",
+    "homeTeam": "Beşiktaş",
+    "awayTeam": "Osmanlıspor",
+    "homeScore": 5,
+    "awayScore": 1,
+    "matchDate": "17.12.2017",
+    "league": "Süper Lig",
+    "targetTeam": "Beşiktaş",
+    "teamColor": "#000000",
+    "teamColorSecondary": "#FFFFFF",
+    "formation": [1, 4, 2, 3, 1],
+    "players": [
+      { "answer": "FABRİ", "number": 1 },
+      { "answer": "ADRİANO", "number": 3 },
+      { "answer": "TOSİC", "number": 6 },
+      { "answer": "PEPE", "number": 5 },
+      { "answer": "GÖKHAN", "number": 77 },
+      { "answer": "MEDEL", "number": 12 },
+      { "answer": "HUTCHİNSON", "number": 13 },
+      { "answer": "BABEL", "number": 8 },
+      { "answer": "TALİSCA", "number": 94 },
+      { "answer": "QUARESMA", "number": 7 },
+      { "answer": "NEGREDO", "number": 9 }
     ],
     "difficulty": "kolay"
   }

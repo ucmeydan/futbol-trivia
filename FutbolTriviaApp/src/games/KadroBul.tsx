@@ -146,8 +146,14 @@ function getDistKey(total: number): DistKey {
   return '50+';
 }
 
-function isLightColor(c: string) {
-  return ['#ffffff', '#FFFFFF', '#FDE100', '#FFDD00', '#F7A014', '#6CABDD', '#FEBE10'].includes(c);
+function isLightColor(c: string): boolean {
+  const hex = c.replace('#', '');
+  if (hex.length !== 6) return false;
+  const r = parseInt(hex.slice(0, 2), 16);
+  const g = parseInt(hex.slice(2, 4), 16);
+  const b = parseInt(hex.slice(4, 6), 16);
+  // Perceived luminance (ITU-R BT.709)
+  return (0.2126 * r + 0.7152 * g + 0.0722 * b) > 160;
 }
 
 // ─── LetterDashes ─────────────────────────────────────────────────────────────
@@ -175,60 +181,78 @@ function JerseyView({
 }: {
   number: number; primaryColor: string; secondaryColor?: string; size: 'sm' | 'lg'; showNumber?: boolean;
 }) {
-  const w = size === 'lg' ? 64 : 46;
-  const h = size === 'lg' ? 70 : 50;
-  const bodyW = Math.round(w * 0.8);
-  const bodyH = Math.round(h * 0.72);
-  const collarH = Math.round(h * 0.2);
-  const collarW = Math.round(w * 0.3);
-  const shoulderW = Math.round((w - bodyW) / 2) + 2;
-  const numSize = size === 'lg' ? 17 : 14;
+  const w = size === 'lg' ? 62 : 46;
+  const h = size === 'lg' ? 64 : 48;
+
+  // Oranlar
+  const sleeveH = Math.round(h * 0.30);  // omuz/kol bölgesi yüksekliği
+  const collarW = Math.round(w * 0.30);  // yaka genişliği
+  const collarH = Math.round(sleeveH * 0.60); // yaka derinliği
+  const bodyW   = Math.round(w * 0.76);  // gövde genişliği (omuzdan dar)
+  const bodyX   = Math.round((w - bodyW) / 2);
+  const bodyY   = sleeveH - 3;           // gövde omuzla hafifçe örtüşür
+  const bodyH   = h - bodyY;
+  const numSize = size === 'lg' ? 16 : 12;
   const numColor = isLightColor(primaryColor) ? '#000000' : '#ffffff';
 
+  const stripeLayer = secondaryColor ? (
+    <>
+      <View style={{ ...StyleSheet.absoluteFillObject, flexDirection: 'row' }}>
+        {[0,1,2,3,4,5,6,7].map((i) => (
+          <View key={i} style={{ flex: 1, backgroundColor: i % 2 === 0 ? primaryColor : secondaryColor }} />
+        ))}
+      </View>
+      {/* Orta panel: numara okunabilsin */}
+      <View style={{ position: 'absolute', top: 0, bottom: 0, left: '28%', right: '28%', backgroundColor: primaryColor }} />
+    </>
+  ) : null;
+
   return (
-    <View style={{ width: w, height: h, alignItems: 'center' }}>
-      {/* Shoulders */}
+    <View style={{ width: w, height: h }}>
+      {/* Omuz bandı — tam genişlik (omuz + kol görünümü) */}
       <View style={{
-        position: 'absolute', top: 0, left: 0,
-        width: shoulderW, height: collarH + 4,
-        backgroundColor: primaryColor, borderBottomLeftRadius: 3,
-      }} />
-      <View style={{
-        position: 'absolute', top: 0, right: 0,
-        width: shoulderW, height: collarH + 4,
-        backgroundColor: primaryColor, borderBottomRightRadius: 3,
-      }} />
-      {/* Collar */}
-      <View style={{
-        width: collarW, height: collarH,
+        position: 'absolute', top: 0, left: 0, right: 0, height: sleeveH,
         backgroundColor: primaryColor,
-        borderBottomLeftRadius: 6, borderBottomRightRadius: 6, zIndex: 2,
-      }} />
-      {/* Body */}
+        borderTopLeftRadius: 4, borderTopRightRadius: 4,
+        overflow: 'hidden',
+      }}>
+        {stripeLayer}
+        {/* Yaka çöküntüsü (neckline) */}
+        <View style={{
+          position: 'absolute', top: 0,
+          left: (w - collarW) / 2, width: collarW, height: collarH,
+          backgroundColor: 'rgba(0,0,0,0.30)',
+          borderBottomLeftRadius: collarW * 0.4, borderBottomRightRadius: collarW * 0.4,
+        }} />
+      </View>
+
+      {/* Gövde — daha dar, alta doğru devam eder */}
       <View style={{
-        width: bodyW, height: bodyH, borderRadius: 5,
-        overflow: 'hidden', marginTop: -2,
-        borderWidth: 1, borderColor: 'rgba(0,0,0,0.15)',
+        position: 'absolute', top: bodyY, left: bodyX,
+        width: bodyW, height: bodyH,
+        borderBottomLeftRadius: 4, borderBottomRightRadius: 4,
+        overflow: 'hidden',
+        borderWidth: 1, borderColor: 'rgba(0,0,0,0.12)',
       }}>
         {secondaryColor ? (
           <>
-            {/* Vertical stripes */}
             <View style={{ ...StyleSheet.absoluteFillObject, flexDirection: 'row' }}>
-              {[0, 1, 2, 3, 4, 5, 6, 7].map((i) => (
+              {[0,1,2,3,4,5,6,7].map((i) => (
                 <View key={i} style={{ flex: 1, backgroundColor: i % 2 === 0 ? primaryColor : secondaryColor }} />
               ))}
             </View>
-            {/* Solid center panel so number stays readable */}
             <View style={{ position: 'absolute', top: 0, bottom: 0, left: '28%', right: '28%', backgroundColor: primaryColor }} />
           </>
         ) : (
           <View style={{ flex: 1, backgroundColor: primaryColor }} />
         )}
       </View>
+
+      {/* Numara */}
       {showNumber && (
         <Text style={{
           position: 'absolute',
-          bottom: Math.round(bodyH * 0.18),
+          top: bodyY + Math.round(bodyH * 0.30),
           width: w, textAlign: 'center',
           fontSize: numSize, fontWeight: '900', color: numColor,
         }}>

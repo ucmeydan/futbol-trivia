@@ -46,6 +46,7 @@ async function ensureInit(): Promise<boolean> {
  * Oyun bitiminde reklam hazır olduğu için anında gösterilebilir.
  */
 export async function preloadInterstitial(): Promise<void> {
+  loadLastShown(); // arka planda yükle — blur geldiğinde hazır olsun
   if (!(await ensureInit())) return;
   try {
     // eslint-disable-next-line @typescript-eslint/no-var-requires
@@ -81,6 +82,8 @@ async function showAd(ad: any): Promise<void> {
 export async function maybeShowInterstitialOnGameEnd(): Promise<void> {
   await loadLastShown();
   if (Date.now() - lastShownAt < MIN_GAP_MS) return;
+  // Navigasyon animasyonunun tamamlanması için bekle — aksi hâlde reklam gösterilemez
+  await new Promise<void>((r) => setTimeout(r, 400));
   if (!(await ensureInit())) return;
 
   const preloaded = pendingAd;
