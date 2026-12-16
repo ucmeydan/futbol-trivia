@@ -4973,6 +4973,22 @@
       "Arda Usluoğlu"
     ],
     "difficulty": "zor"
+  },
+
+   {
+    "id": 245,
+    "game": "listeyi-tamamla",
+    "title": "Başakşehir FK formasıyla 100 ve üzeri sayıda maça çıkan Brezilyalı futbolcular?",
+    "type": "player",
+    "activeDate": "2026-12-17",
+    "targets": [
+      "Marcio Mossoro",
+      "Lucas Lima",
+      "Leo Duarte",
+      "Doka Madureira",
+      "Junior Caicara"
+    ],
+    "difficulty": "zor"
   }
 
 ]

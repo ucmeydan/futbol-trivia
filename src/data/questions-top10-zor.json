@@ -5032,6 +5032,29 @@
     "difficulty": "zor"
   },
 
+   {
+    "id": 252,
+    "game": "top10",
+    "title": "3 büyük kulüpten herhangi birinin formasıyla en fazla maça çıkan 10 Portekizli futbolcu?",
+    "type": "player",
+    "activeDate": "2026-12-20",
+    "targets": [
+    "Ricardo Quaresma",
+    "Gedson Fernandes",
+    "Manuel Fernandes",
+    "Hugo Almeida",
+    "Raul Meireles",
+    "Bruno Alves",
+    "Bruma",
+    "Miguel Crespo",
+    "Nelson Semedo",
+    "Rafa Silva"
+
+
+    ],
+    "difficulty": "zor"
+  },
+
   {
     "id": 256,
     "game": "top10",
