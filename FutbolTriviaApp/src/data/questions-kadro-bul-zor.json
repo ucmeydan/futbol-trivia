@@ -2236,7 +2236,7 @@
     "game": "kadro-bul",
     "activeDate": "2026-12-04",
     "season": "2021–2022",
-    "homeTeam": "Çaykur Rizespor",
+    "homeTeam": "Rizespor",
     "awayTeam": "Galatasaray",
     "homeScore": 2,
     "awayScore": 3,
@@ -2835,6 +2835,36 @@
       { "answer": "İNSİGNE", "number": 10 },
       { "answer": "İMMOBİLE", "number": 17 },
       { "answer": "BERARDİ", "number": 11 }
+    ],
+    "difficulty": "zor"
+  },
+  {
+    "id": 47,
+    "game": "kadro-bul",
+    "activeDate": "2026-12-17",
+    "season": "2016/17",
+    "homeTeam": "Başakşehir",
+    "awayTeam": "Trabzonspor",
+    "homeScore": 1,
+    "awayScore": 0,
+    "matchDate": "17.12.2016",
+    "league": "Süper Lig",
+    "targetTeam": "Başakşehir",
+    "teamColor": "#FF5500",
+    "teamColorSecondary": "#FFFFFF",
+    "formation": [1, 4, 2, 3, 1],
+    "players": [
+      { "answer": "VOLKAN", "number": 1 },
+      { "answer": "BEKİR", "number": 14 },
+      { "answer": "HASAN", "number": 2 },
+      { "answer": "EPUREANU", "number": 6 },
+      { "answer": "EMRE", "number": 5 },
+      { "answer": "ATTAMAH", "number": 15 },
+      { "answer": "MOSSORO", "number": 8 },
+      { "answer": "VİSCA", "number": 7 },
+      { "answer": "CENGİZ", "number": 17 },
+      { "answer": "MEHMET", "number": 9 },
+      { "answer": "DERDİYOK", "number": 11 }
     ],
     "difficulty": "zor"
   }

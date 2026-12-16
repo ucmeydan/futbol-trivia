@@ -1063,7 +1063,7 @@
       },
       {
         "season": "2020–2021",
-        "team": "Çaykur Rizespor",
+        "team": "Rizespor",
         "apps": "48",
         "goals": "19"
       },
@@ -2767,7 +2767,7 @@
       },
       {
         "season": "2025-",
-        "team": "Çaykur Rizespor",
+        "team": "Rizespor",
         "apps": "27",
         "goals": "0"
       }
@@ -4405,7 +4405,7 @@
       },
       {
         "season": "2020–2021",
-        "team": "Çaykur Rizespor",
+        "team": "Rizespor",
         "apps": "48",
         "goals": "19"
       },
@@ -5506,7 +5506,7 @@
       },
       {
         "season": "2025-",
-        "team": "Çaykur Rizespor",
+        "team": "Rizespor",
         "apps": "30",
         "goals": "0"
       }
@@ -7906,7 +7906,7 @@
         "goals": "0"
       },
       {
-        "team": "Çaykur Rizespor",
+        "team": "Rizespor",
         "season": "2014-2015",
         "apps": "29",
         "goals": "1"
@@ -8377,7 +8377,7 @@
       },
       {
         "season": "2024–2025",
-        "team": "Çaykur Rizespor",
+        "team": "Rizespor",
         "apps": "49",
         "goals": "4"
       },
@@ -8452,7 +8452,7 @@
       },
       {
         "season": "2014–2016",
-        "team": "Çaykur Rizespor",
+        "team": "Rizespor",
         "apps": "92",
         "goals": "30"
       },
@@ -9037,7 +9037,7 @@
       },
       {
         "season": "2015–2019",
-        "team": "Çaykur Rizespor",
+        "team": "Rizespor",
         "apps": "113",
         "goals": "7"
       },
@@ -9142,7 +9142,7 @@
       },
       {
         "season": "2020–2021",
-        "team": "Çaykur Rizespor",
+        "team": "Rizespor",
         "apps": "28",
         "goals": "6"
       },
@@ -9226,7 +9226,7 @@
       },
       {
         "season": "2019–",
-        "team": "Çaykur Rizespor",
+        "team": "Rizespor",
         "apps": "25",
         "goals": "0"
       },
@@ -9778,6 +9778,52 @@
         "team": "Willem II",
         "apps": "27",
         "goals": "1"
+      }
+    ],
+    "difficulty": "zor"
+  },
+
+  {
+    "id": 236,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-12-17",
+    "correctPlayer": "Hüseyin Çimşir",
+    "career": [
+      {
+        "season": "1997-2000",
+        "team": "Trabzonspor",
+        "apps": "45",
+        "goals": "1"
+      },
+      {
+        "season": "1998-1999",
+        "team": "Sakaryaspor (kiralık)",
+        "apps": "32",
+        "goals": "4"
+      },
+      {
+        "season": "2000-2002",
+        "team": "Antalyaspor",
+        "apps": "59",
+        "goals": "1"
+      },
+      {
+        "season": "2002-2009",
+        "team": "Trabzonspor",
+        "apps": "264",
+        "goals": "7"
+      },
+      {
+        "season": "2009-2011",
+        "team": "Bursaspor",
+        "apps": "52",
+        "goals": "1"
+      },
+      {
+        "season": "2012-2013",
+        "team": "Adana Demirspor",
+        "apps": "28",
+        "goals": "0"
       }
     ],
     "difficulty": "zor"
