@@ -2871,6 +2871,42 @@
       { "answer": "NEGREDO", "number": 9 }
     ],
     "difficulty": "kolay"
+  },
+  {
+    "id": 48,
+    "difficulty": "kolay",
+    "activeDate": "2026-12-18",
+    "league": "Şampiyonlar Ligi",
+    "season": "2004/05",
+    "homeTeam": "Manchester United",
+    "awayTeam": "Fenerbahçe",
+    "homeScore": 6,
+    "awayScore": 2,
+    "matchDate": "28.09.2004",
+    "targetTeam": "Fenerbahçe",
+    "teamColor": "#FFDD00",
+    "teamColorSecondary": "#1A2F6B",
+    "formation": [
+      1,
+      4,
+      2,
+      3,
+      1
+    ],
+    "players": [
+      { "number": 34, "answer": "RÜŞTÜ" },
+      { "number": 5, "answer": "ÜMİT" },
+      { "number": 2, "answer": "LUCİANO" },
+      { "number": 24, "answer": "DENİZ" },
+      { "number": 4, "answer": "FATİH" },
+      { "number": 15, "answer": "AURELİO" },
+      { "number": 30, "answer": "SERKAN" },
+      { "number": 10, "answer": "TUNCAY" },
+      { "number": 20, "answer": "ALEX DE SOUZA" },
+      { "number": 11, "answer": "NOBRE" },
+      { "number": 17, "answer": "VAN HOOİJDONK" }
+    ],
+    "difficulty": "kolay"
   }
 
 ]
