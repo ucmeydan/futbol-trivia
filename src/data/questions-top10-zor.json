@@ -5033,6 +5033,28 @@
   },
 
   {
+    "id": 250,
+    "game": "top10",
+    "title": "Fenerbahçe'nin transfer ettiği son 10 Güney Amerikalı futbolcu?",
+    "type": "player",
+    "activeDate": "2026-12-18",
+    "targets": [
+      "Ederson",
+      "Jhon Duran",
+      "Anderson Talisca",
+      "Diego Carlos",
+      "Fred",
+      "Rodrigo Becao",
+      "Gustavo Henrique",
+      "Luan Peres",
+      "Willian Arao",
+      "Lincoln Henrique"
+
+    ],
+    "difficulty": "zor"
+  },
+
+  {
     "id": 251,
     "game": "top10",
     "title": "Beşiktaş'ın transfer ettiği son 10 Güney Amerikalı futbolcu?",
@@ -5098,29 +5120,9 @@
 
     ],
     "difficulty": "zor"
-  },
-
-  {
-    "id": 261,
-    "game": "top10",
-    "title": "Fenerbahçe'nin transfer ettiği son 10 Güney Amerikalı futbolcu?",
-    "type": "player",
-    "activeDate": "2026-12-29",
-    "targets": [
-      "Ederson",
-      "Jhon Duran",
-      "Anderson Talisca",
-      "Diego Carlos",
-      "Fred",
-      "Rodrigo Becao",
-      "Gustavo Henrique",
-      "Luan Peres",
-      "Willian Arao",
-      "Lincoln Henrique"
-
-    ],
-    "difficulty": "zor"
   }
+
+  
 
   
 ]
