@@ -2867,5 +2867,41 @@
       { "answer": "DERDİYOK", "number": 11 }
     ],
     "difficulty": "zor"
+  },
+  {
+    "id": 48,
+    "difficulty": "zor",
+    "activeDate": "2026-12-18",
+    "league": "Şampiyonlar Ligi",
+    "season": "2004/05",
+    "homeTeam": "Manchester United",
+    "awayTeam": "Fenerbahçe",
+    "homeScore": 6,
+    "awayScore": 2,
+    "matchDate": "28.09.2004",
+    "targetTeam": "Manchester United",
+    "teamColor": "#8B0000",
+    "teamColorSecondary": "#FFFFFF",
+    "formation": [
+      1,
+      4,
+      2,
+      2,
+      2
+    ],
+    "players": [
+      { "number": 13, "answer": "CARROLL" },
+      { "number": 4, "answer": "HEİNZE" },
+      { "number": 27, "answer": "SİLVESTRE" },
+      { "number": 5, "answer": "FERDİNAND" },
+      { "number": 2, "answer": "NEVİLLE" },
+      { "number": 11, "answer": "GİGGS" },
+      { "number": 19, "answer": "DJEMBA DJEMBA" },
+      { "number": 15, "answer": "KLEBERSON" },
+      { "number": 12, "answer": "BELLİON" },
+      { "number": 10, "answer": "VAN NİSTELROOY" },
+      { "number": 8, "answer": "ROONEY" }
+    ],
+    "difficulty": "zor"
   }
 ]
