@@ -8820,5 +8820,44 @@
       }
     ],
     "difficulty": "kolay"
+  },
+  {
+    "id": 223,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-12-18",
+    "correctPlayer": "Romulo",
+    "career": [
+      {
+        "season": "2019–2022",
+        "team": "Athletico Paranaense U20",
+        "apps": "49",
+        "goals": "18"
+      },
+      {
+        "season": "2022–2025",
+        "team": "Athletico Paranaense",
+        "apps": "81",
+        "goals": "10"
+      },
+      {
+        "season": "2024–2025",
+        "team": "Göztepe (Kiralık)",
+        "apps": "13",
+        "goals": "5"
+      },
+      {
+        "season": "2025",
+        "team": "Göztepe",
+        "apps": "33",
+        "goals": "17"
+      },
+      {
+        "season": "2025–",
+        "team": "RB Leipzig",
+        "apps": "50",
+        "goals": "15"
+      }
+    ],
+    "difficulty": "kolay"
   }
 ]
