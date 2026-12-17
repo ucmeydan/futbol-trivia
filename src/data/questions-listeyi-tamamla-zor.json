@@ -4989,6 +4989,26 @@
       "Junior Caicara"
     ],
     "difficulty": "zor"
+  },
+
+  {
+    "id": 246,
+    "game": "listeyi-tamamla",
+    "title": "Gökdeniz Karadeniz ile birlikte Trabzonspor'da 80 ve üzeri sayıda maça çıkan futbolcular?",
+    "type": "player",
+    "activeDate": "2026-12-18",
+    "targets": [
+      "Hüseyin Çimşir",
+      "Hasan Üçüncü",
+      "Ibrahim Yattara",
+      "Erdinç Yavuz",
+      "Fatih Tekke",
+      "Mehmet Yılmaz",
+      "Michael Petkovic",
+      "Celaleddin Koçak",
+      "Erman Özgür"
+    ],
+    "difficulty": "zor"
   }
 
 ]
