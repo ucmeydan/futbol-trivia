@@ -9827,5 +9827,44 @@
       }
     ],
     "difficulty": "zor"
+  },
+  {
+    "id": 237,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-12-18",
+    "correctPlayer": "Sergio Rochet",
+    "career": [
+      {
+        "season": "2013–2014",
+        "team": "Danubio FC",
+        "apps": "0",
+        "goals": "0"
+      },
+      {
+        "season": "2014–2017",
+        "team": "AZ Alkmaar",
+        "apps": "71",
+        "goals": "0"
+      },
+      {
+        "season": "2017–2019",
+        "team": "Sivasspor",
+        "apps": "15",
+        "goals": "0"
+      },
+      {
+        "season": "2019–2023",
+        "team": "Club Nacional",
+        "apps": "136",
+        "goals": "0"
+      },
+      {
+        "season": "2023–",
+        "team": "SC Internacional",
+        "apps": "96",
+        "goals": "0"
+      }
+    ],
+    "difficulty": "zor"
   }
 ]
