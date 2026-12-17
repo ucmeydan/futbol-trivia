@@ -16,7 +16,7 @@ import { requestNotificationPermission, scheduleDailyNotification } from './src/
 import { initCrashReporting } from './src/utils/crashReporting';
 import ErrorBoundary from './src/components/ErrorBoundary';
 import { ensureTrackingPermission } from './src/ads/att';
-import { maybeShowInterstitialOnGameEnd, preloadInterstitial } from './src/ads/interstitial';
+import { preloadInterstitial } from './src/ads/interstitial';
 
 // Uygulama render edilmeden önce bir kez başlat (DSN tanımlı değilse no-op).
 initCrashReporting();
@@ -169,7 +169,6 @@ export default function App() {
             component={GameScreen}
             listeners={{
                 focus: () => { preloadInterstitial(); },
-                blur:  () => { maybeShowInterstitialOnGameEnd(); },
               }}
           />
         </Stack.Navigator>
