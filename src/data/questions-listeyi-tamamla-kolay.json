@@ -4202,7 +4202,7 @@
   {
     "id": 228,
     "game": "listeyi-tamamla",
-    "title": "Mevcut Süper Lig takımları arasında, Süper Lig'de herhangi bir sezonu ilk 4 sıraada bitiremeyen takımlar?",
+    "title": "Mevcut Süper Lig takımları arasında, Süper Lig'de herhangi bir sezonu ilk 4 sırada bitiremeyen takımlar?",
     "type": "team-tr",
     "activeDate": "2026-12-18",
     "targets": [
@@ -4214,6 +4214,26 @@
       "Erzurumspor",
       "Amed SK",
       "Çorum FK"
+    ],
+    "difficulty": "kolay"
+  },
+
+  {
+    "id": 229,
+    "game": "listeyi-tamamla",
+    "title": "21.yüzyılda en az 1 sezon Süper Lig'de mücadele etmiş olup şu anda TFF 1.Lig'de yer alan takımlar?",
+    "type": "team-tr",
+    "activeDate": "2026-12-19",
+    "targets": [
+      "Kayserispor",
+      "Bursaspor",
+      "Bodrum FK",
+      "Ümraniyespor",
+      "Pendikspor",
+      "İstanbulspor",
+      "Fatih Karagümrük",
+      "Antalyaspor"
+
     ],
     "difficulty": "kolay"
   }

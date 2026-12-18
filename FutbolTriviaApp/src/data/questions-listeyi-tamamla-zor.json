@@ -5009,6 +5009,25 @@
       "Erman Özgür"
     ],
     "difficulty": "zor"
+  },
+
+  {
+    "id": 247,
+    "game": "listeyi-tamamla",
+    "title": "2026-27 sezonunda Konferans Ligi lig aşamasını ilk 8 sırada tamamlayan takımlar?",
+    "type": "team-all",
+    "activeDate": "2026-12-19",
+    "targets": [
+      "Monaco",
+      "Freiburg",
+      "Atalanta",
+      "Lugano",
+      "St. Truiden",
+      "Brighton",
+      "Trabzonspor",
+      "Twente"
+    ],
+    "difficulty": "zor"
   }
 
 ]
