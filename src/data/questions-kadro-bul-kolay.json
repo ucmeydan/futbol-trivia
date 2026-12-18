@@ -2907,6 +2907,42 @@
       { "number": 17, "answer": "VAN HOOİJDONK" }
     ],
     "difficulty": "kolay"
+  },
+  {
+    "id": 49,
+    "game": "kadro-bul",
+    "activeDate": "2026-12-19",
+    "season": "2023/24",
+    "homeTeam": "Galatasaray",
+    "awayTeam": "Alanyaspor",
+    "homeScore": 4,
+    "awayScore": 0,
+    "matchDate": "25.11.2023",
+    "league": "Süper Lig",
+    "targetTeam": "Galatasaray",
+    "teamColor": "#E8211B",
+    "teamColorSecondary": "#FDB913",
+    "formation": [
+      1,
+      4,
+      2,
+      3,
+      1
+    ],
+    "players": [
+      { "number": 1, "answer": "MUSLERA" },
+      { "number": 88, "answer": "KAZIMCAN" },
+      { "number": 23, "answer": "KAAN" },
+      { "number": 6, "answer": "SÁNCHEZ" },
+      { "number": 93, "answer": "BOEY" },
+      { "number": 34, "answer": "TORREİRA" },
+      { "number": 91, "answer": "NDOMBÉLÉ" },
+      { "number": 14, "answer": "ZAHA" },
+      { "number": 10, "answer": "MERTENS" },
+      { "number": 53, "answer": "BARIŞ ALPER" },
+      { "number": 9, "answer": "İCARDİ" }
+    ],
+    "difficulty": "kolay"
   }
 
 ]

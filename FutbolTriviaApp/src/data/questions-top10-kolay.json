@@ -4570,6 +4570,27 @@
       "Ozan Kabak"
     ],
     "difficulty": "kolay"
+  },
+
+  {
+    "id": 230,
+    "game": "top10",
+    "title": "Süper Lig'in ilk 15 haftasında en çok gol atan 10 futbolcu? (Eşitlik durumunda daha az süre alan oyuncu üsr sırada yer alır)",
+    "type": "player",
+    "activeDate": "2026-12-19",
+    "targets": [
+      "Dusan Vlahovic",
+      "Gift Orban",
+      "Mohamed Salah",
+      "Mason Greenwood",
+      "Victor Osimhen",
+      "Juan",
+      "Eldor Shomurodov",
+      "Adrian Benedyczak",
+      "Vedat Muriqi",
+      "Jesus Ramirez"
+    ],
+    "difficulty": "kolay"
   }
 
   

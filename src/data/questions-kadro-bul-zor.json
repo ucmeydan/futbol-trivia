@@ -2903,5 +2903,41 @@
       { "number": 8, "answer": "ROONEY" }
     ],
     "difficulty": "zor"
+  },
+  {
+    "id": 49,
+    "game": "kadro-bul",
+    "activeDate": "2026-12-19",
+    "season": "2023/24",
+    "homeTeam": "Galatasaray",
+    "awayTeam": "Alanyaspor",
+    "homeScore": 4,
+    "awayScore": 0,
+    "matchDate": "25.11.2023",
+    "league": "Süper Lig",
+    "targetTeam": "Alanyaspor",
+    "teamColor": "#FF6A13",
+    "teamColorSecondary": "#00A651",
+    "formation": [
+      1,
+      4,
+      2,
+      3,
+      1
+    ],
+    "players": [
+      { "number": 1, "answer": "ERTUĞRUL" },
+      { "number": 29, "answer": "BALKOVEC" },
+      { "number": 4, "answer": "FURKAN" },
+      { "number": 20, "answer": "FATİH" },
+      { "number": 2, "answer": "LİMA" },
+      { "number": 8, "answer": "FER" },
+      { "number": 17, "answer": "JANVİER" },
+      { "number": 18, "answer": "SİSTO" },
+      { "number": 7, "answer": "EFECAN" },
+      { "number": 11, "answer": "OĞUZ" },
+      { "number": 28, "answer": "EDUARDO" }
+    ],
+    "difficulty": "zor"
   }
 ]
