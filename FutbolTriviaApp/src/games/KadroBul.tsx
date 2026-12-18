@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useCallback, useRef } from 'react';
 import {
-  View, Text, TouchableOpacity, StyleSheet, Dimensions, Share, ScrollView,
+  View, Text, TouchableOpacity, StyleSheet, Dimensions, Share, ScrollView, useWindowDimensions,
 } from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
@@ -69,11 +69,18 @@ const TEAM_COLORS: Record<string, { primary: string }> = {
   'PSG':               { primary: '#003366' },
 };
 
+// En geniş satır 10.5 birim (10 harf tuşu değil: 9 harf + silme tuşu 1.5) — tuşlar büyük olsun diye 4 satır.
 const KEYBOARD_ROWS = [
-  ['Q', 'W', 'E', 'R', 'T', 'Y', 'U', 'I', 'O', 'P', 'Ğ', 'Ü'],
-  ['A', 'S', 'D', 'F', 'G', 'H', 'J', 'K', 'L', 'Ş', 'İ'],
-  ['⌫', 'Z', 'X', 'C', 'V', 'B', 'N', 'M', 'Ö', 'Ç', '↵'],
+  ['Q', 'W', 'E', 'R', 'T', 'Y', 'U', 'I', 'O', 'P'],
+  ['A', 'S', 'D', 'F', 'G', 'H', 'J', 'K', 'L', 'Ş'],
+  ['Z', 'X', 'C', 'V', 'B', 'N', 'M', 'Ö', 'Ç', '⌫'],
+  ['Ğ', 'Ü', 'İ', '↵'],
 ];
+const KEY_UNITS_PER_ROW = 10.5;
+const KEY_UNIT_MULTIPLIER: Record<string, number> = { '⌫': 1.5, '↵': 3 };
+
+const ABSENT_COLOR = '#6b7280';
+const UNUSED_KEY_COLOR = '#334155';
 
 // ─── Helpers ──────────────────────────────────────────────────────────────────
 function stripSpaces(s: string) { return s.replace(/\s/g, ''); }
@@ -292,33 +299,49 @@ function PlayerJersey({
 // ─── LetterTile ───────────────────────────────────────────────────────────────
 type TileState = 'correct' | 'present' | 'absent' | 'active' | 'empty';
 
-function LetterTile({ letter, state }: { letter: string; state: TileState }) {
+function LetterTile({ letter, state, size }: { letter: string; state: TileState; size: number }) {
   const bg =
     state === 'correct' ? '#16a34a' :
     state === 'present' ? '#d97706' :
-    state === 'absent'  ? '#374151' : '#0f172a';
+    state === 'absent'  ? ABSENT_COLOR : '#0f172a';
   const border =
     state === 'active' ? '#94a3b8' :
     state === 'empty'  ? '#334155' : bg;
+  const height = Math.min(40, Math.max(size, 30));
   return (
-    <View style={{ width: 32, height: 32, backgroundColor: bg, borderWidth: 2, borderColor: border, borderRadius: 4, alignItems: 'center', justifyContent: 'center' }}>
-      <Text style={{ color: 'white', fontWeight: '900', fontSize: 12 }}>{letter}</Text>
+    <View style={{ width: size, height, backgroundColor: bg, borderWidth: 2, borderColor: border, borderRadius: 4, alignItems: 'center', justifyContent: 'center' }}>
+      <Text allowFontScaling={false} style={{ color: 'white', fontWeight: '900', fontSize: Math.round(Math.min(size, 34) * 0.55) }}>{letter}</Text>
     </View>
   );
 }
 
 // ─── GuessRow ─────────────────────────────────────────────────────────────────
+const ROW_SIDE_PADDING = 16;
+const SPACE_W = 8;
+const APOSTROPHE_W = 12;
+const TILE_GAP = 3;
+const MAX_TILE = 38;
+const MIN_TILE = 16;
+
 function GuessRow({ guess, answer, result, isCurrent }: {
   guess: string; answer: string; result: LetterResult[] | null; isCurrent: boolean;
 }) {
+  const { width: screenWidth } = useWindowDimensions();
   const displayMap = buildDisplayMap(answer);
+  const letters = displayMap.filter((c) => c.type === 'letter').length;
+  const spaces = displayMap.filter((c) => c.type === 'space').length;
+  const apostrophes = displayMap.filter((c) => c.type === 'apostrophe').length;
+  const fixed = spaces * SPACE_W + apostrophes * APOSTROPHE_W + (displayMap.length - 1) * TILE_GAP;
+  const avail = screenWidth - ROW_SIDE_PADDING * 2 - fixed;
+  const tileSize = Math.max(MIN_TILE, Math.min(MAX_TILE, Math.floor(avail / Math.max(letters, 1))));
+  const rowHeight = Math.min(40, Math.max(tileSize, 30));
   return (
-    <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 4 }}>
+    <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: TILE_GAP }}>
       {displayMap.map((cell, i) => {
-        if (cell.type === 'space') return <View key={i} style={{ width: 8 }} />;
+        if (cell.type === 'space') return <View key={i} style={{ width: SPACE_W }} />;
         if (cell.type === 'apostrophe') {
           return (
-            <View key={i} style={{ width: 14, height: 32, alignItems: 'center', justifyContent: 'center' }}>
+            <View key={i} style={{ width: APOSTROPHE_W, height: rowHeight, alignItems: 'center', justifyContent: 'center' }}>
               <Text style={{ color: '#94a3b8', fontWeight: '900', fontSize: 14 }}>'</Text>
             </View>
           );
@@ -329,29 +352,30 @@ function GuessRow({ guess, answer, result, isCurrent }: {
         if (result) state = result[pos] as TileState;
         else if (isCurrent) state = letter ? 'active' : 'empty';
         else state = 'empty';
-        return <LetterTile key={i} letter={letter} state={state} />;
+        return <LetterTile key={i} letter={letter} state={state} size={tileSize} />;
       })}
     </View>
   );
 }
 
 // ─── KeyboardKey ──────────────────────────────────────────────────────────────
-function KeyboardKey({ label, color, onPress }: {
-  label: string; color?: LetterResult; onPress: (k: string) => void;
+const KEY_MARGIN = 1.5;
+
+function KeyboardKey({ label, color, unit, height, onPress }: {
+  label: string; color?: LetterResult; unit: number; height: number; onPress: (k: string) => void;
 }) {
-  const isWide = label === '⌫' || label === '↵';
+  const mult = KEY_UNIT_MULTIPLIER[label] ?? 1;
   const bg =
     color === 'correct' ? '#16a34a' :
     color === 'present' ? '#d97706' :
-    color === 'absent'  ? '#374151' : '#475569';
-  const textColor = color === 'absent' ? '#9ca3af' : 'white';
+    color === 'absent'  ? ABSENT_COLOR : UNUSED_KEY_COLOR;
   return (
     <TouchableOpacity
       onPress={() => onPress(label)}
       activeOpacity={0.6}
-      style={{ width: isWide ? 36 : 26, height: 40, backgroundColor: bg, borderRadius: 6, alignItems: 'center', justifyContent: 'center', margin: 1.5 }}
+      style={{ width: unit * mult - KEY_MARGIN * 2, height, backgroundColor: bg, borderRadius: 7, alignItems: 'center', justifyContent: 'center', margin: KEY_MARGIN }}
     >
-      <Text style={{ color: textColor, fontWeight: '700', fontSize: 11 }}>{label}</Text>
+      <Text allowFontScaling={false} style={{ color: 'white', fontWeight: '700', fontSize: label === '↵' ? 22 : 18 }}>{label}</Text>
     </TouchableOpacity>
   );
 }
@@ -361,7 +385,9 @@ type Props = { difficulty: 'kolay' | 'zor'; navigation: any };
 
 export default function KadroBul({ difficulty, navigation }: Props) {
   const insets = useSafeAreaInsets();
-  const { width: screenWidth } = Dimensions.get('window');
+  const { width: screenWidth, height: screenHeight } = useWindowDimensions();
+  const keyUnit = Math.floor((screenWidth - 8) / KEY_UNITS_PER_ROW);
+  const keyHeight = screenHeight < 700 ? 44 : 50;
 
   const [matches, setMatches] = useState<MatchData[]>([]);
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -786,7 +812,7 @@ export default function KadroBul({ difficulty, navigation }: Props) {
           {KEYBOARD_ROWS.map((row, ri) => (
             <View key={ri} style={{ flexDirection: 'row', justifyContent: 'center' }}>
               {row.map((key) => (
-                <KeyboardKey key={key} label={key} color={keyColors[normalizeChar(key)]} onPress={handleKeyPress} />
+                <KeyboardKey key={key} label={key} color={keyColors[normalizeChar(key)]} unit={keyUnit} height={keyHeight} onPress={handleKeyPress} />
               ))}
             </View>
           ))}
