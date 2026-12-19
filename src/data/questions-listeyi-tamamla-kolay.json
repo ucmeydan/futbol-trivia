@@ -4236,6 +4236,28 @@
 
     ],
     "difficulty": "kolay"
+  },
+
+  {
+    "id": 230,
+    "game": "listeyi-tamamla",
+    "title": "Bugüne kadar Süper Lig'den, 1.Lig'e düşmemiş olan takımlar?",
+    "type": "team-tr",
+    "activeDate": "2026-12-20",
+    "targets": [
+      "Beşiktaş",
+      "Fenerbahçe",
+      "Galatasaray",
+      "Trabzonspor",
+      "Çorum FK",
+      "Amed SK",
+      "Alanyaspor",
+      "Gaziantep FK",
+      "Eyüpspor"
+
+
+    ],
+    "difficulty": "kolay"
   }
 
  

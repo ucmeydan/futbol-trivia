@@ -8922,5 +8922,33 @@
       }
     ],
     "difficulty": "kolay"
+  },
+
+  {
+    "id": 225,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-12-20",
+    "correctPlayer": "Christ Inao Oulai",
+    "career": [
+      {
+        "season": "2024–2025",
+        "team": "Bastia",
+        "apps": "18",
+        "goals": "1"
+      },
+      {
+        "season": "2025–2026",
+        "team": "Trabzonspor",
+        "apps": "31",
+        "goals": "2"
+      },
+      {
+        "season": "2026-",
+        "team": "Fiorentina",
+        "apps": "13",
+        "goals": "1"
+      }
+    ],
+    "difficulty": "kolay"
   }
 ]

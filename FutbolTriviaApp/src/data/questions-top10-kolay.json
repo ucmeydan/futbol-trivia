@@ -4591,6 +4591,27 @@
       "Jesus Ramirez"
     ],
     "difficulty": "kolay"
+  },
+
+  {
+    "id": 231,
+    "game": "top10",
+    "title": "Süper Lig'de şampiyonluk kazanan son 10 teknik direktör?",
+    "type": "td",
+    "activeDate": "2026-12-20",
+    "targets": [
+      "Okan Buruk",
+      "Abdullah Avcı",
+      "Sergen Yalçın",
+      "Fatih Terim",
+      "Şenol Güneş",
+      "Hamza Hamzaoğlu",
+      "Ersun Yanal",
+      "Aykut Kocaman",
+      "Ertuğrul Sağlam",
+      "Mustafa Denizli"
+    ],
+    "difficulty": "kolay"
   }
 
   
