@@ -2,7 +2,7 @@
   "expo": {
     "name": "Futbol Trivia",
     "slug": "futbol-trivia",
-    "version": "1.0.6",
+    "version": "1.0.8",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "scheme": "futboltrivia",
@@ -59,7 +59,7 @@
         "react-native-google-mobile-ads",
         {
           "androidAppId": "ca-app-pub-3940256099942544~3347511713",
-          "iosAppId": "ca-app-pub-9343989966072677~4616629289"
+          "iosAppId": "ca-app-pub-9343989966072677~6164915602"
         }
       ],
       [
