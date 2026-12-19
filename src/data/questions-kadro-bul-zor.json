@@ -2939,5 +2939,41 @@
       { "number": 28, "answer": "EDUARDO" }
     ],
     "difficulty": "zor"
+  },
+  {
+    "id": 50,
+    "game": "kadro-bul",
+    "activeDate": "2026-12-20",
+    "season": "2020/21",
+    "homeTeam": "Beşiktaş",
+    "awayTeam": "Çaykur Rizespor",
+    "homeScore": 6,
+    "awayScore": 0,
+    "matchDate": "06.01.2021",
+    "league": "Süper Lig",
+    "targetTeam": "Çaykur Rizespor",
+    "teamColor": "#1565C0",
+    "teamColorSecondary": "#00A651",
+    "formation": [
+      1,
+      5,
+      2,
+      1,
+      2
+    ],
+    "players": [
+      { "number": 25, "answer": "GÖKHAN" },
+      { "number": 53, "answer": "MELNJAK" },
+      { "number": 24, "answer": "EMİR" },
+      { "number": 4, "answer": "TALBİ" },
+      { "number": 80, "answer": "MERİAH" },
+      { "number": 55, "answer": "MOROZYUK" },
+      { "number": 23, "answer": "DONSAH" },
+      { "number": 8, "answer": "BAİANO." },
+      { "number": 11, "answer": "TUNAY" },
+      { "number": 21, "answer": "SKODA" },
+      { "number": 18, "answer": "SAMUDİO" }
+    ],
+    "difficulty": "zor"
   }
 ]

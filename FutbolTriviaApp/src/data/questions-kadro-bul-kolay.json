@@ -2943,6 +2943,42 @@
       { "number": 9, "answer": "İCARDİ" }
     ],
     "difficulty": "kolay"
+  },
+  {
+    "id": 50,
+    "game": "kadro-bul",
+    "activeDate": "2026-12-20",
+    "season": "2020/21",
+    "homeTeam": "Beşiktaş",
+    "awayTeam": "Çaykur Rizespor",
+    "homeScore": 6,
+    "awayScore": 0,
+    "matchDate": "06.01.2021",
+    "league": "Süper Lig",
+    "targetTeam": "Beşiktaş",
+    "teamColor": "#000000",
+    "teamColorSecondary": "#FFFFFF",
+    "formation": [
+      1,
+      4,
+      2,
+      3,
+      1
+    ],
+    "players": [
+      { "number": 30, "answer": "ERSİN" },
+      { "number": 33, "answer": "RIDVAN" },
+      { "number": 24, "answer": "VİDA" },
+      { "number": 23, "answer": "WELİNTON" },
+      { "number": 2, "answer": "ROSİER" },
+      { "number": 20, "answer": "NECİP" },
+      { "number": 5, "answer": "SOUZA" },
+      { "number": 7, "answer": "N'KOUDOU" },
+      { "number": 10, "answer": "OĞUZHAN" },
+      { "number": 17, "answer": "LARİN" },
+      { "number": 14, "answer": "ABOUBAKAR" }
+    ],
+    "difficulty": "kolay"
   }
 
 ]

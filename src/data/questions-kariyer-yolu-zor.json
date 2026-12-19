@@ -9923,5 +9923,45 @@
       }
     ],
     "difficulty": "zor"
+  },
+
+  {
+    "id": 239,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-12-20",
+    "correctPlayer": "Hamza Akman",
+    "career": [
+      {
+        "season": "2020-2022",
+        "team": "Galatasaray U19",
+        "apps": "74",
+        "goals": "18"
+      },
+      {
+        "season": "2022-2024",
+        "team": "Galatasaray",
+        "apps": "3",
+        "goals": "1"
+      },
+      {
+        "season": "2024-2024",
+        "team": "Sonderjyske",
+        "apps": "1",
+        "goals": "0"
+      },
+      {
+        "season": "2025-",
+        "team": "Eyüpspor",
+        "apps": "24",
+        "goals": "0"
+      },
+      {
+        "season": "2026-",
+        "team": "Pendikspor (kiralık)",
+        "apps": "23",
+        "goals": "2"
+      }
+    ],
+    "difficulty": "zor"
   }
 ]
