@@ -9963,5 +9963,68 @@
       }
     ],
     "difficulty": "zor"
+  },
+  {
+    "id": 240,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-12-21",
+    "correctPlayer": "Show",
+    "career": [
+      {
+        "season": "2017–2019",
+        "team": "1º de Agosto",
+        "apps": "11",
+        "goals": "0"
+      },
+      {
+        "season": "2019–2021",
+        "team": "Lille B",
+        "apps": "0",
+        "goals": "0"
+      },
+      {
+        "season": "2019–2020",
+        "team": "Belenenses (Kiralık)",
+        "apps": "26",
+        "goals": "0"
+      },
+      {
+        "season": "2020–2021",
+        "team": "Boavista (Kiralık)",
+        "apps": "33",
+        "goals": "0"
+      },
+      {
+        "season": "2021–2023",
+        "team": "Ludogorets",
+        "apps": "73",
+        "goals": "5"
+      },
+      {
+        "season": "2023–2026",
+        "team": "Maccabi Haifa",
+        "apps": "31",
+        "goals": "0"
+      },
+      {
+        "season": "2024–2025",
+        "team": "FC Dallas (Kiralık)",
+        "apps": "14",
+        "goals": "0"
+      },
+      {
+        "season": "2025–2026",
+        "team": "Kocaelispor (Kiralık)",
+        "apps": "32",
+        "goals": "0"
+      },
+      {
+        "season": "2026–",
+        "team": "Kocaelispor",
+        "apps": "11",
+        "goals": "1"
+      }
+    ],
+    "difficulty": "zor"
   }
 ]

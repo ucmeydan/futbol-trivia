@@ -4258,6 +4258,23 @@
 
     ],
     "difficulty": "kolay"
+  },
+
+  {
+    "id": 230,
+    "game": "listeyi-tamamla",
+    "title": "4 büyük takımın mevcut kadrolarında yer alan Güney Amerikalı futbolcular?",
+    "type": "player",
+    "activeDate": "2026-12-21",
+    "targets": [
+     "Ederson",
+     "Davinson Sanchez",
+     "Gabriel Sara",
+     "Lucas Torreira",
+     "Fabinho"
+
+    ],
+    "difficulty": "kolay"
   }
 
  
