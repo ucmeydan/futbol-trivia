@@ -5101,6 +5101,27 @@
   },
 
   {
+    "id": 253,
+    "game": "top10",
+    "title": "2025-26 sezonunda Şampiyonlar Ligi lig aşamasını ilk 10 sırada tamamlayan takımlar?",
+    "type": "team-all",
+    "activeDate": "2026-12-21",
+    "targets": [
+      "Arsenal",
+      "Bayern Münih",
+      "Liverpool",
+      "Tottenham",
+      "Barcelona",
+      "Chelsea",
+      "Sporting",
+      "Manchester City",
+      "Real Madrid",
+      "Inter"
+    ],
+    "difficulty": "zor"
+  },
+
+  {
     "id": 256,
     "game": "top10",
     "title": "Galatasaray'ın transfer ettiği son 10 Güney Amerikalı futbolcu?",

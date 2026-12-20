@@ -5046,6 +5046,24 @@
       "Les Ferdinand"
     ],
     "difficulty": "zor"
+  },
+
+  {
+    "id": 249,
+    "game": "listeyi-tamamla",
+    "title": "Kariyerinde Galatasaray forması giymiş Fildişi Sahilli futbolcular?",
+    "type": "player",
+    "activeDate": "2026-12-21",
+    "targets": [
+      "Wilfried Singo",
+      "Wilfried Zaha",
+      "Serge Aurier",
+      "Jean Michael Seri",
+      "Didier Drogba",
+      "Emmanuel Eboue",
+      "Abdul Kader Keita"
+      ],
+    "difficulty": "zor"
   }
 
 ]

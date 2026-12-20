@@ -4612,6 +4612,27 @@
       "Mustafa Denizli"
     ],
     "difficulty": "kolay"
+  },
+
+   {
+    "id": 232,
+    "game": "top10",
+    "title": "Şampiyonlar Ligi lig aşamasında yer alan güncel piyasa değeri en yüksek 10 kulüp?",
+    "type": "team-all",
+    "activeDate": "2026-12-21",
+    "targets": [
+      "Manchester City",
+      "Real Madrid",
+      "PSG",
+      "Barcelona",
+      "Arsenal",
+      "Liverpool",
+      "Bayern Münih",
+      "Manchester United",
+      "Inter",
+      "Atletico Madrid"
+    ],
+    "difficulty": "kolay"
   }
 
   
