@@ -2979,6 +2979,42 @@
       { "number": 14, "answer": "ABOUBAKAR" }
     ],
     "difficulty": "kolay"
+  },
+  {
+    "id": 51,
+    "game": "kadro-bul",
+    "activeDate": "2026-12-21",
+    "season": "2025/26",
+    "homeTeam": "Trabzonspor",
+    "awayTeam": "Kocaelispor",
+    "homeScore": 1,
+    "awayScore": 0,
+    "matchDate": "11.08.2025",
+    "league": "Süper Lig",
+    "targetTeam": "Trabzonspor",
+    "teamColor": "#8B1C2E",
+    "teamColorSecondary": "#1565C0",
+    "formation": [
+      1,
+      4,
+      2,
+      3,
+      1
+    ],
+    "players": [
+      { "number": 1, "answer": "UĞURCAN" },
+      { "number": 19, "answer": "MUSTAFA" },
+      { "number": 44, "answer": "BATAGOV" },
+      { "number": 15, "answer": "SAVİC" },
+      { "number": 20, "answer": "PİNA" },
+      { "number": 5, "answer": "OKAY" },
+      { "number": 26, "answer": "JABOL-FOLC." },
+      { "number": 70, "answer": "OLAİGBE" },
+      { "number": 9, "answer": "NWAKAEME" },
+      { "number": 22, "answer": "ZUBKOV" },
+      { "number": 30, "answer": "ONUACHU" }
+    ],
+    "difficulty": "kolay"
   }
 
 ]
