@@ -5122,6 +5122,27 @@
   },
 
   {
+    "id": 170,
+    "game": "top10",
+    "title": "Milli takımımızın resmi maçlarda mağlup ettiği son 10 ülke?",
+    "type": "country",
+    "activeDate": "2026-12-22",
+    "targets": [
+      "Amerika Birleşik Devletleri",
+      "Kosova",
+      "Romanya",
+      "Bulgaristan",
+      "Gürcistan",
+      "Macaristan",
+      "İzlanda",
+      "Karadağ",
+      "Avusturya",
+      "Çekya"
+    ],
+    "difficulty": "zor"
+  },
+
+  {
     "id": 256,
     "game": "top10",
     "title": "Galatasaray'ın transfer ettiği son 10 Güney Amerikalı futbolcu?",

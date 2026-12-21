@@ -3012,5 +3012,41 @@
       { "number": 9, "answer": "GÖKHAN" }
     ],
     "difficulty": "zor"
+  },
+  {
+    "id": 52,
+    "game": "kadro-bul",
+    "activeDate": "2026-12-22",
+    "season": "2019/20",
+    "homeTeam": "Akhisar Belediyespor",
+    "awayTeam": "Galatasaray",
+    "homeScore": 0,
+    "awayScore": 1,
+    "matchDate": "07.08.2019",
+    "league": "Süper Kupa",
+    "targetTeam": "Galatasaray",
+    "teamColor": "#E8211B",
+    "teamColorSecondary": "#FDB913",
+    "formation": [
+      1,
+      4,
+      2,
+      3,
+      1
+    ],
+    "players": [
+      { "number": 1, "answer": "MUSLERA" },
+      { "number": 55, "answer": "NAGATOMO" },
+      { "number": 45, "answer": "MARCÃO" },
+      { "number": 27, "answer": "LUYİNDAMA" },
+      { "number": 22, "answer": "MARİANO" },
+      { "number": 6, "answer": "SERİ" },
+      { "number": 8, "answer": "SELÇUK" },
+      { "number": 7, "answer": "ADEM" },
+      { "number": 10, "answer": "BELHANDA" },
+      { "number": 21, "answer": "DURMAZ" },
+      { "number": 11, "answer": "BABEL" }
+    ],
+    "difficulty": "zor"
   }
 ]

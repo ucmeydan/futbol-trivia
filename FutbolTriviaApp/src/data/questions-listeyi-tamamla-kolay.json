@@ -4275,6 +4275,34 @@
 
     ],
     "difficulty": "kolay"
+  },
+
+  {
+    "id": 231,
+    "game": "listeyi-tamamla",
+    "title": "Avrupa kupalarında İspanyol takımlarına karşı en az 1 maça çıkan Türk takımları? (Ön elemeler dahil)",
+    "type": "team-tr",
+    "activeDate": "2026-12-22",
+    "targets": [
+     "Beşiktaş",
+     "Fenerbahçe",
+     "Galatasaray",
+     "Trabzonspor",
+     "Başakşehir",
+     "Göztepe",
+     "Eskişehirspor",
+     "Ankaragücü",
+     "Gaziantepspor",
+     "Gençlerbirliği",
+     "Kayseri Erciyesspor",
+     "Bursaspor",
+     "Osmanlıspor",
+     "Akhisar Belediyespor",
+     "Sivasspor",
+     "Samsunspor"
+
+    ],
+    "difficulty": "kolay"
   }
 
  
