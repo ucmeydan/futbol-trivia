@@ -4633,6 +4633,30 @@
       "Atletico Madrid"
     ],
     "difficulty": "kolay"
+  },
+
+  {
+    "id": 233,
+    "game": "top10",
+    "title": "3 büyük kulüpten herhangi birinin formasıyla en fazla maça çıkan 10 Güney Amerikalı futbolcu? (Sonradan Türk vatandaşı olanlar hariç)",
+    "type": "player",
+    "activeDate": "2026-12-22",
+    "targets": [
+      "Fernando Muslera",
+      "Alex De Souza",
+      "Faryd Mondragon",
+      "Bobo",
+      "Cristian Baroni",
+      "Lucas Torreira",
+      "Diego Lugano",
+      "Felipe Melo",
+      "Deivid De Souza",
+      "Davinson Sanchez"
+
+
+
+    ],
+    "difficulty": "kolay"
   }
 
   

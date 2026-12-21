@@ -10026,5 +10026,38 @@
       }
     ],
     "difficulty": "zor"
+  },
+  {
+    "id": 241,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-12-22",
+    "correctPlayer": "Elson Mendes",
+    "career": [
+      {
+        "season": "2023–2024",
+        "team": "Sochaux U19",
+        "apps": "12",
+        "goals": "4"
+      },
+      {
+        "season": "2024",
+        "team": "Sochaux B",
+        "apps": "21",
+        "goals": "3"
+      },
+      {
+        "season": "2024–2026",
+        "team": "Sochaux",
+        "apps": "61",
+        "goals": "6"
+      },
+      {
+        "season": "2026–",
+        "team": "Kasımpaşa",
+        "apps": "16",
+        "goals": "1"
+      }
+    ],
+    "difficulty": "zor"
   }
 ]

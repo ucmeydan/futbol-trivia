@@ -5064,6 +5064,26 @@
       "Abdul Kader Keita"
       ],
     "difficulty": "zor"
+  },
+
+  {
+    "id": 250,
+    "game": "listeyi-tamamla",
+    "title": "Galatasaray'ın Şampiyonlar Ligi tarihinde deplasmanda mağlup ettiği takımlar? (Grup aşaması ve sonrası)",
+    "type": "team-eu",
+    "activeDate": "2026-12-22",
+    "targets": [
+      "Parma",
+      "Hertha Berlin",
+      "Nantes",
+      "Braga",
+      "CFR Cluj",
+      "Schalke 04",
+      "Manchester United",
+      "Ajax",
+      "Lille"
+    ],
+    "difficulty": "zor"
   }
 
 ]
