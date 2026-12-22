@@ -5122,7 +5122,7 @@
   },
 
   {
-    "id": 170,
+    "id": 254,
     "game": "top10",
     "title": "Milli takımımızın resmi maçlarda mağlup ettiği son 10 ülke?",
     "type": "country",
@@ -5143,11 +5143,11 @@
   },
 
   {
-    "id": 256,
+    "id": 255,
     "game": "top10",
     "title": "Galatasaray'ın transfer ettiği son 10 Güney Amerikalı futbolcu?",
     "type": "player",
-    "activeDate": "2026-12-24",
+    "activeDate": "2026-12-23",
     "targets": [
       "Yaser Asprilla",
       "Carlos Cuesta",

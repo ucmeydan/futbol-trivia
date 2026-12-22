@@ -4303,6 +4303,41 @@
 
     ],
     "difficulty": "kolay"
+  },
+
+  {
+    "id": 232,
+    "game": "listeyi-tamamla",
+    "type": "country",
+    "title": "Euro 2020 Avrupa Şampiyonasında yer alan ülkeler?",
+    "activeDate": "2026-12-23",
+    "targets": [
+      "İtalya",
+      "Galler",
+      "İsviçre",
+      "Türkiye",
+      "Belçika",
+      "Danimarka",
+      "Finlandiya",
+      "Rusya",
+      "Hollanda",
+      "Avusturya",
+      "Ukrayna",
+      "Kuzey Makedonya",
+      "İngiltere",
+      "Hırvatistan",
+      "Çekya",
+      "İskoçya",
+      "İsveç",
+      "İspanya",
+      "Slovakya",
+      "Polonya",
+      "Fransa",
+      "Almanya",
+      "Portekiz",
+      "Macaristan"
+    ],
+    "difficulty": "kolay"
   }
 
  

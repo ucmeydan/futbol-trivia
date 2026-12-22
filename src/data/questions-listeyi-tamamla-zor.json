@@ -1534,6 +1534,7 @@
       "Yonathan Del Valle",
       "Emeka Eze",
       "Chico Ofoedu"
+    
     ],
     "difficulty": "zor"
   },
@@ -5082,6 +5083,26 @@
       "Manchester United",
       "Ajax",
       "Lille"
+    ],
+    "difficulty": "zor"
+  },
+
+  {
+    "id": 251,
+    "game": "listeyi-tamamla",
+    "title": "TFF 1.Lig tarihinde 50 ve üzeri sayıda gol atan yabancı futbolcular?",
+    "type": "player",
+    "activeDate": "2026-12-23",
+    "targets": [
+      "Marco Paixao",
+      "Mickael Pote",
+      "Mbilla Etame",
+      "Tiago Bezerra",
+      "Yonathan Del Valle",
+      "Emeka Eze",
+      "Chico Ofoedu",
+      "Gianni Bruno"
+    
     ],
     "difficulty": "zor"
   }

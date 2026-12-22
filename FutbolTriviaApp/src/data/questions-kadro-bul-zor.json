@@ -3048,5 +3048,41 @@
       { "number": 11, "answer": "BABEL" }
     ],
     "difficulty": "zor"
+  },
+  {
+    "id": 53,
+    "game": "kadro-bul",
+    "activeDate": "2026-12-23",
+    "season": "2016/17",
+    "homeTeam": "Lyon",
+    "awayTeam": "Beşiktaş",
+    "homeScore": 2,
+    "awayScore": 1,
+    "matchDate": "13.04.2017",
+    "league": "Avrupa Ligi",
+    "targetTeam": "Lyon",
+    "teamColor": "#1565C0",
+    "teamColorSecondary": "#E30613",
+    "formation": [
+      1,
+      4,
+      2,
+      3,
+      1
+    ],
+    "players": [
+      { "number": 1, "answer": "LOPES" },
+      { "number": 15, "answer": "MOREL" },
+      { "number": 5, "answer": "DİAKHABY" },
+      { "number": 4, "answer": "MAMMANA" },
+      { "number": 20, "answer": "RAFAEL" },
+      { "number": 8, "answer": "TOLİSSO" },
+      { "number": 29, "answer": "TOUSART" },
+      { "number": 28, "answer": "VALBUENA" },
+      { "number": 18, "answer": "FEKİR" },
+      { "number": 11, "answer": "GHEZZAL" },
+      { "number": 10, "answer": "LACAZETTE" }
+    ],
+    "difficulty": "zor"
   }
 ]
