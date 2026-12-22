@@ -4657,6 +4657,27 @@
 
     ],
     "difficulty": "kolay"
+  },
+
+  {
+    "id": 234,
+    "game": "top10",
+    "title": "Avrupa kupaları tarihinde en çok gol atan 10 Türk Takımı? (Ön elemeler dahil)",
+    "type": "team-tr",
+    "activeDate": "2026-12-23",
+    "targets": [
+      "Galatasaray",
+      "Fenerbahçe",
+      "Beşiktaş",
+      "Trabzonspor",
+      "Başakşehir",
+      "Göztepe",
+      "Sivasspor",
+      "Bursaspor",
+      "Osmanlıspor",
+      "Gaziantepspor"
+    ],
+    "difficulty": "kolay"
   }
 
   

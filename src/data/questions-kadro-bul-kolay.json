@@ -3051,6 +3051,42 @@
       { "number": 21, "answer": "BARIŞ ALPER" }
     ],
     "difficulty": "kolay"
+  },
+  {
+    "id": 53,
+    "game": "kadro-bul",
+    "activeDate": "2026-12-23",
+    "season": "2025/26",
+    "homeTeam": "Manchester City",
+    "awayTeam": "Galatasaray",
+    "homeScore": 2,
+    "awayScore": 0,
+    "matchDate": "28.01.2026",
+    "league": "Şampiyonlar Ligi",
+    "targetTeam": "Manchester City",
+    "teamColor": "#6CABDD",
+    "teamColorSecondary": "#FFFFFF",
+    "formation": [
+      1,
+      4,
+      2,
+      3,
+      1
+    ],
+    "players": [
+      { "number": 25, "answer": "DONNARUMMA" },
+      { "number": 21, "answer": "AÏT-NOURİ" },
+      { "number": 6, "answer": "AKÉ" },
+      { "number": 45, "answer": "KHUSANOV" },
+      { "number": 27, "answer": "NUNES" },
+      { "number": 33, "answer": "O'REİLLY" },
+      { "number": 20, "answer": "SİLVA" },
+      { "number": 11, "answer": "DOKU" },
+      { "number": 7, "answer": "MARMOUSH" },
+      { "number": 10, "answer": "CHERKİ" },
+      { "number": 9, "answer": "HAALAND" }
+    ],
+    "difficulty": "kolay"
   }
 
 ]

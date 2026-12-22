@@ -10059,5 +10059,61 @@
       }
     ],
     "difficulty": "zor"
+  },
+
+  {
+    "id": 242,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-12-23",
+    "correctPlayer": "Celil Yüksel",
+    "career": [
+      {
+        "season": "2015–2016",
+        "team": "Galatasaray U19",
+        "apps": "11",
+        "goals": "1"
+      },
+      {
+        "season": "2016–2018",
+        "team": "Galatasaray U21",
+        "apps": "12",
+        "goals": "2"
+      },
+      {
+        "season": "2018–2019",
+        "team": "Galatasaray",
+        "apps": "6",
+        "goals": "0"
+      },
+      {
+        "season": "2020–2020",
+        "team": "Adanaspor (kiralık)",
+        "apps": "10",
+        "goals": "1"
+      },
+      {
+        "season": "2020–2022",
+        "team": "Adanaspor",
+        "apps": "68",
+        "goals": "7"
+      },
+      {
+        "season": "2022–",
+        "team": "Samsunspor",
+        "apps": "93",
+        "goals": "2"
+      },
+      {
+        "season": "2023–2024",
+        "team": "Göztepe",
+        "apps": "29",
+        "goals": "1"
+      }
+    ],
+    "difficulty": "zor"
   }
+
+  
+  
+
 ]
