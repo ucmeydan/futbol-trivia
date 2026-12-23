@@ -4338,6 +4338,22 @@
       "Macaristan"
     ],
     "difficulty": "kolay"
+  },
+
+  {
+    "id": 232,
+    "game": "listeyi-tamamla",
+    "type": "team-tr",
+    "title": "Serdar Dursun'un Süper Lig kariyerinde formasını giydiği takımlar?",
+    "activeDate": "2026-12-24",
+    "targets": [
+      "Fenerbahçe",
+      "Alanyaspor",
+      "Kocaelispor",
+      "Fatih Karagümrük",
+      "Gaziantep FK"
+    ],
+    "difficulty": "kolay"
   }
 
  

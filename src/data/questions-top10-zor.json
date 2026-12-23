@@ -5162,6 +5162,28 @@
 
     ],
     "difficulty": "zor"
+  },
+
+  {
+    "id": 256,
+    "game": "top10",
+    "title": "UEFA Kupası / UEFA Avrupa Ligi tarihinde en fazla maça çıkan 10 Türk futbolcu?",
+    "type": "player",
+    "activeDate": "2026-12-24",
+    "targets": [
+      "Mehmet Topal",
+      "Zeki Çelik",
+      "Necip Uysal",
+      "Gökdeniz Karadeniz",
+      "Emre Belözoğlu",
+      "Caner Erkin",
+      "Arda Turan",
+      "Volkan Demirel",
+      "İrfan Can Kahveci",
+      "Gökhan Gönül"
+
+    ],
+    "difficulty": "zor"
   }
 
   

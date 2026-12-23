@@ -3084,5 +3084,41 @@
       { "number": 10, "answer": "LACAZETTE" }
     ],
     "difficulty": "zor"
+  },
+  {
+    "id": 54,
+    "game": "kadro-bul",
+    "activeDate": "2026-12-24",
+    "season": "2013/14",
+    "homeTeam": "Beşiktaş",
+    "awayTeam": "Eskişehirspor",
+    "homeScore": 1,
+    "awayScore": 0,
+    "matchDate": "09.03.2014",
+    "league": "Süper Lig",
+    "targetTeam": "Eskişehirspor",
+    "teamColor": "#CC0000",
+    "teamColorSecondary": "#000000",
+    "formation": [
+      1,
+      4,
+      2,
+      2,
+      2
+    ],
+    "players": [
+      { "number": 25, "answer": "BOFFİN" },
+      { "number": 38, "answer": "TARIK" },
+      { "number": 5, "answer": "SEZGİN" },
+      { "number": 30, "answer": "AKAMİNKO" },
+      { "number": 65, "answer": "KAMİL AHMET" },
+      { "number": 12, "answer": "LAWAL" },
+      { "number": 35, "answer": "AYTAÇ" },
+      { "number": 10, "answer": "ERKAN" },
+      { "number": 15, "answer": "KAMARA" },
+      { "number": 9, "answer": "BİENVENU" },
+      { "number": 80, "answer": "JORQUERA" }
+    ],
+    "difficulty": "zor"
   }
 ]

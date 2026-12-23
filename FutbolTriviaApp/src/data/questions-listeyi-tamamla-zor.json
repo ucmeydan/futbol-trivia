@@ -5105,6 +5105,30 @@
     
     ],
     "difficulty": "zor"
+  },
+
+  {
+    "id": 252,
+    "game": "listeyi-tamamla",
+    "title": "Süper Lig'in geride kalan 16 haftasında ceza sahası dışından birden fazla gol atan oyuncular?",
+    "type": "player",
+    "activeDate": "2026-12-24",
+    "targets": [
+      "Dia Saba",
+      "İrfan Can Kahveci",
+      "Cengiz Ünder",
+      "Aleksey Batrakov",
+      "Berkan Kutlu",
+      "Eldor Shomurodov",
+      "Fabio Miretti",
+      "Junior Olaitan",
+      "Gift Orban",
+      "Jesus Ramirez",
+      "Matteo Guendouzi",
+      "Victor Osimhen"
+    
+    ],
+    "difficulty": "zor"
   }
 
 ]

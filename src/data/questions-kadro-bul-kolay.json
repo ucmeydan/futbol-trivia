@@ -3087,6 +3087,41 @@
       { "number": 9, "answer": "HAALAND" }
     ],
     "difficulty": "kolay"
+  },
+  {
+    "id": 54,
+    "game": "kadro-bul",
+    "activeDate": "2026-12-24",
+    "season": "2013/14",
+    "homeTeam": "Beşiktaş",
+    "awayTeam": "Eskişehirspor",
+    "homeScore": 1,
+    "awayScore": 0,
+    "matchDate": "09.03.2014",
+    "league": "Süper Lig",
+    "targetTeam": "Beşiktaş",
+    "teamColor": "#000000",
+    "teamColorSecondary": "#FFFFFF",
+    "formation": [
+      1,
+      4,
+      2,
+      3,
+      1
+    ],
+    "players": [
+      { "number": 29, "answer": "TOLGA" },
+      { "number": 31, "answer": "MOTTA" },
+      { "number": 22, "answer": "ERSAN" },
+      { "number": 19, "answer": "FRANCO" },
+      { "number": 27, "answer": "SERDAR" },
+      { "number": 33, "answer": "JONES" },
+      { "number": 8, "answer": "VELİ" },
+      { "number": 10, "answer": "OLCAY" },
+      { "number": 15, "answer": "OĞUZHAN" },
+      { "number": 17, "answer": "GÖKHAN" },
+      { "number": 77, "answer": "ÖMER" }
+    ],
+    "difficulty": "kolay"
   }
-
 ]
