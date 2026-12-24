@@ -4,10 +4,26 @@ import Link from 'next/link';
 import { useState, useEffect } from 'react';
 
 const APP_STORE_URL = 'https://apps.apple.com/tr/app/futbol-trivia/id6813849387?l=tr';
-const SEHIRLER_URL = 'https://sehirlerkapisiyor.com.tr';
-const POPUP_KEY = 'sehirler_popup_dismissed';
+const POPUP_KEY = 'oyunlar_popup_dismissed';
 
-function SehirlerPopup({ onClose }: { onClose: () => void }) {
+const OTHER_GAMES = [
+  {
+    href: 'https://sehirlerkapisiyor.com.tr',
+    title: 'Şehirler Kapışıyor',
+    icon: '/icons/sehirler-kapisiyor.png',
+    popupText: '81 ilin bilgi yarışması. Şehrini seç, şehrini zirveye taşı.',
+    cardText: '81 ilin bilgi yarışması. Şehrini seç, başka bir şehirden rakibinle 5 soruda kapış.',
+  },
+  {
+    href: 'https://taraftarlaryarisiyor.com',
+    title: 'Taraftarlar Yarışıyor',
+    icon: '/icons/taraftarlar-yarisiyor.png',
+    popupText: 'Taraftarların futbol bilgi yarışması. Takımını seç, takımını zirveye taşı.',
+    cardText: 'Taraftarların futbol bilgi yarışması. Takımını seç, başka bir takımdan rakibinle 5 soruda yarış.',
+  },
+];
+
+function OtherGamesPopup({ onClose }: { onClose: () => void }) {
   return (
     <div
       className="fixed inset-0 z-[200] flex items-end sm:items-center justify-center p-4 bg-black/70 backdrop-blur-sm animate-in fade-in duration-300"
@@ -16,7 +32,7 @@ function SehirlerPopup({ onClose }: { onClose: () => void }) {
       <div
         role="dialog"
         aria-modal="true"
-        aria-labelledby="sehirler-popup-title"
+        aria-labelledby="other-games-popup-title"
         className="relative w-full max-w-sm bg-slate-900 border border-slate-700 rounded-3xl p-6 shadow-2xl animate-in slide-in-from-bottom-6 duration-400"
         onClick={(e) => e.stopPropagation()}
       >
@@ -27,30 +43,34 @@ function SehirlerPopup({ onClose }: { onClose: () => void }) {
           aria-label="Kapat"
         >✕</button>
 
-        {/* İkon + Başlık */}
-        <div className="flex items-center gap-4 mb-4 pr-8">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/icons/sehirler-kapisiyor.png" alt="" width={56} height={56} className="w-14 h-14 rounded-2xl shadow-lg shrink-0" />
-          <div>
-            <p className="text-xs font-semibold text-amber-400 mb-0.5">Yeni oyunumuz</p>
-            <h2 id="sehirler-popup-title" className="text-lg font-bold text-white leading-tight">Şehirler Kapışıyor</h2>
-          </div>
+        <h2 id="other-games-popup-title" className="text-xl font-bold text-white leading-tight pr-8 mb-1">Yeni oyunlarımız</h2>
+        <p className="text-slate-400 text-sm mb-5">Ücretsiz, üyelik yok.</p>
+
+        <div className="space-y-3">
+          {OTHER_GAMES.map((game) => (
+            <a
+              key={game.href}
+              href={game.href}
+              target="_blank"
+              rel="noopener"
+              onClick={onClose}
+              className="block bg-slate-800/60 border border-slate-700 hover:border-amber-400/60 active:scale-[0.98] rounded-2xl p-4 transition-all duration-150"
+            >
+              <span className="flex items-center gap-3">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={game.icon} alt="" width={48} height={48} className="w-12 h-12 rounded-xl shrink-0" />
+                <span className="min-w-0">
+                  <span className="block text-base font-bold text-white leading-tight">{game.title}</span>
+                  <span className="block text-slate-300 text-sm leading-snug mt-1">{game.popupText}</span>
+                </span>
+              </span>
+              <span className="flex items-center justify-center gap-2 mt-3 bg-amber-400 rounded-xl px-4 py-2.5 text-slate-950 text-sm font-bold">
+                Hemen oyna
+                <span aria-hidden="true">→</span>
+              </span>
+            </a>
+          ))}
         </div>
-
-        <p className="text-slate-300 text-sm leading-relaxed mb-5">
-          81 ilin bilgi yarışması! Şehrini seç, başka bir şehirden rakibinle 5 soruda kapış, şehrini zirveye taşı. Ücretsiz, üyelik yok.
-        </p>
-
-        <a
-          href={SEHIRLER_URL}
-          target="_blank"
-          rel="noopener"
-          className="flex items-center justify-center gap-2 w-full bg-amber-400 hover:bg-amber-300 active:scale-95 transition-all duration-150 rounded-2xl px-5 py-3.5 shadow-lg text-slate-950 text-base font-bold"
-          onClick={onClose}
-        >
-          Şehrin için oyna
-          <span aria-hidden="true">→</span>
-        </a>
       </div>
     </div>
   );
@@ -170,7 +190,7 @@ export default function HomeClient() {
 
   return (
     <main className="min-h-screen bg-slate-950 text-white font-sans flex flex-col items-center relative overflow-hidden">
-      {showPopup && <SehirlerPopup onClose={handleClose} />}
+      {showPopup && <OtherGamesPopup onClose={handleClose} />}
 
       {/* Arka plan ışık efekti */}
       <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full h-96 bg-red-600/8 blur-[140px] pointer-events-none" aria-hidden="true" />
@@ -265,23 +285,26 @@ export default function HomeClient() {
         })}
       </section>
 
-      {/* Diğer oyunumuz */}
-      <section aria-label="Diğer oyunumuz" className="w-full max-w-5xl relative z-10 px-4 mt-6">
-        <a
-          href={SEHIRLER_URL}
-          target="_blank"
-          rel="noopener"
-          className="group flex items-center gap-4 md:gap-6 bg-slate-900/50 border border-slate-800/80 hover:border-amber-400/50 p-5 md:p-6 rounded-3xl transition-all duration-500"
-        >
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/icons/sehirler-kapisiyor.png" alt="" width={64} height={64} loading="lazy" className="w-14 h-14 md:w-16 md:h-16 rounded-2xl shrink-0" />
-          <div className="min-w-0">
-            <p className="text-xs font-semibold text-amber-400 mb-0.5">Yeni oyunumuz</p>
-            <h2 className="text-lg md:text-2xl font-bold text-white group-hover:text-amber-400 transition-colors duration-300">Şehirler Kapışıyor</h2>
-            <p className="text-slate-400 text-sm leading-relaxed mt-1">81 ilin bilgi yarışması. Şehrini seç, başka bir şehirden rakibinle 5 soruda kapış.</p>
-          </div>
-          <span className="ml-auto text-amber-400 text-xl transition-transform duration-300 group-hover:translate-x-1" aria-hidden="true">→</span>
-        </a>
+      {/* Diğer oyunlarımız */}
+      <section aria-label="Diğer oyunlarımız" className="grid grid-cols-1 md:grid-cols-2 gap-6 w-full max-w-5xl relative z-10 px-4 mt-6">
+        {OTHER_GAMES.map((game) => (
+          <a
+            key={game.href}
+            href={game.href}
+            target="_blank"
+            rel="noopener"
+            className="group flex items-center gap-4 bg-slate-900/50 border border-slate-800/80 hover:border-amber-400/50 p-5 md:p-6 rounded-3xl transition-all duration-500"
+          >
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={game.icon} alt="" width={64} height={64} loading="lazy" className="w-14 h-14 md:w-16 md:h-16 rounded-2xl shrink-0" />
+            <div className="min-w-0">
+              <p className="text-xs font-semibold text-amber-400 mb-0.5">Yeni oyunumuz</p>
+              <h2 className="text-lg md:text-xl font-bold text-white group-hover:text-amber-400 transition-colors duration-300">{game.title}</h2>
+              <p className="text-slate-400 text-sm leading-relaxed mt-1">{game.cardText}</p>
+            </div>
+            <span className="ml-auto text-amber-400 text-xl transition-transform duration-300 group-hover:translate-x-1" aria-hidden="true">→</span>
+          </a>
+        ))}
       </section>
 
       {/* SEO içerik bloğu */}
