@@ -3,15 +3,19 @@
 import Link from 'next/link';
 import { useState, useEffect } from 'react';
 
-const APP_STORE_URL = 'https://apps.apple.com/tr/app/futbol-trivia/id6813849387?l=tr';
+const SEHIRLER_URL = 'https://sehirlerkapisiyor.com.tr';
+const POPUP_KEY = 'sehirler_popup_dismissed';
 
-function AppStorePopup({ onClose }: { onClose: () => void }) {
+function SehirlerPopup({ onClose }: { onClose: () => void }) {
   return (
     <div
       className="fixed inset-0 z-[200] flex items-end sm:items-center justify-center p-4 bg-black/70 backdrop-blur-sm animate-in fade-in duration-300"
       onClick={onClose}
     >
       <div
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="sehirler-popup-title"
         className="relative w-full max-w-sm bg-slate-900 border border-slate-700 rounded-3xl p-6 shadow-2xl animate-in slide-in-from-bottom-6 duration-400"
         onClick={(e) => e.stopPropagation()}
       >
@@ -23,41 +27,28 @@ function AppStorePopup({ onClose }: { onClose: () => void }) {
         >✕</button>
 
         {/* İkon + Başlık */}
-        <div className="flex items-center gap-4 mb-4">
-          <div className="w-14 h-14 flex items-center justify-center bg-slate-950 border-2 border-slate-800 rounded-2xl shadow-lg shrink-0">
-            <svg className="w-8 h-8 text-red-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
-              <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6M18 9h1.5a2.5 2.5 0 0 0 0-5H18M4 22h16M10 14.66V17M14 14.66V17M18 4H6v7a6 6 0 0 0 12 0V4Z" />
-            </svg>
-          </div>
+        <div className="flex items-center gap-4 mb-4 pr-8">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/icons/sehirler-kapisiyor.png" alt="" width={56} height={56} className="w-14 h-14 rounded-2xl shadow-lg shrink-0" />
           <div>
-            <p className="text-xs font-semibold text-red-500 uppercase tracking-widest mb-0.5">Yeni</p>
-            <h2 className="text-lg font-bold text-white leading-tight">Futbol Trivia artık<br />App Store'da!</h2>
+            <p className="text-xs font-semibold text-amber-400 mb-0.5">Yeni oyunumuz</p>
+            <h2 id="sehirler-popup-title" className="text-lg font-bold text-white leading-tight">Şehirler Kapışıyor</h2>
           </div>
         </div>
 
-        <p className="text-slate-400 text-sm leading-relaxed mb-5">
-          Tüm oyunları cebinde taşı. İndir, oyna — hepsi ücretsiz.
+        <p className="text-slate-300 text-sm leading-relaxed mb-5">
+          81 ilin bilgi yarışması! Şehrini seç, başka bir şehirden rakibinle 5 soruda kapış, şehrini zirveye taşı. Ücretsiz, üyelik yok.
         </p>
 
-        {/* App Store badge */}
         <a
-          href={APP_STORE_URL}
+          href={SEHIRLER_URL}
           target="_blank"
-          rel="noopener noreferrer"
-          className="flex items-center gap-3 w-full bg-white hover:bg-slate-100 active:scale-95 transition-all duration-150 rounded-2xl px-5 py-3.5 shadow-lg"
+          rel="noopener"
+          className="flex items-center justify-center gap-2 w-full bg-amber-400 hover:bg-amber-300 active:scale-95 transition-all duration-150 rounded-2xl px-5 py-3.5 shadow-lg text-slate-950 text-base font-bold"
           onClick={onClose}
         >
-          {/* Apple logo */}
-          <svg className="w-7 h-7 shrink-0 text-black" viewBox="0 0 814 1000" fill="currentColor">
-            <path d="M788.1 340.9c-5.8 4.5-108.2 62.2-108.2 190.5 0 148.4 130.3 200.9 134.2 202.2-.6 3.2-20.7 71.9-68.7 141.9-42.8 61.6-87.5 123.1-155.5 123.1s-85.5-39.5-164-39.5c-76 0-103.7 40.8-165.9 40.8s-105-57.8-155.5-127.4C46 790.7 0 663 0 541.8c0-207.5 135.4-317.3 269-317.3 70.1 0 128.4 46.4 172.5 46.4 42.8 0 109.5-49 192.3-49 30.5 0 111.4 2.6 166.3 56.5zm-174.4-209.5c31.8-37.5 54.1-89.9 54.1-142.3 0-7.1-.6-14.3-1.9-20.1-51.6 1.9-112.3 34.4-149.3 77.3-28.2 32.7-51.9 85.6-51.9 138.6 0 8.3 1.3 16.6 1.9 19.2 3.2.6 8.4 1.3 13.6 1.3 46.4 0 102.5-31.2 133.5-73.9z"/>
-          </svg>
-          <div>
-            <p className="text-black text-[10px] font-medium leading-none mb-0.5">App Store'dan İndir</p>
-            <p className="text-black text-base font-bold leading-none">App Store</p>
-          </div>
-          <svg className="w-4 h-4 text-black/50 ml-auto shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-            <path d="M9 18l6-6-6-6" strokeLinecap="round" strokeLinejoin="round"/>
-          </svg>
+          Şehrin için oyna
+          <span aria-hidden="true">→</span>
         </a>
       </div>
     </div>
@@ -161,7 +152,7 @@ export default function HomeClient() {
     try {
       const d = new Date();
       const today = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
-      if (localStorage.getItem('appstore_popup_dismissed') !== today) {
+      if (localStorage.getItem(POPUP_KEY) !== today) {
         setShowPopup(true);
       }
     } catch {}
@@ -172,13 +163,13 @@ export default function HomeClient() {
     try {
       const d = new Date();
       const today = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
-      localStorage.setItem('appstore_popup_dismissed', today);
+      localStorage.setItem(POPUP_KEY, today);
     } catch {}
   };
 
   return (
     <main className="min-h-screen bg-slate-950 text-white font-sans flex flex-col items-center relative overflow-hidden">
-      {showPopup && <AppStorePopup onClose={handleClose} />}
+      {showPopup && <SehirlerPopup onClose={handleClose} />}
 
       {/* Arka plan ışık efekti */}
       <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full h-96 bg-red-600/8 blur-[140px] pointer-events-none" aria-hidden="true" />
@@ -271,6 +262,25 @@ export default function HomeClient() {
             </Link>
           );
         })}
+      </section>
+
+      {/* Diğer oyunumuz */}
+      <section aria-label="Diğer oyunumuz" className="w-full max-w-5xl relative z-10 px-4 mt-6">
+        <a
+          href={SEHIRLER_URL}
+          target="_blank"
+          rel="noopener"
+          className="group flex items-center gap-4 md:gap-6 bg-slate-900/50 border border-slate-800/80 hover:border-amber-400/50 p-5 md:p-6 rounded-3xl transition-all duration-500"
+        >
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/icons/sehirler-kapisiyor.png" alt="" width={64} height={64} loading="lazy" className="w-14 h-14 md:w-16 md:h-16 rounded-2xl shrink-0" />
+          <div className="min-w-0">
+            <p className="text-xs font-semibold text-amber-400 mb-0.5">Yeni oyunumuz</p>
+            <h2 className="text-lg md:text-2xl font-bold text-white group-hover:text-amber-400 transition-colors duration-300">Şehirler Kapışıyor</h2>
+            <p className="text-slate-400 text-sm leading-relaxed mt-1">81 ilin bilgi yarışması. Şehrini seç, başka bir şehirden rakibinle 5 soruda kapış.</p>
+          </div>
+          <span className="ml-auto text-amber-400 text-xl transition-transform duration-300 group-hover:translate-x-1" aria-hidden="true">→</span>
+        </a>
       </section>
 
       {/* SEO içerik bloğu */}
