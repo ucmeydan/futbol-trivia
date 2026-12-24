@@ -3123,5 +3123,40 @@
       { "number": 77, "answer": "ÖMER" }
     ],
     "difficulty": "kolay"
+  },
+  {
+    "id": 55,
+    "game": "kadro-bul",
+    "activeDate": "2026-12-25",
+    "season": "2020/21",
+    "homeTeam": "Paris Saint-Germain",
+    "awayTeam": "Başakşehir",
+    "homeScore": 5,
+    "awayScore": 1,
+    "matchDate": "09.12.2020",
+    "league": "Şampiyonlar Ligi",
+    "targetTeam": "Paris Saint-Germain",
+    "teamColor": "#001C3F",
+    "teamColorSecondary": "#FFFFFF",
+    "formation": [
+      1,
+      3,
+      5,
+      2
+    ],
+    "players": [
+      { "number": 1, "answer": "NAVAS" },
+      { "number": 3, "answer": "KIMPEMBE" },
+      { "number": 15, "answer": "DANİLO PEREIRA" },
+      { "number": 5, "answer": "MARQUINHOS" },
+      { "number": 25, "answer": "BAKKER" },
+      { "number": 8, "answer": "PAREDES" },
+      { "number": 12, "answer": "RAFINHA" },
+      { "number": 6, "answer": "VERRATTI" },
+      { "number": 24, "answer": "FLORENZI" },
+      { "number": 7, "answer": "MBAPPÉ" },
+      { "number": 10, "answer": "NEYMAR" }
+    ],
+    "difficulty": "kolay"
   }
 ]

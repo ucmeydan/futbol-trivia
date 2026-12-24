@@ -5129,6 +5129,35 @@
     
     ],
     "difficulty": "zor"
+  },
+
+  {
+    "id": 253,
+    "game": "listeyi-tamamla",
+    "title": "Türkiye Kupası'nın 5.turunda turnuvadan elenen takımlar?",
+    "type": "team-tr",
+    "activeDate": "2026-12-25",
+    "targets": [
+      "Eskişehirspor",
+      "Sebat Gençlikspor",
+      "Göztepe",
+      "Keçiörengücü",
+      "Muş SK",
+      "Adana 01 FK",
+      "Erzincanspor",
+      "Ümraniyespor",
+      "Malatya Yeşilyurt",
+      "Bursaspor",
+      "Bandırmaspor",
+      "Sivasspor",
+      "Antalyaspor",
+      "Fatih Karagümrük",
+      "1461 Trabzon",
+      "Balıkesirspor"
+      
+    
+    ],
+    "difficulty": "zor"
   }
 
 ]

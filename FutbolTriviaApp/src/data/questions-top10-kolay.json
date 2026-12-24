@@ -4698,6 +4698,27 @@
       "Selçuk Şahin"
     ],
     "difficulty": "kolay"
+  },
+
+  {
+    "id": 236,
+    "game": "top10",
+    "title": "Galatasaray'ın resmi maçlarda mağlup ettiği son 10 takım?",
+    "type": "team-all",
+    "activeDate": "2026-10-25",
+    "targets": [
+    "Muş SK",
+    "Eyüpspor",
+    "Rizespor",
+    "Aston Villa",
+    "Samsunspor",
+    "Amed SK",
+    "Stuttgart",
+    "Konyaspor",
+    "Fenerbahçe",
+    "Lille"
+    ],
+    "difficulty": "kolay"
   }
 
   

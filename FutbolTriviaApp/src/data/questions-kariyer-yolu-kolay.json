@@ -9105,5 +9105,44 @@
       }
     ],
     "difficulty": "kolay"
+  },
+  {
+    "id": 230,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-12-25",
+    "correctPlayer": "Ernest Poku",
+    "career": [
+      {
+        "season": "2020–2021",
+        "team": "AZ Alkmaar U18",
+        "apps": "29",
+        "goals": "21"
+      },
+      {
+        "season": "2021–2023",
+        "team": "AZ Alkmaar U21",
+        "apps": "73",
+        "goals": "24"
+      },
+      {
+        "season": "2023–2025",
+        "team": "AZ Alkmaar",
+        "apps": "79",
+        "goals": "6"
+      },
+      {
+        "season": "2025–",
+        "team": "Bayer Leverkusen",
+        "apps": "45",
+        "goals": "5"
+      },
+      {
+        "season": "2026–",
+        "team": "Beşiktaş (Kiralık)",
+        "apps": "13",
+        "goals": "2"
+      }
+    ],
+    "difficulty": "kolay"
   }
 ]

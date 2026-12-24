@@ -10139,6 +10139,34 @@
       }
     ],
     "difficulty": "zor"
+  },
+
+  {
+    "id": 244,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-12-25",
+    "correctPlayer": "Drissa Camara",
+    "career": [
+      {
+        "season": "2018-2021",
+        "team": "Parma U20",
+        "apps": "26",
+        "goals": "13"
+      },
+      {
+        "season": "2021-2025",
+        "team": "Parma",
+        "apps": "71",
+        "goals": "7"
+      },
+      {
+        "season": "2025-",
+        "team": "Gaziantep FK",
+        "apps": "44",
+        "goals": "3"
+      }
+    ],
+    "difficulty": "zor"
   }
 
   

@@ -5184,6 +5184,28 @@
 
     ],
     "difficulty": "zor"
+  },
+
+  {
+    "id": 257,
+    "game": "top10",
+    "title": "Başakşehir tarihinde en çok maça çıkan 10 futbolcu (İBB dönemi dahil)",
+    "type": "player",
+    "activeDate": "2026-12-25",
+    "targets": [
+     "Mahmut Tekdemir",
+     "Edin Visca",
+     "Volkan Babacan",
+     "Alexandru Epureanu",
+     "Efe İnanç",
+     "Deniz Türüç",
+     "Berkay Özcan",
+     "Ekrem Ekşioğlu",
+     "Leo Duarte",
+     "Junior Caicara"
+
+    ],
+    "difficulty": "zor"
   }
 
   
