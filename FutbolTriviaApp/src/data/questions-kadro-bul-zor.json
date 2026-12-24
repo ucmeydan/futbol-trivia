@@ -3120,5 +3120,41 @@
       { "number": 80, "answer": "JORQUERA" }
     ],
     "difficulty": "zor"
+  },
+  {
+    "id": 55,
+    "game": "kadro-bul",
+    "activeDate": "2026-12-25",
+    "season": "2020/21",
+    "homeTeam": "Paris Saint-Germain",
+    "awayTeam": "Başakşehir",
+    "homeScore": 5,
+    "awayScore": 1,
+    "matchDate": "09.12.2020",
+    "league": "Şampiyonlar Ligi",
+    "targetTeam": "Başakşehir",
+    "teamColor": "#FF5500",
+    "teamColorSecondary": "#FFFFFF",
+    "formation": [
+      1,
+      4,
+      1,
+      4,
+      1
+    ],
+    "players": [
+      { "number": 34, "answer": "MERT" },
+      { "number": 3, "answer": "HASAN ALİ" },
+      { "number": 26, "answer": "PONCK" },
+      { "number": 5, "answer": "MEHMET" },
+      { "number": 4, "answer": "RAFAEL" },
+      { "number": 21, "answer": "MAHMUT" },
+      { "number": 23, "answer": "DENİZ" },
+      { "number": 10, "answer": "BERKAY" },
+      { "number": 17, "answer": "İRFAN CAN" },
+      { "number": 22, "answer": "GULBRANDSEN" },
+      { "number": 27, "answer": "CRIVELLI" }
+    ],
+    "difficulty": "zor"
   }
 ]

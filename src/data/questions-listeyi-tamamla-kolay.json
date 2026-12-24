@@ -4354,6 +4354,33 @@
       "Gaziantep FK"
     ],
     "difficulty": "kolay"
+  },
+
+  {
+    "id": 234,
+    "game": "listeyi-tamamla",
+    "type": "team-tr",
+    "title": "Türkiye Kupası'nda 5.tura yükselen takımlar?",
+    "activeDate": "2026-12-25",
+    "targets": [
+      "Beşiktaş",
+      "Fenerbahçe",
+      "Galatasaray",
+      "Trabzonspor",
+      "Amed SK",
+      "Kasımpaşa",
+      "Kocaelispor",
+      "Alanyaspor",
+      "Çorum FK",
+      "Gaziantep FK",
+      "Erzurumspor",
+      "Başakşehir",
+      "Rizespor",
+      "Samsunspor",
+      "Gençlerbirliği",
+      "Konyaspor"
+    ],
+    "difficulty": "kolay"
   }
 
  
