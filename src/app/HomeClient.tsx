@@ -3,6 +3,7 @@
 import Link from 'next/link';
 import { useState, useEffect } from 'react';
 
+const APP_STORE_URL = 'https://apps.apple.com/tr/app/futbol-trivia/id6813849387?l=tr';
 const SEHIRLER_URL = 'https://sehirlerkapisiyor.com.tr';
 const POPUP_KEY = 'sehirler_popup_dismissed';
 
@@ -357,6 +358,19 @@ export default function HomeClient() {
             <span className="hidden md:block text-slate-800" aria-hidden="true">•</span>
             <Link href="/kullanim-sartlari" prefetch={false} className="hover:text-white transition-colors px-2">Kullanım Koşulları</Link>
           </nav>
+          <div className="flex justify-center mb-8">
+            <a
+              href={APP_STORE_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2.5 px-5 py-3 rounded-full border border-slate-800 hover:border-slate-600 text-sm font-medium text-slate-300 hover:text-white transition-colors"
+            >
+              <svg className="w-4 h-4 shrink-0" viewBox="0 0 814 1000" fill="currentColor" aria-hidden="true">
+                <path d="M788.1 340.9c-5.8 4.5-108.2 62.2-108.2 190.5 0 148.4 130.3 200.9 134.2 202.2-.6 3.2-20.7 71.9-68.7 141.9-42.8 61.6-87.5 123.1-155.5 123.1s-85.5-39.5-164-39.5c-76 0-103.7 40.8-165.9 40.8s-105-57.8-155.5-127.4C46 790.7 0 663 0 541.8c0-207.5 135.4-317.3 269-317.3 70.1 0 128.4 46.4 172.5 46.4 42.8 0 109.5-49 192.3-49 30.5 0 111.4 2.6 166.3 56.5zm-174.4-209.5c31.8-37.5 54.1-89.9 54.1-142.3 0-7.1-.6-14.3-1.9-20.1-51.6 1.9-112.3 34.4-149.3 77.3-28.2 32.7-51.9 85.6-51.9 138.6 0 8.3 1.3 16.6 1.9 19.2 3.2.6 8.4 1.3 13.6 1.3 46.4 0 102.5-31.2 133.5-73.9z" />
+              </svg>
+              Futbol Trivia&apos;yı App Store&apos;dan indir
+            </a>
+          </div>
           <p className="text-center text-slate-700 text-[10px] tracking-wide font-mono">
             © 2026 Futbol Trivia · Tüm hakları saklıdır.
           </p>
