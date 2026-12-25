@@ -10167,9 +10167,44 @@
       }
     ],
     "difficulty": "zor"
+  },
+  {
+    "id": 245,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-12-26",
+    "correctPlayer": "Brandon Baiye",
+    "career": [
+      {
+        "season": "2016–2019",
+        "team": "Club Brugge U21",
+        "apps": "8",
+        "goals": "0"
+      },
+      {
+        "season": "2019–2023",
+        "team": "Clermont",
+        "apps": "8",
+        "goals": "0"
+      },
+      {
+        "season": "2020–2022",
+        "team": "Austria Lustenau (Kiralık)",
+        "apps": "54",
+        "goals": "6"
+      },
+      {
+        "season": "2023–2025",
+        "team": "Eupen",
+        "apps": "67",
+        "goals": "2"
+      },
+      {
+        "season": "2025–",
+        "team": "Erzurumspor FK",
+        "apps": "55",
+        "goals": "5"
+      }
+    ],
+    "difficulty": "zor"
   }
-
-  
-  
-
 ]

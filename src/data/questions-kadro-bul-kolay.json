@@ -3158,5 +3158,41 @@
       { "number": 10, "answer": "NEYMAR" }
     ],
     "difficulty": "kolay"
+  },
+  {
+    "id": 56,
+    "game": "kadro-bul",
+    "activeDate": "2026-12-26",
+    "season": "2025/26",
+    "homeTeam": "Galatasaray",
+    "awayTeam": "Fenerbahçe",
+    "homeScore": 0,
+    "awayScore": 2,
+    "matchDate": "10.01.2026",
+    "league": "Süper Kupa",
+    "targetTeam": "Fenerbahçe",
+    "teamColor": "#FFDD00",
+    "teamColorSecondary": "#1A2F6B",
+    "formation": [
+      1,
+      4,
+      2,
+      3,
+      1
+    ],
+    "players": [
+      { "number": 31, "answer": "EDERSON" },
+      { "number": 22, "answer": "LEVENT" },
+      { "number": 24, "answer": "OOSTERWOLDE" },
+      { "number": 37, "answer": "ŠKRINIAR" },
+      { "number": 18, "answer": "MERT" },
+      { "number": 5, "answer": "İSMAİL" },
+      { "number": 6, "answer": "GUENDOUZI" },
+      { "number": 9, "answer": "KEREM" },
+      { "number": 21, "answer": "ASENSIO" },
+      { "number": 20, "answer": "MUSABA" },
+      { "number": 10, "answer": "DURÁN" }
+    ],
+    "difficulty": "kolay"
   }
 ]

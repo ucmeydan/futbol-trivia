@@ -4719,6 +4719,27 @@
     "Lille"
     ],
     "difficulty": "kolay"
+  },
+
+  {
+    "id": 237,
+    "game": "top10",
+    "title": "Süper Lig'de 2006-07 sezonunu ilk 10 sırada tamamlayan takımlar?",
+    "type": "team-tr",
+    "activeDate": "2026-12-26",
+    "targets": [
+    "Fenerbahçe",
+    "Beşiktaş",
+    "Galatasaray",
+    "Trabzonspor",
+    "Kayserispor",
+    "Gençlerbirliği",
+    "Sivasspor",
+    "Ankaraspor",
+    "Konyaspor",
+    "Bursaspor"
+    ],
+    "difficulty": "kolay"
   }
 
   

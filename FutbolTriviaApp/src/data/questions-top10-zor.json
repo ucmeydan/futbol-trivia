@@ -5206,6 +5206,29 @@
 
     ],
     "difficulty": "zor"
+  },
+
+  {
+    "id": 258,
+    "game": "top10",
+    "title": "Süper Lig tarihinde en fazla maça çıkan 10 Yunan futbolcu?",
+    "type": "player",
+    "activeDate": "2026-12-26",
+    "targets": [
+     "Stelios Kitsiou",
+     "Anastasios Bakasetas",
+     "Dimitrios Kolovetsios",
+     "Georgios Tzavellas",
+     "Manolis Siopis",
+     "Andreas Gianniotis",
+     "Dimitrios Goutas",
+     "Charis Charisis",
+     "Dimitrios Pelkas",
+     "Theofanis Gekas"
+
+
+    ],
+    "difficulty": "zor"
   }
 
   
