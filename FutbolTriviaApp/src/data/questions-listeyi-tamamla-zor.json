@@ -5158,6 +5158,25 @@
     
     ],
     "difficulty": "zor"
+  },
+
+   {
+    "id": 254,
+    "game": "listeyi-tamamla",
+    "title": "Süper Lig'de ilk yarısındaki 16 maçta da 90 dakika süre alan kaleciler?",
+    "type": "player",
+    "activeDate": "2026-12-26",
+    "targets": [
+      "Alexander Nübel",
+      "Andre Onana",
+      "Paulo Victor",
+      "Serhat Öztaşdelen",
+      "Alban Lafont",
+      "İrfan Can Eğribayat"
+      
+    
+    ],
+    "difficulty": "zor"
   }
 
 ]

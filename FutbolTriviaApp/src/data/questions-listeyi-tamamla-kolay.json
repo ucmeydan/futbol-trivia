@@ -4381,6 +4381,25 @@
       "Konyaspor"
     ],
     "difficulty": "kolay"
+  },
+
+  {
+    "id": 235,
+    "game": "listeyi-tamamla",
+    "title": "Süper Lig tarihinde herhangi bir sezonu 2.sırada tamamlayan takımlar?",
+    "type": "team-tr",
+    "activeDate": "2026-12-26",
+    "targets": [
+      "Beşiktaş",
+      "Fenerbahçe",
+      "Galatasaray",
+      "Trabzonspor",
+      "Başakşehir",
+      "Sivasspor",
+      "Eskişehirspor",
+      "Adanaspor"
+    ],
+    "difficulty": "kolay"
   }
 
  
