@@ -10206,5 +10206,62 @@
       }
     ],
     "difficulty": "zor"
+  },
+  {
+    "id": 246,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-12-27",
+    "correctPlayer": "Erdal Rakip",
+    "career": [
+      {
+        "season": "2012–2013",
+        "team": "Malmö U19",
+        "apps": "44",
+        "goals": "11"
+      },
+      {
+        "season": "2013–2018",
+        "team": "Malmö",
+        "apps": "119",
+        "goals": "12"
+      },
+      {
+        "season": "2018",
+        "team": "Crystal Palace (Kiralık)",
+        "apps": "0",
+        "goals": "0"
+      },
+      {
+        "season": "2018–2019",
+        "team": "Benfica B",
+        "apps": "0",
+        "goals": "0"
+      },
+      {
+        "season": "2019–2023",
+        "team": "Malmö",
+        "apps": "141",
+        "goals": "10"
+      },
+      {
+        "season": "2023–2025",
+        "team": "Antalyaspor",
+        "apps": "75",
+        "goals": "1"
+      },
+      {
+        "season": "2026",
+        "team": "Miedz Legnica",
+        "apps": "13",
+        "goals": "0"
+      },
+      {
+        "season": "2026–",
+        "team": "Örebro SK",
+        "apps": "11",
+        "goals": "1"
+      }
+    ],
+    "difficulty": "zor"
   }
 ]
