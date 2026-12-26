@@ -1,4 +1,5 @@
 import { MetadataRoute } from 'next';
+import { ARCHIVE } from '@/content/arsiv';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://futboltrivia.com.tr';
@@ -18,6 +19,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { route: '/kadro-bul',             priority: 0.9, changeFrequency: 'daily'   },
     { route: '/kadro-bul/kolay',       priority: 0.8, changeFrequency: 'weekly'  },
     { route: '/kadro-bul/zor',         priority: 0.8, changeFrequency: 'weekly'  },
+    { route: '/arsiv',                 priority: 0.7, changeFrequency: 'weekly'  },
+    ...ARCHIVE.map(({ slug }) => ({ route: `/arsiv/${slug}`, priority: 0.6, changeFrequency: 'monthly' as const })),
     { route: '/hakkimizda',         priority: 0.6, changeFrequency: 'monthly' },
     { route: '/iletisim',           priority: 0.6, changeFrequency: 'monthly' },
     { route: '/sss',                priority: 0.6, changeFrequency: 'monthly' },

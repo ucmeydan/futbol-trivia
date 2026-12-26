@@ -476,7 +476,10 @@ export default function KadroBulClient({ difficulty }: { difficulty: 'kolay' | '
     if (savedStats) setStats(JSON.parse(savedStats));
 
     if (available.length > 0) {
-      const idx = available.length - 1;
+      // Arşiv sayfalarından ?soru=ID ile gelinirse o soru açılır
+      const wanted = Number(new URLSearchParams(window.location.search).get('soru'));
+      const found = available.findIndex((m) => m.id === wanted);
+      const idx = found >= 0 ? found : available.length - 1;
       setCurrentIndex(idx);
       loadMatchInner(idx, available);
     }

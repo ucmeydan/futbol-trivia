@@ -372,6 +372,8 @@ export default function HomeClient() {
             aria-label="Alt navigasyon"
             className="flex flex-col md:flex-row items-center justify-center gap-y-4 md:gap-x-12 mb-10 text-sm font-medium text-slate-500"
           >
+            <Link href="/arsiv" prefetch={false} className="hover:text-white transition-colors px-2">Maç Arşivi</Link>
+            <span className="hidden md:block text-slate-800" aria-hidden="true">•</span>
             <Link href="/hakkimizda" prefetch={false} className="hover:text-white transition-colors px-2">Hakkımızda</Link>
             <span className="hidden md:block text-slate-800" aria-hidden="true">•</span>
             <Link href="/sss" prefetch={false} className="hover:text-white transition-colors px-2">SSS</Link>

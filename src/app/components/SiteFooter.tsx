@@ -9,6 +9,7 @@ export default function SiteFooter() {
           className="flex flex-wrap items-center justify-center gap-x-6 gap-y-3 mb-8 text-sm font-medium text-slate-500"
         >
           <Link href="/" className="hover:text-white transition-colors px-1">Ana Sayfa</Link>
+          <Link href="/arsiv" className="hover:text-white transition-colors px-1">Maç Arşivi</Link>
           <Link href="/hakkimizda" className="hover:text-white transition-colors px-1">Hakkımızda</Link>
           <Link href="/sss" className="hover:text-white transition-colors px-1">SSS</Link>
           <Link href="/iletisim" className="hover:text-white transition-colors px-1">İletişim</Link>
