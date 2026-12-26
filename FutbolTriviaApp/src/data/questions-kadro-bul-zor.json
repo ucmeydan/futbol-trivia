@@ -3191,5 +3191,40 @@
       { "number": 8, "answer": "METCALFE" }
     ],
     "difficulty": "zor"
+  },
+  {
+    "id": 57,
+    "game": "kadro-bul",
+    "activeDate": "2026-12-27",
+    "season": "2013/14",
+    "homeTeam": "Galatasaray",
+    "awayTeam": "Juventus",
+    "homeScore": 1,
+    "awayScore": 0,
+    "matchDate": "10.12.2013",
+    "league": "Şampiyonlar Ligi",
+    "targetTeam": "Juventus",
+    "teamColor": "#000000",
+    "teamColorSecondary": "#FFFFFF",
+    "formation": [
+      1,
+      3,
+      5,
+      2
+    ],
+    "players": [
+      { "number": 1, "answer": "BUFFON" },
+      { "number": 15, "answer": "BARZAGLI" },
+      { "number": 19, "answer": "BONUCCI" },
+      { "number": 3, "answer": "CHIELLINI" },
+      { "number": 22, "answer": "ASAMOAH" },
+      { "number": 23, "answer": "VIDAL" },
+      { "number": 6, "answer": "POGBA" },
+      { "number": 8, "answer": "MARCHISIO" },
+      { "number": 26, "answer": "LICHTSTEINER" },
+      { "number": 14, "answer": "LLORENTE" },
+      { "number": 10, "answer": "TEVEZ" }
+    ],
+    "difficulty": "zor"
   }
 ]

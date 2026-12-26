@@ -5229,7 +5229,32 @@
 
     ],
     "difficulty": "zor"
+  },
+
+
+  {
+    "id": 259,
+    "game": "top10",
+    "title": "Bu sezon Süper Lig'de en fazla süre alan 2005 ve sonrası doğumlu 10 futbolcu?",
+    "type": "player",
+    "activeDate": "2026-12-27",
+    "targets": [
+     "Ruan",
+     "Elson Mendes",
+     "Goncalo Sousa",
+     "Mahamadou Susoho",
+     "Baran Gezek",
+     "Andrei Borza",
+     "Ousmane Diabate",
+     "Aleksey Batrakov",
+     "Saba Kharebashvili",
+     "Siaka Bakayoko"
+
+
+    ],
+    "difficulty": "zor"
   }
+
 
   
 

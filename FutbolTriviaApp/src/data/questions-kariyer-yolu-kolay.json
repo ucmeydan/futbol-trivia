@@ -9189,5 +9189,38 @@
       }
     ],
     "difficulty": "kolay"
+  },
+  {
+    "id": 232,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-12-27",
+    "correctPlayer": "Dimitar Ivankov",
+    "career": [
+      {
+        "season": "1995–2005",
+        "team": "Levski Sofia",
+        "apps": "261",
+        "goals": "24"
+      },
+      {
+        "season": "2005–2008",
+        "team": "Kayserispor",
+        "apps": "115",
+        "goals": "7"
+      },
+      {
+        "season": "2008–2011",
+        "team": "Bursaspor",
+        "apps": "104",
+        "goals": "8"
+      },
+      {
+        "season": "2011",
+        "team": "Anorthosis Famagusta",
+        "apps": "2",
+        "goals": "0"
+      }
+    ],
+    "difficulty": "kolay"
   }
 ]

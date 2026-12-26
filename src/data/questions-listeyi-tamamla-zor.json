@@ -5177,6 +5177,24 @@
     
     ],
     "difficulty": "zor"
+  },
+
+  {
+    "id": 255,
+    "game": "listeyi-tamamla",
+    "title": "TFF 1.Lig'in ilk yarısında 10 ve üzeri sayıda gol atan 10 futbolcu?",
+    "type": "player",
+    "activeDate": "2026-12-27",
+    "targets": [
+      "Kelechi Iheanacho",
+      "Daniel Moreno",
+      "Taulant Seferi",
+      "Mame Diouf",
+      "Cheikne Sylla",
+      "Rey Manaj"
+    
+    ],
+    "difficulty": "zor"
   }
 
 ]

@@ -4400,6 +4400,30 @@
       "Adanaspor"
     ],
     "difficulty": "kolay"
+  },
+
+  {
+    "id": 236,
+    "game": "listeyi-tamamla",
+    "title": "Süper Lig'in ilk 16 haftasında 10 ve üzeri sayıda gol katkısı (Gol + Asist) yapan futbolcular?'",
+    "type": "team-tr",
+    "activeDate": "2026-12-27",
+    "targets": [
+      "Gift Orban",
+      "Dusan Vlahovic",
+      "Mason Greenwood",
+      "Mohamed Salah",
+      "Victor Osimhen",
+      "Adrian Benedyczak",
+      "Dia Saba",
+      "Juan",
+      "Gabriel Sara",
+      "Ernest Muçi",
+      "Eldor Shomurodov",
+      "Berkan Kutlu",
+      "Oğuz Aydın"
+    ],
+    "difficulty": "kolay"
   }
 
  

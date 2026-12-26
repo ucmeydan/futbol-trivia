@@ -4740,6 +4740,27 @@
     "Bursaspor"
     ],
     "difficulty": "kolay"
+  },
+
+  {
+    "id": 238,
+    "game": "top10",
+    "title": "Bu sezon Süper Lig'in ilk 16 haftasında en çok gol yiyen 10 takım?",
+    "type": "team-tr",
+    "activeDate": "2026-12-27",
+    "targets": [
+    "Eyüpspor",
+    "Samsunspor",
+    "Çorum FK",
+    "Gaziantep FK",
+    "Gençlerbirliği",
+    "Alanyaspor",
+    "Başakşehir",
+    "Erzurumspor",
+    "Göztepe",
+    "Rizespor"
+    ],
+    "difficulty": "kolay"
   }
 
   
