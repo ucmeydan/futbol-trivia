@@ -5,7 +5,7 @@ import SiteFooter from '../../components/SiteFooter';
 import ListeyiTamamlaClient from '../ListeyiTamamlaClient';
 
 export const metadata: Metadata = {
-  title: 'Listeyi Tamamla — Kolay | FutbolTrivia',
+  title: 'Listeyi Tamamla — Kolay',
   description: '90 saniyede listeyi tamamla. Kolay seviye — güncel Süper Lig bilgisiyle yarış, her doğru cevap +5 saniye.',
   robots: { index: true, follow: true },
   alternates: { canonical: 'https://futboltrivia.com.tr/listeyi-tamamla/kolay' },

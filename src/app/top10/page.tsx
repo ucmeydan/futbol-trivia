@@ -3,9 +3,13 @@ export const dynamic = 'force-static';
 import type { Metadata } from 'next';
 import SiteFooter from '../components/SiteFooter';
 import DifficultySelector from '../components/DifficultySelector';
+import GameGuide from '../components/GameGuide';
+import { pastQuestions, trDate } from '@/lib/pastQuestions';
+import kolayQuestions from '@/data/questions-top10-kolay.json';
+import zorQuestions from '@/data/questions-top10-zor.json';
 
 export const metadata: Metadata = {
-  title: 'Top 10 | FutbolTrivia',
+  title: 'Top 10',
   description:
     'Süper Lig ve Türk futboluna ait istatistik listelerini tamamla. Belirli bir kategorideki 10 ismi bul, 3 yanlış hakkın var. Her gün yeni soru.',
   robots: { index: true, follow: true },
@@ -43,6 +47,19 @@ const structuredData = {
   },
 };
 
+const examples = [
+  { level: 'Kolay', slug: 'kolay', list: kolayQuestions },
+  { level: 'Zor', slug: 'zor', list: zorQuestions },
+].flatMap(({ level, slug, list }) =>
+  pastQuestions(list, 3).map((q) => ({
+    key: `${slug}-${q.id}`,
+    level,
+    href: `/top10/${slug}`,
+    meta: trDate(q.activeDate),
+    text: q.title,
+  })),
+);
+
 export default function Top10Page() {
   return (
     <>
@@ -51,6 +68,21 @@ export default function Top10Page() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
       />
       <DifficultySelector gameSlug="top10" gameTitle="Top 10" />
+      <GameGuide
+        currentSlug="top10"
+        title="Top 10"
+        intro={[
+    "Top 10, bir istatistik ya da sıralama sorusunun cevabındaki 10 maddeyi bulmaya çalıştığın günlük oyundur. Soruya göre cevaplar futbolcu, takım, teknik direktör, ülke veya şehir olabilir."
+  ]}
+        steps={[
+    "Kolay veya Zor seviyeyi seç, ardından ipucu açık ya da kapalı oynayacağına karar ver.",
+    "Tahminini yazıp öneri listesinden seç; doğruysa sıradaki yerine yerleşir.",
+    "Üç yanlış tahminde oyun biter.",
+    "Süre sınırı yoktur."
+  ]}
+        levels={{ kolay: "Güncel sezonu ve yakın geçmişi takip edenlerin çözebileceği sorular.", zor: "Daha eski dönemlere ve daha ayrıntılı istatistiklere inen sorular." }}
+        examples={examples}
+      />
       <SiteFooter />
     </>
   );

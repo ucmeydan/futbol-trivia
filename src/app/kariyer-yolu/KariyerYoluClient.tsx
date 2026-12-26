@@ -9,6 +9,8 @@ const safeSetItem = (key: string, value: string): void => {
 
 import { useState, useEffect, useRef } from 'react';
 import Link from 'next/link';
+import CrossPromo from '../components/CrossPromo';
+import GameLoading from '../components/GameLoading';
 import Confetti from 'react-confetti';
 const toTitleCase = (str: string) => {
   if (!str) return "";
@@ -181,7 +183,7 @@ export default function KariyerYoluClient({ difficulty }: { difficulty: 'kolay' 
       scoreText = 'Maalesef bilemedim.';
     }
     const text = [
-      `⚽ FutbolTrivia — Kariyer Yolu #${currentQ.id}`,
+      `⚽ FutbolTrivia — Kariyer Yolu #${currentQ.id} · ${currentQ.activeDate.split('-').reverse().join('.')}`,
       ``,
       scoreText,
       ``,
@@ -198,19 +200,15 @@ export default function KariyerYoluClient({ difficulty }: { difficulty: 'kolay' 
   const maxDist = Math.max(...Object.values(stats.distribution), 1);
 
   if (!currentQ) {
+    if (!loaded) {
+      return <GameLoading title="Kariyer Yolu" description="Sezon sezon açılan kariyer tablosundan futbolcuyu bul." label="Soru yükleniyor…" />;
+    }
     return (
       <div className="max-w-md mx-auto h-screen flex flex-col items-center justify-center p-4 text-white bg-slate-950 text-center">
-        {!loaded ? (
-          <>
-            <div className="w-12 h-12 border-b-2 border-red-600 rounded-full mb-6 animate-spin" />
-            <p className="text-slate-500 text-sm">Soru yükleniyor…</p>
-          </>
-        ) : (
           <>
             <p className="text-slate-400 text-sm mb-2">Bu seviyede şu anda oynanacak bir soru bulunamadı.</p>
             <Link href="/" className="mt-4 text-red-500 font-bold text-sm hover:underline">← Diğer oyunlara dön</Link>
           </>
-        )}
       </div>
     );
   }
@@ -352,6 +350,7 @@ export default function KariyerYoluClient({ difficulty }: { difficulty: 'kolay' 
             <button onClick={shareScore} className="w-full bg-white text-black py-3 rounded-xl font-bold text-xs hover:bg-slate-200 transition-all active:scale-95">
               {copySuccess ? "Kopyalandı!" : "Skoru Paylaş"}
             </button>
+            <CrossPromo />
           </div>
         )}
       </div>

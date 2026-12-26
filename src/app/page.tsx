@@ -26,11 +26,6 @@ const structuredData = {
   description:
     "Türkiye'nin futbol bilgi yarışması platformu. Süper Lig odaklı günlük oyunlar.",
   inLanguage: 'tr',
-  potentialAction: {
-    '@type': 'SearchAction',
-    target: 'https://futboltrivia.com.tr/?q={search_term_string}',
-    'query-input': 'required name=search_term_string',
-  },
 };
 
 export default function HomePage() {

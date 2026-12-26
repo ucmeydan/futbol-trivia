@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: 'Hakkımızda | FutbolTrivia',
+  title: 'Hakkımızda',
   description:
     'FutbolTrivia, Türkiye\'nin futbol bilgi yarışması platformudur. Kariyer Yolu, Top 10, Listeyi Tamamla ve Kadro Bul oyunlarıyla her gün futbol kültürünü test et.',
   robots: { index: true, follow: true },
@@ -54,6 +54,12 @@ const GAMES = [
     title: 'Top 10',
     description: 'Belirli bir istatistik kategorisine ait 10 ismi tahmin etmeye çalış. Hafızanı zorla!',
     detail: 'Süreli olmayan bu modda 3 defa yanlış tahmin yaparsan oyun sona erer. Tüm 10 ismi bulabilir misin?',
+  },
+  {
+    slug: 'kadro-bul',
+    title: 'Kadro Bul',
+    description: "Gerçekten oynanmış bir maçın ilk 11'ini forma numaralarından ve dizilişten tamamla.",
+    detail: 'Her oyuncu için 6 tahmin hakkın var. Türk oyuncular isimleriyle, yabancılar soy isimleriyle sorulur.',
   },
   {
     slug: 'listeyi-tamamla',

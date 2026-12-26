@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: 'Gizlilik Politikası | FutbolTrivia',
+  title: 'Gizlilik Politikası',
   description:
     "FutbolTrivia'nın gizlilik politikası: veri toplama, çerez kullanımı, Google AdSense reklamları ve kullanıcı hakları hakkında kapsamlı bilgi.",
   robots: { index: true, follow: true },
@@ -68,7 +68,7 @@ export default function GizlilikPage() {
           <header className="mb-12">
             <p className="text-xs text-red-600 tracking-wide font-medium mb-3">Yasal</p>
             <h1 className="text-4xl font-light text-white tracking-tight mb-4">Gizlilik Politikası</h1>
-            <p className="text-slate-500 text-sm">Son güncelleme: 3 Haziran 2026 &nbsp;·&nbsp; Sürüm 1.2</p>
+            <p className="text-slate-500 text-sm">Son güncelleme: 26 Aralık 2026 &nbsp;·&nbsp; Sürüm 1.3</p>
           </header>
 
           <section className="mb-10">
@@ -87,28 +87,32 @@ export default function GizlilikPage() {
             <section aria-labelledby="veri-toplama">
               <SectionTitle id="veri-toplama">Toplanan veriler</SectionTitle>
               <p className="mb-3">
-                FutbolTrivia herhangi bir kişisel kimlik bilgisi toplamaz ve sunuculara göndermez.
-                Oyun istatistikleri (toplam oyun sayısı, günlük seri, tahmin dağılımı), günlük
-                katılım durumları ve kullanıcı tercihleri yalnızca cihazınızda yerel olarak saklanır.
-                Web tarayıcısında{' '}
+                Sitede hesap oluşturulmaz; adınızı, e-posta adresinizi veya benzeri kimlik bilgilerinizi istemeyiz.
+                Oyun istatistikleri, günlük katılım durumu ve tercihler (çerez seçimi, kapatılan bildirimler)
+                cihazınızda saklanır: web tarayıcısında{' '}
                 <code className="text-red-400 text-sm bg-slate-900 px-1.5 py-0.5 rounded">localStorage</code>,
-                mobil uygulamada ise{' '}
-                <code className="text-red-400 text-sm bg-slate-900 px-1.5 py-0.5 rounded">AsyncStorage</code>{' '}
-                kullanılmaktadır.
+                mobil uygulamada{' '}
+                <code className="text-red-400 text-sm bg-slate-900 px-1.5 py-0.5 rounded">AsyncStorage</code>.
+                Bu oyun verileri sunucularımıza gönderilmez; tarayıcı veya uygulama verilerini
+                temizlediğinizde sıfırlanır.
               </p>
               <p>
-                Bu veriler cihazınızdan dışarıya aktarılmaz, sunucularımıza gönderilmez ve
-                üçüncü taraflarla paylaşılmaz. Uygulama verilerini temizlediğinizde
-                istatistikleriniz sıfırlanır.
+                Sitenin kullanımını ve hızını ölçmek için Vercel Web Analytics ve Speed Insights
+                kullanılmaktadır. Bu araçlar ziyaret edilen sayfa, yönlendiren adres, ülke, cihaz ve
+                tarayıcı türü ile performans ölçümleri gibi bilgileri işler. Barındırma sağlayıcımız
+                ayrıca IP adresi gibi teknik bağlantı kayıtlarını işleyebilir.
               </p>
             </section>
 
             <section aria-labelledby="mobil-uygulama">
               <SectionTitle id="mobil-uygulama">Mobil uygulama</SectionTitle>
               <p className="mb-3">
-                FutbolTrivia iOS ve Android uygulamaları bu gizlilik politikasına tabidir.
-                Mobil uygulama herhangi bir kişisel veri toplamaz, hesap oluşturma gerektirmez
-                ve ağ bağlantısı yalnızca soru verilerini güncellemek amacıyla kullanılır.
+                FutbolTrivia mobil uygulaması hesap oluşturmayı gerektirmez. Uygulamada Google AdMob
+                reklamları gösterilebilir; AdMob, reklam sunmak ve ölçmek için cihaz ve reklam
+                tanımlayıcıları gibi verileri işleyebilir. iOS'ta kişiselleştirilmiş reklamlar için
+                izleme izni ayrıca sorulur ve reddedebilirsiniz. Günlük hatırlatma bildirimleri
+                cihazınızda zamanlanır. Ağ bağlantısı soru verilerini güncellemek ve reklamları
+                yüklemek için kullanılır.
               </p>
               <p>
                 Uygulama mağazaları (App Store ve Google Play) kendi gizlilik koşullarını
@@ -120,8 +124,8 @@ export default function GizlilikPage() {
             <section aria-labelledby="cerezler">
               <SectionTitle id="cerezler">Çerezler (cookies)</SectionTitle>
               <p className="mb-3">
-                Sitemiz birinci taraf çerez kullanmamaktadır. Ancak Google AdSense aracılığıyla
-                sunulan reklamlar üçüncü taraf çerezler kullanabilir. Bu çerezler aşağıdaki
+                Oyunlar için birinci taraf çerez kullanmıyoruz. Google AdSense aracılığıyla
+                reklam gösterilmesi halinde üçüncü taraf çerezler kullanılabilir. Bu çerezler aşağıdaki
                 amaçlarla kullanılabilir:
               </p>
               <ul className="space-y-2 pl-4 border-l border-slate-800">
@@ -147,8 +151,8 @@ export default function GizlilikPage() {
             <section aria-labelledby="reklamlar">
               <SectionTitle id="reklamlar">Google AdSense ve reklamlar</SectionTitle>
               <p className="mb-3">
-                FutbolTrivia, içeriğin ücretsiz sunulabilmesi için Google AdSense reklam platformunu
-                kullanmaktadır. Google LLC, Amerika Birleşik Devletleri merkezli bir şirket olup
+                Sitemizde Google AdSense kodu bulunmaktadır; reklam gösterimi Google'ın onayına
+                bağlıdır. Google LLC, Amerika Birleşik Devletleri merkezli bir şirket olup
                 IAB Avrupa'nın Şeffaflık ve Rıza Çerçevesi'ne (TCF) uymaktadır.
               </p>
               <p className="mb-3">
@@ -223,7 +227,7 @@ export default function GizlilikPage() {
 
           <footer className="mt-10 pb-10">
             <p className="text-[10px] text-slate-800 tracking-wide">
-              © 2026 FutbolTrivia · Son güncelleme: 3 Haziran 2026 · Sürüm 1.2
+              © 2026 FutbolTrivia · Son güncelleme: 26 Aralık 2026 · Sürüm 1.3
             </p>
           </footer>
 

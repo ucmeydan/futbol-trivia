@@ -15,6 +15,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { route: '/listeyi-tamamla',       priority: 0.9, changeFrequency: 'daily'   },
     { route: '/listeyi-tamamla/kolay', priority: 0.8, changeFrequency: 'weekly'  },
     { route: '/listeyi-tamamla/zor',   priority: 0.8, changeFrequency: 'weekly'  },
+    { route: '/kadro-bul',             priority: 0.9, changeFrequency: 'daily'   },
+    { route: '/kadro-bul/kolay',       priority: 0.8, changeFrequency: 'weekly'  },
+    { route: '/kadro-bul/zor',         priority: 0.8, changeFrequency: 'weekly'  },
     { route: '/hakkimizda',         priority: 0.6, changeFrequency: 'monthly' },
     { route: '/iletisim',           priority: 0.6, changeFrequency: 'monthly' },
     { route: '/sss',                priority: 0.6, changeFrequency: 'monthly' },
@@ -24,7 +27,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return pages.map(({ route, priority, changeFrequency }) => ({
     url: `${baseUrl}${route}`,
-    lastModified: today,
+    // Yalnızca günlük değişen sayfalar için tarih bildirilir
+    ...(changeFrequency === 'daily' || changeFrequency === 'weekly' ? { lastModified: today } : {}),
     changeFrequency,
     priority,
   }));

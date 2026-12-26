@@ -5,7 +5,7 @@ import SiteFooter from '../../components/SiteFooter';
 import Top10Client from '../Top10Client';
 
 export const metadata: Metadata = {
-  title: 'Top 10 — Kolay | FutbolTrivia',
+  title: 'Top 10 — Kolay',
   description: 'Süper Lig istatistik listelerini tamamla. Kolay seviye — güncel Süper Lig bilgisiyle oyna.',
   robots: { index: true, follow: true },
   alternates: { canonical: 'https://futboltrivia.com.tr/top10/kolay' },

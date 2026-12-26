@@ -5,7 +5,7 @@ import SiteFooter from '../../components/SiteFooter';
 import KariyerYoluClient from '../KariyerYoluClient';
 
 export const metadata: Metadata = {
-  title: 'Kariyer Yolu — Kolay | FutbolTrivia',
+  title: 'Kariyer Yolu — Kolay',
   description: 'Kariyer geçmişinden futbolcuyu bul. Kolay seviye — Türkiye\'de uzun süre oynamış tanıdık isimler.',
   robots: { index: true, follow: true },
   alternates: { canonical: 'https://futboltrivia.com.tr/kariyer-yolu/kolay' },

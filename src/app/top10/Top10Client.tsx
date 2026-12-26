@@ -9,6 +9,8 @@ const safeSetItem = (key: string, value: string): void => {
 
 import { useState, useEffect, useRef } from 'react';
 import Link from 'next/link';
+import CrossPromo from '../components/CrossPromo';
+import GameLoading from '../components/GameLoading';
 import Confetti from 'react-confetti';
 
 const formatName = (name: string) => {
@@ -240,19 +242,15 @@ export default function Top10Client({ difficulty }: { difficulty: 'kolay' | 'zor
   }, [query, foundIndices, currentQ]);
 
   if (!currentQ) {
+    if (!loaded) {
+      return <GameLoading title="Top 10" description="Sorulan kategorideki 10 ismi bul; 3 yanlış hakkın var." label="Soru yükleniyor…" />;
+    }
     return (
       <div className="max-w-md mx-auto h-screen flex flex-col items-center justify-center p-4 text-white bg-slate-950 text-center">
-        {!loaded ? (
-          <>
-            <div className="w-12 h-12 border-b-2 border-red-600 rounded-full mb-6 animate-spin" />
-            <p className="text-slate-500 text-sm">Soru yükleniyor…</p>
-          </>
-        ) : (
           <>
             <p className="text-slate-400 text-sm mb-2">Bu seviyede şu anda oynanacak bir soru bulunamadı.</p>
             <Link href="/" className="mt-4 text-red-500 font-bold text-sm hover:underline">← Diğer oyunlara dön</Link>
           </>
-        )}
       </div>
     );
   }
@@ -335,7 +333,7 @@ export default function Top10Client({ difficulty }: { difficulty: 'kolay' | 'zor
       foundIndices.includes(i) ? '🟩' : '⬛'
     ).join('');
     const text = [
-      `⚽ FutbolTrivia — Top 10 #${currentQ.id}`,
+      `⚽ FutbolTrivia — Top 10 #${currentQ.id} · ${currentQ.activeDate.split('-').reverse().join('.')}`,
       ``,
       currentQ.title,
       ``,
@@ -558,6 +556,7 @@ export default function Top10Client({ difficulty }: { difficulty: 'kolay' | 'zor
             >
               {copySuccess ? 'Kopyalandı!' : 'Skoru Paylaş'}
             </button>
+            <CrossPromo />
           </div>
         )}
       </div>

@@ -3,7 +3,7 @@ import Link from 'next/link';
 import SiteFooter from './components/SiteFooter';
 
 export const metadata: Metadata = {
-  title: 'Sayfa Bulunamadı (404) | FutbolTrivia',
+  title: 'Sayfa Bulunamadı (404)',
   description: 'Aradığın sayfa bulunamadı. Ana sayfadan oyunlara dönebilirsin.',
   robots: { index: false, follow: true },
 };

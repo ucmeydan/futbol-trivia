@@ -2,6 +2,7 @@
 
 import Link from 'next/link';
 import { useState, useEffect } from 'react';
+import { withUtm } from '@/lib/promo';
 
 const APP_STORE_URL = 'https://apps.apple.com/tr/app/futbol-trivia/id6813849387?l=tr';
 const POPUP_KEY = 'oyunlar_popup_dismissed';
@@ -50,7 +51,7 @@ function OtherGamesPopup({ onClose }: { onClose: () => void }) {
           {OTHER_GAMES.map((game) => (
             <a
               key={game.href}
-              href={game.href}
+              href={withUtm(game.href, 'popup')}
               target="_blank"
               rel="noopener"
               onClick={onClose}
@@ -290,7 +291,7 @@ export default function HomeClient() {
         {OTHER_GAMES.map((game) => (
           <a
             key={game.href}
-            href={game.href}
+            href={withUtm(game.href, 'home')}
             target="_blank"
             rel="noopener"
             className="group flex items-center gap-4 bg-slate-900/50 border border-slate-800/80 hover:border-amber-400/50 p-5 md:p-6 rounded-3xl transition-all duration-500"

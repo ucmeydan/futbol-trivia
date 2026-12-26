@@ -44,14 +44,10 @@ export const metadata: Metadata = {
       "max-image-preview": "large",
     },
   },
-  alternates: {
-    canonical: "https://futboltrivia.com.tr",
-  },
   openGraph: {
     title: "FutbolTrivia | Günlük Süper Lig Bilgi Yarışması",
     description:
       "Her gün yenilenen sorularla futbol bilgini test et! Süper Lig ve Türk futboluna özel oyunları hemen oyna.",
-    url: "https://futboltrivia.com.tr",
     siteName: "FutbolTrivia",
     locale: "tr_TR",
     type: "website",

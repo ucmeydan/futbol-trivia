@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: 'İletişim | FutbolTrivia',
+  title: 'İletişim',
   description:
     'FutbolTrivia ile iletişime geç. Soru önerileri, yeni oyun fikirleri veya diğer konular için bize ulaşabilirsiniz.',
   robots: { index: true, follow: true },

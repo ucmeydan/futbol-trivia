@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { ReactNode } from 'react';
 
 export const metadata: Metadata = {
-  title: 'Kullanım Koşulları | FutbolTrivia',
+  title: 'Kullanım Koşulları',
   description:
     'FutbolTrivia kullanım koşulları. Siteyi kullanmadan önce lütfen bu koşulları okuyunuz.',
   robots: { index: true, follow: true },

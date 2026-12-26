@@ -5,7 +5,7 @@ import SiteFooter from '../../components/SiteFooter';
 import ListeyiTamamlaClient from '../ListeyiTamamlaClient';
 
 export const metadata: Metadata = {
-  title: 'Listeyi Tamamla — Zor | FutbolTrivia',
+  title: 'Listeyi Tamamla — Zor',
   description: '90 saniyede listeyi tamamla. Zor seviye — Türk futbol tarihinin derinliklerine in, süre baskısıyla yarış.',
   robots: { index: true, follow: true },
   alternates: { canonical: 'https://futboltrivia.com.tr/listeyi-tamamla/zor' },

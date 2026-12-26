@@ -5,7 +5,7 @@ import SiteFooter from '../../components/SiteFooter';
 import KariyerYoluClient from '../KariyerYoluClient';
 
 export const metadata: Metadata = {
-  title: 'Kariyer Yolu — Zor | FutbolTrivia',
+  title: 'Kariyer Yolu — Zor',
   description: 'Kariyer geçmişinden futbolcuyu bul. Zor seviye — karmaşık kariyer yolları, az bilinen isimler.',
   robots: { index: true, follow: true },
   alternates: { canonical: 'https://futboltrivia.com.tr/kariyer-yolu/zor' },

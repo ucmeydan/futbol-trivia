@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: 'Sık Sorulan Sorular | FutbolTrivia',
+  title: 'Sık Sorulan Sorular',
   description:
     'FutbolTrivia hakkında sık sorulan sorular. Oyunların nasıl oynandığı, verilerinin nerede saklandığı ve daha fazlası.',
   robots: { index: true, follow: true },
@@ -90,7 +90,7 @@ const structuredData = {
       name: 'Verilerim nerede saklanıyor?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'İstatistiklerin ve oyun geçmişin yalnızca kendi cihazının tarayıcısında (localStorage) saklanır. Herhangi bir sunucuya gönderilmez.',
+        text: 'İstatistiklerin ve oyun geçmişin kendi cihazının tarayıcısında (localStorage) saklanır; sunucularımıza gönderilmez. Sitenin kullanımını ölçmek için Vercel Analytics kullanıyoruz; ayrıntılar Gizlilik Politikası sayfasında.',
       },
     },
     {
@@ -106,7 +106,7 @@ const structuredData = {
       name: 'Sitede reklam var mı?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Siteyi sürdürülebilir kılmak için Google AdSense reklamları kullanılmaktadır. Çerez tercihlerini cookie banner\'dan yönetebilirsin.',
+        text: 'Sitede Google AdSense kodu bulunur; Google onayına bağlı olarak reklam gösterilebilir. Çerez tercihini sitedeki bildirim üzerinden belirleyebilirsin.',
       },
     },
     {
@@ -176,7 +176,7 @@ const sections = [
     items: [
       {
         q: 'Verilerim nerede saklanıyor?',
-        a: 'İstatistiklerin ve oyun geçmişin yalnızca kendi cihazının tarayıcısında (localStorage) saklanır. Herhangi bir sunucuya gönderilmez.',
+        a: 'İstatistiklerin ve oyun geçmişin kendi cihazının tarayıcısında (localStorage) saklanır; sunucularımıza gönderilmez. Sitenin kullanımını ölçmek için Vercel Analytics kullanıyoruz; ayrıntılar Gizlilik Politikası sayfasında.',
       },
       {
         q: 'Tarayıcımı değiştirirsem istatistiklerim gider mi?',
@@ -184,7 +184,7 @@ const sections = [
       },
       {
         q: 'Sitede reklam var mı?',
-        a: 'Siteyi sürdürülebilir kılmak için Google AdSense reklamları kullanılmaktadır. Çerez tercihlerini cookie banner\'dan yönetebilirsin.',
+        a: 'Sitede Google AdSense kodu bulunur; Google onayına bağlı olarak reklam gösterilebilir. Çerez tercihini sitedeki bildirim üzerinden belirleyebilirsin.',
       },
     ],
   },

@@ -2,6 +2,8 @@
 
 import { useState, useEffect, useCallback } from 'react';
 import Link from 'next/link';
+import CrossPromo from '../components/CrossPromo';
+import GameLoading from '../components/GameLoading';
 import Confetti from 'react-confetti';
 import questionsKolayRaw from '@/data/questions-kadro-bul-kolay.json';
 import questionsZorRaw from '@/data/questions-kadro-bul-zor.json';
@@ -657,7 +659,7 @@ export default function KadroBulClient({ difficulty }: { difficulty: 'kolay' | '
     });
 
     const text = [
-      `⚽ Futbol Trivia — Kadro Bul #${currentMatch.id}`,
+      `⚽ Futbol Trivia — Kadro Bul #${currentMatch.id} · ${currentMatch.activeDate.split('-').reverse().join('.')}`,
       ``,
       `${currentMatch.homeTeam} ${currentMatch.homeScore}–${currentMatch.awayScore} ${currentMatch.awayTeam}`,
       `${currentMatch.league} · ${currentMatch.season}`,
@@ -692,22 +694,18 @@ export default function KadroBulClient({ difficulty }: { difficulty: 'kolay' | '
 
   // ─── Render ───────────────────────────────────────────────────────────────
 
-  if (!mounted) return <div className="min-h-screen bg-slate-950" />;
+  if (!mounted) return <GameLoading title="Kadro Bul" description="Gerçek bir maçın 11 futbolcusunu forma numaralarından bul; her oyuncu için 6 tahmin hakkın var." label="Yükleniyor…" />;
 
   if (!currentMatch) {
+    if (!loaded) {
+      return <GameLoading title="Kadro Bul" description="Gerçek bir maçın 11 futbolcusunu forma numaralarından bul; her oyuncu için 6 tahmin hakkın var." label="Yükleniyor…" />;
+    }
     return (
       <div className="max-w-md mx-auto h-screen flex flex-col items-center justify-center p-4 text-white bg-slate-950 text-center">
-        {!loaded ? (
-          <>
-            <div className="w-10 h-10 border-b-2 border-red-600 rounded-full mb-4 animate-spin" />
-            <p className="text-slate-500 text-sm">Yükleniyor…</p>
-          </>
-        ) : (
           <>
             <p className="text-slate-400 text-sm mb-4">Henüz oynanacak bir maç yok.</p>
             <Link href="/kadro-bul" className="text-red-500 font-bold text-sm hover:underline">← Geri dön</Link>
           </>
-        )}
       </div>
     );
   }
@@ -820,6 +818,7 @@ export default function KadroBulClient({ difficulty }: { difficulty: 'kolay' | '
             Sahayı Gör
           </button>
         </div>
+        <CrossPromo />
       </div>
     );
   }
