@@ -13,6 +13,9 @@ export const metadata: Metadata = {
   alternates: { canonical: 'https://futboltrivia.com.tr/arsiv' },
 };
 
+// GG.AA.YYYY → YYYYAAGG, yeni maç üstte
+const dateKey = (entry: (typeof ARCHIVE)[number]) => archiveMatch(entry).matchDate.split('.').reverse().join('');
+
 export default function ArsivPage() {
   return (
     <>
@@ -21,7 +24,7 @@ export default function ArsivPage() {
         <h1 className="text-4xl font-light text-white tracking-tight mt-8 mb-3">Maç Arşivi</h1>
         <p className="text-slate-400 text-sm mb-10">{description}</p>
         <ul className="space-y-4">
-          {ARCHIVE.map((entry) => {
+          {[...ARCHIVE].sort((x, y) => dateKey(y).localeCompare(dateKey(x))).map((entry) => {
             const m = archiveMatch(entry);
             return (
               <li key={entry.slug}>
