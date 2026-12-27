@@ -4761,6 +4761,27 @@
     "Rizespor"
     ],
     "difficulty": "kolay"
+  },
+
+   {
+    "id": 239,
+    "game": "top10",
+    "title": "21.yüzyılda Beşiktaş formasıyla en çok gol atan 10 futbolcu?",
+    "type": "player",
+    "activeDate": "2026-12-28",
+    "targets": [
+    "Cenk Tosun",
+    "Bobo",
+    "Vincent Aboubakar",
+    "Filip Holosko",
+    "Marcio Nobre",
+    "İlhan Mansız",
+    "Hugo Almeida",
+    "Ahmet Dursun",
+    "Tümer Metin",
+    "Cyle Larin"
+    ],
+    "difficulty": "kolay"
   }
 
   

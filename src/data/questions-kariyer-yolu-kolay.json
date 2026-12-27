@@ -9222,5 +9222,51 @@
       }
     ],
     "difficulty": "kolay"
+  },
+
+  {
+    "id": 233,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-12-28",
+    "correctPlayer": "Domagoj Vida",
+    "career": [
+      {
+        "season": "2006–2010",
+        "team": "Osijek",
+        "apps": "90",
+        "goals": "6"
+      },
+      {
+        "season": "2010–2011",
+        "team": "Leverkusen",
+        "apps": "9",
+        "goals": "0"
+      },
+      {
+        "season": "2011-2013",
+        "team": "Dinamo Zagreb",
+        "apps": "68",
+        "goals": "8"
+      },
+      {
+        "season": "2013–2018",
+        "team": "Dinamo Kiev",
+        "apps": "160",
+        "goals": "13"
+      },
+      {
+        "season": "2018-2022",
+        "team": "Beşiktaş",
+        "apps": "165",
+        "goals": "16"
+      },
+      {
+        "season": "2022-",
+        "team": "AEK",
+        "apps": "128",
+        "goals": "10"
+      }
+    ],
+    "difficulty": "kolay"
   }
 ]

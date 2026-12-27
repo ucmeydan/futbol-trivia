@@ -3226,5 +3226,73 @@
       { "number": 10, "answer": "TEVEZ" }
     ],
     "difficulty": "zor"
+  },
+  {
+    "id": 58,
+    "difficulty": "zor",
+    "activeDate": "2026-12-28",
+    "league": "Şampiyonlar Ligi",
+    "season": "2007/08",
+    "homeTeam": "Fenerbahçe",
+    "awayTeam": "Inter",
+    "homeScore": 1,
+    "awayScore": 0,
+    "matchDate": "19.09.2007",
+    "targetTeam": "Inter",
+    "teamColor": "#000000",
+    "teamColorSecondary": "#1E90FF",
+    "formation": [
+      1,
+      4,
+      2,
+      2,
+      2
+    ],
+    "players": [
+      {
+        "number": 12,
+        "answer": "CÉSAR"
+      },
+      {
+        "number": 6,
+        "answer": "MAXWELL"
+      },
+      {
+        "number": 25,
+        "answer": "SAMUEL"
+      },
+      {
+        "number": 24,
+        "answer": "RIVAS"
+      },
+      {
+        "number": 4,
+        "answer": "ZANETTI"
+      },
+      {
+        "number": 15,
+        "answer": "DACOURT"
+      },
+      {
+        "number": 19,
+        "answer": "CAMBIASSO"
+      },
+      {
+        "number": 21,
+        "answer": "SOLARI"
+      },
+      {
+        "number": 5,
+        "answer": "STANKOVIĆ"
+      },
+      {
+        "number": 8,
+        "answer": "IBRAHIMOVIĆ"
+      },
+      {
+        "number": 29,
+        "answer": "SUAZO"
+      }
+    ]
   }
 ]

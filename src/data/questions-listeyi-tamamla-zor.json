@@ -5195,6 +5195,26 @@
     
     ],
     "difficulty": "zor"
+  },
+
+  {
+    "id": 256,
+    "game": "listeyi-tamamla",
+    "title": "3 büyük takımın herhangi birinde oynamış İtalyan futbolcular?",
+    "type": "player",
+    "activeDate": "2026-12-28",
+    "targets": [
+      "Morgan De Sanctis",
+      "Nicolo Zaniolo",
+      "João Pedro",
+      "Leonardo Bonucci",
+      "Fabio Miretti",
+      "Federico Giunti",
+      "Cher Ndour",
+      "Ciro Immobile",
+      "Matteo Ferrari"
+    ],
+    "difficulty": "zor"
   }
 
 ]
