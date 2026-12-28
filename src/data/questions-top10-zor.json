@@ -5274,6 +5274,27 @@
       "Denizlispor"
     ],
     "difficulty": "zor"
+  },
+
+  {
+    "id": 261,
+    "game": "top10",
+    "title": "Bursaspor tarihinin en pahalı 10 oyuncu satışı? ",
+    "type": "player",
+    "activeDate": "2026-12-29",
+    "targets": [
+      "Elvir Baljic",
+      "Cedric Bakambu",
+      "Ozan Tufan",
+      "Alfred N'Diaye",
+      "Serdar Aziz",
+      "Enes Ünal",
+      "Volkan Şen",
+      "Pablo Batalla",
+      "William Troost-Ekong",
+      "Sercan Yıldırım"
+    ],
+    "difficulty": "zor"
   }
 
 
