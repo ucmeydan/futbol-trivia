@@ -4450,6 +4450,25 @@
       "İstanbulspor"
     ],
     "difficulty": "kolay"
+  },
+
+  {
+    "id": 238,
+    "game": "listeyi-tamamla",
+    "title": "Süper Lig'de 2024-25 sezonunun başından bu yana 25 gol ve üzerinde atan futbolcular?",
+    "type": "player",
+    "activeDate": "2026-12-29",
+    "targets": [
+      "Victor Osimhen",
+      "Ali Sowe",
+      "Eldor Shomurodov",
+      "Anderson Talisca",
+      "Youssef En Nesyri",
+      "Juan",
+      "Paul Onuachu",
+      "Barış Alper Yılmaz"
+    ],
+    "difficulty": "kolay"
   }
 
  

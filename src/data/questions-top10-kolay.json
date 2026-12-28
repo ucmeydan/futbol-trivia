@@ -4782,6 +4782,27 @@
     "Cyle Larin"
     ],
     "difficulty": "kolay"
+  },
+
+   {
+    "id": 240,
+    "game": "top10",
+    "title": "Süper Lig'de güncel piyasa değeri en yüksek 10 futbolcu?",
+    "type": "player",
+    "activeDate": "2026-12-29",
+    "targets": [
+    "Victor Osimhen",
+    "Mason Greenwood",
+    "Aleksey Batrakov",
+    "Rafael Leao",
+    "Dusan Vlahovic",
+    "Barış Alper Yılmaz",
+    "Orkun Kökçü",
+    "Chibuike Nwaiwu",
+    "Gabriel Sara",
+    "Franculino Dju"
+    ],
+    "difficulty": "kolay"
   }
 
   

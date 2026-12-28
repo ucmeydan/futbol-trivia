@@ -5215,6 +5215,30 @@
       "Matteo Ferrari"
     ],
     "difficulty": "zor"
+  },
+
+   {
+    "id": 257,
+    "game": "listeyi-tamamla",
+    "title": "Süper Lig'de 2017-18 sezonundan bu yana 240 ve üzeri sayıda maça çıkan futbolcular?",
+    "type": "player",
+    "activeDate": "2026-12-29",
+    "targets": [
+      "Deniz Türüç",
+      "Efecan Karaca",
+      "Emre Kılınç",
+      "Uğurcan Çakır",
+      "Veysel Sarı",
+      "İrfan Can Kahveci",
+      "Edin Visca",
+      "Emre Akbaba",
+      "Ömer Ali Şahiner",
+      "Fernando Muslera",
+      "Güray Vural",
+      "Haris Hajradinovic",
+      "Halil Akbunar"
+    ],
+    "difficulty": "zor"
   }
 
 ]
