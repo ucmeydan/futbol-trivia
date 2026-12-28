@@ -1,81 +1,24 @@
 'use client';
 
 import Link from 'next/link';
-import { useState, useEffect } from 'react';
 import { withUtm } from '@/lib/promo';
 
 const APP_STORE_URL = 'https://apps.apple.com/tr/app/futbol-trivia/id6813849387?l=tr';
-const POPUP_KEY = 'oyunlar_popup_dismissed';
 
 const OTHER_GAMES = [
   {
     href: 'https://sehirlerkapisiyor.com.tr',
     title: 'Şehirler Kapışıyor',
     icon: '/icons/sehirler-kapisiyor.png',
-    popupText: '81 ilin bilgi yarışması. Şehrini seç, şehrini zirveye taşı.',
     cardText: '81 ilin bilgi yarışması. Şehrini seç, başka bir şehirden rakibinle 5 soruda kapış.',
   },
   {
     href: 'https://taraftarlaryarisiyor.com',
     title: 'Taraftarlar Yarışıyor',
     icon: '/icons/taraftarlar-yarisiyor.png',
-    popupText: 'Taraftarların futbol bilgi yarışması. Takımını seç, takımını zirveye taşı.',
     cardText: 'Taraftarların futbol bilgi yarışması. Takımını seç, başka bir takımdan rakibinle 5 soruda yarış.',
   },
 ];
-
-function OtherGamesPopup({ onClose }: { onClose: () => void }) {
-  return (
-    <div
-      className="fixed inset-0 z-[200] flex items-end sm:items-center justify-center p-4 bg-black/70 backdrop-blur-sm animate-in fade-in duration-300"
-      onClick={onClose}
-    >
-      <div
-        role="dialog"
-        aria-modal="true"
-        aria-labelledby="other-games-popup-title"
-        className="relative w-full max-w-sm bg-slate-900 border border-slate-700 rounded-3xl p-6 shadow-2xl animate-in slide-in-from-bottom-6 duration-400"
-        onClick={(e) => e.stopPropagation()}
-      >
-        {/* Kapat butonu */}
-        <button
-          onClick={onClose}
-          className="absolute top-4 right-4 w-8 h-8 flex items-center justify-center rounded-full bg-slate-800 hover:bg-slate-700 text-slate-400 hover:text-white transition-colors text-lg leading-none"
-          aria-label="Kapat"
-        >✕</button>
-
-        <h2 id="other-games-popup-title" className="text-xl font-bold text-white leading-tight pr-8 mb-1">Yeni oyunlarımız</h2>
-        <p className="text-slate-400 text-sm mb-5">Ücretsiz, üyelik yok.</p>
-
-        <div className="space-y-3">
-          {OTHER_GAMES.map((game) => (
-            <a
-              key={game.href}
-              href={withUtm(game.href, 'popup')}
-              target="_blank"
-              rel="noopener"
-              onClick={onClose}
-              className="block bg-slate-800/60 border border-slate-700 hover:border-amber-400/60 active:scale-[0.98] rounded-2xl p-4 transition-all duration-150"
-            >
-              <span className="flex items-center gap-3">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={game.icon} alt="" width={48} height={48} className="w-12 h-12 rounded-xl shrink-0" />
-                <span className="min-w-0">
-                  <span className="block text-base font-bold text-white leading-tight">{game.title}</span>
-                  <span className="block text-slate-300 text-sm leading-snug mt-1">{game.popupText}</span>
-                </span>
-              </span>
-              <span className="flex items-center justify-center gap-2 mt-3 bg-amber-400 rounded-xl px-4 py-2.5 text-slate-950 text-sm font-bold">
-                Hemen oyna
-                <span aria-hidden="true">→</span>
-              </span>
-            </a>
-          ))}
-        </div>
-      </div>
-    </div>
-  );
-}
 
 const GAMES = [
   {
@@ -168,31 +111,8 @@ const ctaColorMap: Record<string, string> = {
 };
 
 export default function HomeClient() {
-  const [showPopup, setShowPopup] = useState(false);
-
-  useEffect(() => {
-    try {
-      const d = new Date();
-      const today = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
-      if (localStorage.getItem(POPUP_KEY) !== today) {
-        setShowPopup(true);
-      }
-    } catch {}
-  }, []);
-
-  const handleClose = () => {
-    setShowPopup(false);
-    try {
-      const d = new Date();
-      const today = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
-      localStorage.setItem(POPUP_KEY, today);
-    } catch {}
-  };
-
   return (
     <main className="min-h-screen bg-slate-950 text-white font-sans flex flex-col items-center relative overflow-hidden">
-      {showPopup && <OtherGamesPopup onClose={handleClose} />}
-
       {/* Arka plan ışık efekti */}
       <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full h-96 bg-red-600/8 blur-[140px] pointer-events-none" aria-hidden="true" />
       <div className="absolute top-48 left-1/4 w-64 h-64 bg-red-600/5 blur-[100px] pointer-events-none rounded-full" aria-hidden="true" />

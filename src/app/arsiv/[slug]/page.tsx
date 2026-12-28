@@ -5,7 +5,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import SiteFooter from '../../components/SiteFooter';
-import { ARCHIVE, archiveMatch } from '@/lib/archive';
+import { ARCHIVE, archiveMatch, rivalQuestion } from '@/lib/archive';
 
 type Props = { params: Promise<{ slug: string }> };
 const BASE = 'https://futboltrivia.com.tr';
@@ -32,6 +32,7 @@ export default async function ArsivDetayPage({ params }: Props) {
   const entry = ARCHIVE.find((e) => e.slug === slug);
   if (!entry) notFound();
   const m = archiveMatch(entry);
+  const rival = rivalQuestion(entry);
 
   const related = ARCHIVE.filter((e) => e.slug !== slug)
     .sort((a, b) => Number(archiveMatch(b).targetTeam === m.targetTeam) - Number(archiveMatch(a).targetTeam === m.targetTeam))
@@ -62,7 +63,18 @@ export default async function ArsivDetayPage({ params }: Props) {
             {entry.paragraphs.map((p) => <p key={p}>{p}</p>)}
           </div>
 
-          <section className="mt-10 p-5 rounded-2xl bg-slate-900 border border-slate-800">
+          <section className="mt-10">
+            <h2 className="text-white font-bold mb-3">Maç künyesi</h2>
+            <dl className="grid grid-cols-[auto_1fr] gap-x-6 gap-y-2 text-sm">
+              <dt className="text-slate-500">Tarih</dt><dd>{m.matchDate}</dd>
+              <dt className="text-slate-500">Turnuva</dt><dd>{m.league}, {m.season}</dd>
+              <dt className="text-slate-500">Ev sahibi</dt><dd>{m.homeTeam}</dd>
+              <dt className="text-slate-500">Deplasman</dt><dd>{m.awayTeam}</dd>
+              <dt className="text-slate-500">Skor</dt><dd>{m.homeScore}-{m.awayScore}</dd>
+            </dl>
+          </section>
+
+          <section className="mt-8 p-5 rounded-2xl bg-slate-900 border border-slate-800">
             <h2 className="text-white font-bold mb-2">{m.targetTeam} ilk 11&apos;ini bilebilir misin?</h2>
             <p className="text-slate-400 text-sm mb-4">
               Diziliş: {m.formation.slice(1).join('-')}. Cevapları açmadan önce forma numaralarından tahmin et.
@@ -70,6 +82,13 @@ export default async function ArsivDetayPage({ params }: Props) {
             <Link href={`/kadro-bul/${entry.level}?soru=${entry.questionId}`} className="inline-block bg-red-600 hover:bg-red-500 text-white font-bold text-sm px-5 py-3 rounded-xl">
               Bu soruyu oyna
             </Link>
+            {rival && (
+              <p className="mt-4 text-sm">
+                <Link href={`/kadro-bul/${rival.level}?soru=${rival.id}`} className="text-slate-300 underline hover:text-white">
+                  Aynı maçın {rival.team} kadrosunu da bul
+                </Link>
+              </p>
+            )}
             <details className="mt-5">
               <summary className="cursor-pointer text-slate-300 text-sm font-semibold">Cevapları göster</summary>
               <ul className="mt-3 grid grid-cols-2 gap-1.5 text-sm">
