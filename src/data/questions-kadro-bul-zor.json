@@ -816,7 +816,7 @@
     "awayTeam": "Hırvatistan",
     "homeScore": 1,
     "awayScore": 1,
-    "penaltyNote": "Pen. 4-2",
+    "penaltyNote": "Pen. 3-1",
     "matchDate": "20.06.2008",
     "targetTeam": "Hırvatistan",
     "teamColor": "#003DA5",
@@ -3360,6 +3360,75 @@
       {
         "number": 11,
         "answer": "MAREGA"
+      }
+    ]
+  },
+  {
+    "id": 60,
+    "difficulty": "zor",
+    "activeDate": "2026-12-30",
+    "league": "Avrupa Şampiyonası",
+    "season": "2007/08",
+    "homeTeam": "Hırvatistan",
+    "awayTeam": "Türkiye",
+    "homeScore": 1,
+    "awayScore": 1,
+    "penaltyNote": "Pen. 1-3",
+    "matchDate": "20.06.2008",
+    "targetTeam": "Hırvatistan",
+    "teamColor": "#003DA5",
+    "teamColorSecondary": "#FFFFFF",
+    "formation": [
+      1,
+      4,
+      2,
+      3,
+      1
+    ],
+    "players": [
+      {
+        "number": 1,
+        "answer": "PLETİKOSA"
+      },
+      {
+        "number": 22,
+        "answer": "PRANJİC"
+      },
+      {
+        "number": 3,
+        "answer": "SİMUNİC"
+      },
+      {
+        "number": 4,
+        "answer": "KOVAC"
+      },
+      {
+        "number": 5,
+        "answer": "CORLUKA"
+      },
+      {
+        "number": 10,
+        "answer": "KOVAC"
+      },
+      {
+        "number": 14,
+        "answer": "MODRİĆ"
+      },
+      {
+        "number": 7,
+        "answer": "RAKİTİC"
+      },
+      {
+        "number": 19,
+        "answer": "KRANJCAR"
+      },
+      {
+        "number": 11,
+        "answer": "SRNA"
+      },
+      {
+        "number": 18,
+        "answer": "OLİC"
       }
     ]
   }

@@ -3365,5 +3365,74 @@
         "answer": "CENK"
       }
     ]
+  },
+  {
+    "id": 60,
+    "difficulty": "kolay",
+    "activeDate": "2026-12-30",
+    "league": "Avrupa Şampiyonası",
+    "season": "2007/08",
+    "homeTeam": "Hırvatistan",
+    "awayTeam": "Türkiye",
+    "homeScore": 1,
+    "awayScore": 1,
+    "penaltyNote": "Pen. 1-3",
+    "matchDate": "20.06.2008",
+    "targetTeam": "Türkiye",
+    "teamColor": "#bf2424",
+    "teamColorSecondary": "#FFFFFF",
+    "formation": [
+      1,
+      4,
+      1,
+      2,
+      3
+    ],
+    "players": [
+      {
+        "number": 1,
+        "answer": "RÜŞTÜ"
+      },
+      {
+        "number": 3,
+        "answer": "HAKAN"
+      },
+      {
+        "number": 15,
+        "answer": "EMRE"
+      },
+      {
+        "number": 4,
+        "answer": "GÖKHAN"
+      },
+      {
+        "number": 20,
+        "answer": "SABRİ"
+      },
+      {
+        "number": 6,
+        "answer": "MEHMET"
+      },
+      {
+        "number": 22,
+        "answer": "HAMİT"
+      },
+      {
+        "number": 17,
+        "answer": "TUNCAY"
+      },
+      {
+        "number": 14,
+        "answer": "ARDA"
+      },
+      {
+        "number": 8,
+        "answer": "NİHAT"
+      },
+      {
+        "number": 18,
+        "answer": "COLİN KAZIM"
+      }
+    ]
   }
 ]

@@ -4469,6 +4469,23 @@
       "Barış Alper Yılmaz"
     ],
     "difficulty": "kolay"
+  },
+
+  {
+    "id": 239,
+    "game": "listeyi-tamamla",
+    "title": "21.yüzyılda Türkiye Süper Kupası'nı kazanan takımlar?",
+    "type": "team-tr",
+    "activeDate": "2026-12-30",
+    "targets": [
+      "Beşiktaş",
+      "Fenerbahçe",
+      "Galatasaray",
+      "Trabzonspor",
+      "Konyaspor",
+      "Akhisar Belediyespor"
+    ],
+    "difficulty": "kolay"
   }
 
  
