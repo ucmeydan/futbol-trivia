@@ -4803,6 +4803,27 @@
     "Franculino Dju"
     ],
     "difficulty": "kolay"
+  },
+
+  {
+    "id": 241,
+    "game": "top10",
+    "title": "Bu sezon Galatasaray formasıyla en çok gol katkısı (Gol + Asist) yapan 10 oyuncu?",
+    "type": "player",
+    "activeDate": "2026-12-30",
+    "targets": [
+      "Aleksey Batrakov",
+      "Victor Osimhen",
+      "Barış Alper Yılmaz",
+      "Gabriel Sara",
+      "Lucas Torreira",
+      "Yunus Akgün",
+      "Renato Nhaga",
+      "Davinson Sanchez",
+      "Roland Sallai",
+      "Deniz Gül"
+    ],
+    "difficulty": "kolay"
   }
 
   

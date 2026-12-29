@@ -5239,6 +5239,23 @@
       "Halil Akbunar"
     ],
     "difficulty": "zor"
+  },
+
+  {
+    "id": 258,
+    "game": "listeyi-tamamla",
+    "title": "Mame Thiam'ın Türkiye kariyerinde forma giydiği takımlar?",
+    "type": "team-tr",
+    "activeDate": "2026-12-30",
+    "targets": [
+      "Kasımpaşa",
+      "Fenerbahçe",
+      "Kayserispor",
+      "Pendikspor",
+      "Eyüpspor",
+      "Çorum FK"
+    ],
+    "difficulty": "zor"
   }
 
 ]
