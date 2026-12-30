@@ -5256,6 +5256,39 @@
       "Çorum FK"
     ],
     "difficulty": "zor"
+  },
+
+  {
+    "id": 259,
+    "game": "listeyi-tamamla",
+    "title": "Türk takımlarının 2026 takvim yılında mağlup ettikleri Avrupa takımları? (Ön elemeler dahil)",
+    "type": "team-eu",
+    "activeDate": "2026-12-31",
+    "targets": [
+      "Midtjylland",
+      "Hradec Kralove",
+      "Kauno Zalgiris",
+      "Marsilya",
+      "Hoffenheim",
+      "Hapoel Beer Sheva",
+      "Juventus",
+      "Liverpool",
+      "Lille",
+      "Aston Villa",
+      "Stuttgart",
+      "Shakhtar",
+      "Lyon",
+      "Sturm Graz",
+      "Gornik Zabrze",
+      "Nottingham Forest",
+      "Kuopion",
+      "Hearts",
+      "CSKA Sofya",
+      "Jablonec",
+      "Shkendija",
+      "Rayo Vallecano"
+    ],
+    "difficulty": "zor"
   }
 
 ]

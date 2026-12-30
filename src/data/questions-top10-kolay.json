@@ -4824,6 +4824,27 @@
       "Deniz Gül"
     ],
     "difficulty": "kolay"
+  },
+
+   {
+    "id": 242,
+    "game": "top10",
+    "title": "Süper Lig'de 2026 takvim yılında en çok puan toplayan 10 takım?",
+    "type": "team-tr",
+    "activeDate": "2026-12-31",
+    "targets": [
+      "Galatasaray",
+      "Trabzonspor",
+      "Beşiktaş",
+      "Fenerbahçe",
+      "Başakşehir",
+      "Kasımpaşa",
+      "Rizespor",
+      "Göztepe",
+      "Kocaelispor",
+      "Konyaspor"
+    ],
+    "difficulty": "kolay"
   }
 
   

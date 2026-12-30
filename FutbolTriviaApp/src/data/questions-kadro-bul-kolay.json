@@ -3434,5 +3434,73 @@
         "answer": "COLİN KAZIM"
       }
     ]
+  },
+  {
+    "id": 61,
+    "difficulty": "kolay",
+    "activeDate": "2026-12-31",
+    "league": "Dünya Kupası Elemeleri",
+    "season": "2013/14",
+    "homeTeam": "Türkiye",
+    "awayTeam": "Hollanda",
+    "homeScore": 0,
+    "awayScore": 2,
+    "matchDate": "15.10.2013",
+    "targetTeam": "Türkiye",
+    "teamColor": "#bf2424",
+    "teamColorSecondary": "#FFFFFF",
+    "formation": [
+      1,
+      4,
+      2,
+      2,
+      2
+    ],
+    "players": [
+      {
+        "number": 1,
+        "answer": "VOLKAN"
+      },
+      {
+        "number": 3,
+        "answer": "HASAN ALİ"
+      },
+      {
+        "number": 21,
+        "answer": "ÖMER"
+      },
+      {
+        "number": 2,
+        "answer": "SEMİH"
+      },
+      {
+        "number": 7,
+        "answer": "GÖKHAN"
+      },
+      {
+        "number": 15,
+        "answer": "MEHMET"
+      },
+      {
+        "number": 8,
+        "answer": "SELÇUK"
+      },
+      {
+        "number": 14,
+        "answer": "ARDA"
+      },
+      {
+        "number": 16,
+        "answer": "OLCAN"
+      },
+      {
+        "number": 17,
+        "answer": "BURAK"
+      },
+      {
+        "number": 9,
+        "answer": "UMUT"
+      }
+    ]
   }
 ]

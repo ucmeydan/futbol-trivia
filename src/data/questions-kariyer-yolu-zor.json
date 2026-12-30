@@ -10381,5 +10381,74 @@
       }
     ],
     "difficulty": "zor"
+  },
+  {
+    "id": 250,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-12-31",
+    "correctPlayer": "Ivelin Popov",
+    "career": [
+      {
+        "season": "2005-2010",
+        "team": "Litex Lovech",
+        "apps": "118",
+        "goals": "38"
+      },
+      {
+        "season": "2010-2012",
+        "team": "Gaziantepspor",
+        "apps": "72",
+        "goals": "9"
+      },
+      {
+        "season": "2012-2015",
+        "team": "Kuban Krasnodar",
+        "apps": "96",
+        "goals": "23"
+      },
+      {
+        "season": "2015-2019",
+        "team": "Spartak Moskova",
+        "apps": "97",
+        "goals": "9"
+      },
+      {
+        "season": "2018-2018",
+        "team": "Rubin Kazan (Kiralık)",
+        "apps": "9",
+        "goals": "4"
+      },
+      {
+        "season": "2019-2020",
+        "team": "Rostov",
+        "apps": "44",
+        "goals": "9"
+      },
+      {
+        "season": "2020-2022",
+        "team": "Sochi",
+        "apps": "26",
+        "goals": "5"
+      },
+      {
+        "season": "2022-2023",
+        "team": "Levski Sofia",
+        "apps": "37",
+        "goals": "5"
+      },
+      {
+        "season": "2023-2025",
+        "team": "Botev Plovdiv",
+        "apps": "77",
+        "goals": "15"
+      },
+      {
+        "season": "2025-2026",
+        "team": "Arda Kardzhali",
+        "apps": "14",
+        "goals": "3"
+      }
+    ],
+    "difficulty": "zor"
   }
 ]

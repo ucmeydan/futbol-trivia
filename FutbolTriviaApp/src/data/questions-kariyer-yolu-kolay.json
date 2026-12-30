@@ -9383,5 +9383,62 @@
       }
     ],
     "difficulty": "kolay"
+  },
+  {
+    "id": 236,
+    "game": "kariyer-yolu",
+    "activeDate": "2026-12-31",
+    "correctPlayer": "Ezgjan Alioski",
+    "career": [
+      {
+        "season": "2010-2013",
+        "team": "Young Boys U21",
+        "apps": "57",
+        "goals": "4"
+      },
+      {
+        "season": "2013-2016",
+        "team": "Schaffhausen",
+        "apps": "92",
+        "goals": "4"
+      },
+      {
+        "season": "2016-2016",
+        "team": "Lugano (Kiralık)",
+        "apps": "18",
+        "goals": "3"
+      },
+      {
+        "season": "2016-2017",
+        "team": "Lugano",
+        "apps": "36",
+        "goals": "17"
+      },
+      {
+        "season": "2017-2021",
+        "team": "Leeds United",
+        "apps": "171",
+        "goals": "22"
+      },
+      {
+        "season": "2021-2025",
+        "team": "Al-Ahli",
+        "apps": "40",
+        "goals": "6"
+      },
+      {
+        "season": "2022-2023",
+        "team": "Fenerbahçe (Kiralık)",
+        "apps": "26",
+        "goals": "1"
+      },
+      {
+        "season": "2025-",
+        "team": "Lugano",
+        "apps": "41",
+        "goals": "4"
+      }
+    ],
+    "difficulty": "kolay"
   }
 ]

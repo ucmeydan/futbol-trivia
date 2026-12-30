@@ -4486,6 +4486,28 @@
       "Akhisar Belediyespor"
     ],
     "difficulty": "kolay"
+  },
+
+  {
+    "id": 240,
+    "game": "listeyi-tamamla",
+    "title": "2026 yılında Galatasaray formasıyla Avrupa kupalarında gol atan futbolcular?",
+    "type": "player",
+    "activeDate": "2026-12-31",
+    "targets": [
+      "Victor Osimhen",
+      "Barış Alper Yılmaz",
+      "Deniz Gül",
+      "Gabriel Sara",
+      "Noa Lang",
+      "Davinson Sanchez",
+      "Sacha Boey",
+      "Mario Lemina",
+      "Aleksey Batrakov",
+      "Yunus Akgün",
+      "Lucas Torreira"
+    ],
+    "difficulty": "kolay"
   }
 
  
