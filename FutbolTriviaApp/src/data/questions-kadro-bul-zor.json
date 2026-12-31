@@ -3499,5 +3499,73 @@
         "answer": "ROBBEN"
       }
     ]
+  },
+  {
+    "id": 62,
+    "difficulty": "zor",
+    "activeDate": "2027-01-01",
+    "league": "Şampiyonlar Ligi",
+    "season": "2021/22",
+    "homeTeam": "Beşiktaş",
+    "awayTeam": "Dortmund",
+    "homeScore": 1,
+    "awayScore": 2,
+    "matchDate": "15.09.2021",
+    "targetTeam": "Dortmund",
+    "teamColor": "#FDE100",
+    "teamColorSecondary": "#000000",
+    "formation": [
+      1,
+      4,
+      3,
+      1,
+      2
+    ],
+    "players": [
+      {
+        "number": 1,
+        "answer": "KOBEL"
+      },
+      {
+        "number": 13,
+        "answer": "GUERREİRO"
+      },
+      {
+        "number": 16,
+        "answer": "AKANJİ"
+      },
+      {
+        "number": 15,
+        "answer": "HUMMELS"
+      },
+      {
+        "number": 24,
+        "answer": "MEUNİER"
+      },
+      {
+        "number": 22,
+        "answer": "BELLİNGHAM"
+      },
+      {
+        "number": 8,
+        "answer": "DAHOUD"
+      },
+      {
+        "number": 19,
+        "answer": "BRANDT"
+      },
+      {
+        "number": 11,
+        "answer": "REUS"
+      },
+      {
+        "number": 21,
+        "answer": "MALEN"
+      },
+      {
+        "number": 9,
+        "answer": "HAALAND"
+      }
+    ]
   }
 ]

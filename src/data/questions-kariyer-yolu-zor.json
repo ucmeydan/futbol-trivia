@@ -10450,5 +10450,50 @@
       }
     ],
     "difficulty": "zor"
+  },
+  {
+    "id": 251,
+    "game": "kariyer-yolu",
+    "activeDate": "2027-01-01",
+    "correctPlayer": "Youssoufa Moukoko",
+    "career": [
+      {
+        "season": "2017-2019",
+        "team": "Dortmund U17",
+        "apps": "56",
+        "goals": "90"
+      },
+      {
+        "season": "2019-2020",
+        "team": "Dortmund U19",
+        "apps": "32",
+        "goals": "51"
+      },
+      {
+        "season": "2020-2025",
+        "team": "Dortmund",
+        "apps": "99",
+        "goals": "18"
+      },
+      {
+        "season": "2024-2025",
+        "team": "Nice (Kiralık)",
+        "apps": "22",
+        "goals": "2"
+      },
+      {
+        "season": "2025-",
+        "team": "Kopenhag",
+        "apps": "46",
+        "goals": "18"
+      },
+      {
+        "season": "2026-",
+        "team": "Çorum FK (Kiralık)",
+        "apps": "14",
+        "goals": "4"
+      }
+    ],
+    "difficulty": "zor"
   }
 ]

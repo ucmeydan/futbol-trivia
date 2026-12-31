@@ -4845,6 +4845,27 @@
       "Konyaspor"
     ],
     "difficulty": "kolay"
+  },
+
+  {
+    "id": 243,
+    "game": "top10",
+    "title": "Türkiye Kupası tarihinde en çok maç kazanan 10 takım?",
+    "type": "team-tr",
+    "activeDate": "2027-01-01",
+    "targets": [
+      "Galatasaray",
+      "Fenerbahçe",
+      "Beşiktaş",
+      "Trabzonspor",
+      "Bursaspor",
+      "Ankaragücü",
+      "Gençlerbirliği",
+      "Eskişehirspor",
+      "Konyaspor",
+      "Antalyaspor"
+    ],
+    "difficulty": "kolay"
   }
 
   

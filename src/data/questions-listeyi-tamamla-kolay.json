@@ -4508,6 +4508,33 @@
       "Lucas Torreira"
     ],
     "difficulty": "kolay"
+  },
+
+  {
+    "id": 241,
+    "game": "listeyi-tamamla",
+    "title": "Hem 4 büyüklerden birinin mevcut kadrolarında hem de milli takımımızın 2026 Dünya Kupası kadrosunda yer alan futbolcular?",
+    "type": "player",
+    "activeDate": "2027-01-01",
+    "targets": [
+      "Orkun Kökçü",
+      "Mert Günok",
+      "Uğurcan Çakır",
+      "Eren Elmalı",
+      "Mert Müldür",
+      "Kaan Ayhan",
+      "Abdülkerim Bardakcı",
+      "Samet Akaydın",
+      "Salih Özcan",
+      "İsmail Yüksek",
+      "İrfan Can Kahveci",
+      "Oğuz Aydın",
+      "Deniz Gül",
+      "Kerem Aktürkoğlu",
+      "Yunus Akgün",
+      "Barış Alper Yılmaz"
+    ],
+    "difficulty": "kolay"
   }
 
  
