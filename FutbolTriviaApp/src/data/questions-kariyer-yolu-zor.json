@@ -10495,5 +10495,56 @@
       }
     ],
     "difficulty": "zor"
+  },
+  {
+    "id": 252,
+    "game": "kariyer-yolu",
+    "activeDate": "2027-01-02",
+    "correctPlayer": "Larrys Mabiala",
+    "career": [
+      {
+        "season": "2006-2007",
+        "team": "PSG B",
+        "apps": "19",
+        "goals": "3"
+      },
+      {
+        "season": "2007-2009",
+        "team": "PSG",
+        "apps": "13",
+        "goals": "1"
+      },
+      {
+        "season": "2007-2007",
+        "team": "Plymouth (Kiralık)",
+        "apps": "0",
+        "goals": "0"
+      },
+      {
+        "season": "2009-2012",
+        "team": "Nice",
+        "apps": "42",
+        "goals": "0"
+      },
+      {
+        "season": "2012-2015",
+        "team": "Karabükspor",
+        "apps": "115",
+        "goals": "3"
+      },
+      {
+        "season": "2015-2017",
+        "team": "Kayserispor",
+        "apps": "67",
+        "goals": "4"
+      },
+      {
+        "season": "2017-2024",
+        "team": "Portland Timbers",
+        "apps": "179",
+        "goals": "12"
+      }
+    ],
+    "difficulty": "zor"
   }
 ]

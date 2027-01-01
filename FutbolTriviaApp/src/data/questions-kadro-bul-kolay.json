@@ -3570,5 +3570,73 @@
         "answer": "BATSHUAYİ"
       }
     ]
+  },
+  {
+    "id": 63,
+    "difficulty": "kolay",
+    "activeDate": "2027-01-02",
+    "league": "Şampiyonlar Ligi",
+    "season": "2023/24",
+    "homeTeam": "Galatasaray",
+    "awayTeam": "Manchester United",
+    "homeScore": 3,
+    "awayScore": 3,
+    "matchDate": "29.11.2023",
+    "targetTeam": "Galatasaray",
+    "teamColor": "#E8211B",
+    "teamColorSecondary": "#FDB913",
+    "formation": [
+      1,
+      4,
+      2,
+      3,
+      1
+    ],
+    "players": [
+      {
+        "number": 1,
+        "answer": "MUSLERA"
+      },
+      {
+        "number": 3,
+        "answer": "ANGELİNO"
+      },
+      {
+        "number": 42,
+        "answer": "ABDÜLKERİM"
+      },
+      {
+        "number": 23,
+        "answer": "KAAN"
+      },
+      {
+        "number": 93,
+        "answer": "BOEY"
+      },
+      {
+        "number": 34,
+        "answer": "TORREİRA"
+      },
+      {
+        "number": 91,
+        "answer": "NDOMBÉLÉ"
+      },
+      {
+        "number": 14,
+        "answer": "ZAHA"
+      },
+      {
+        "number": 10,
+        "answer": "MERTENS"
+      },
+      {
+        "number": 22,
+        "answer": "ZİYECH"
+      },
+      {
+        "number": 9,
+        "answer": "İCARDİ"
+      }
+    ]
   }
 ]

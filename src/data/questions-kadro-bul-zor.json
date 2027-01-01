@@ -3567,5 +3567,73 @@
         "answer": "HAALAND"
       }
     ]
+  },
+  {
+    "id": 63,
+    "difficulty": "zor",
+    "activeDate": "2027-01-02",
+    "league": "Şampiyonlar Ligi",
+    "season": "2023/24",
+    "homeTeam": "Galatasaray",
+    "awayTeam": "Manchester United",
+    "homeScore": 3,
+    "awayScore": 3,
+    "matchDate": "29.11.2023",
+    "targetTeam": "Manchester United",
+    "teamColor": "#8B0000",
+    "teamColorSecondary": "#FFFFFF",
+    "formation": [
+      1,
+      4,
+      2,
+      3,
+      1
+    ],
+    "players": [
+      {
+        "number": 24,
+        "answer": "ONANA"
+      },
+      {
+        "number": 23,
+        "answer": "SHAW"
+      },
+      {
+        "number": 2,
+        "answer": "LİNDELÖF"
+      },
+      {
+        "number": 5,
+        "answer": "MAGUİRE"
+      },
+      {
+        "number": 29,
+        "answer": "WAN-BİSSAKA"
+      },
+      {
+        "number": 4,
+        "answer": "AMRABAT"
+      },
+      {
+        "number": 39,
+        "answer": "MCTOMİNAY"
+      },
+      {
+        "number": 17,
+        "answer": "GARNACHO"
+      },
+      {
+        "number": 8,
+        "answer": "FERNANDES"
+      },
+      {
+        "number": 21,
+        "answer": "ANTONY"
+      },
+      {
+        "number": 11,
+        "answer": "HOJLUND"
+      }
+    ]
   }
 ]

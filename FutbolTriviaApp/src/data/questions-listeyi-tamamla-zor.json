@@ -5312,6 +5312,30 @@
       "Ozan Tufan"
     ],
     "difficulty": "zor"
+  },
+
+  {
+    "id": 261,
+    "game": "listeyi-tamamla",
+    "title": "Son 15 yılda Şampiyonlar Ligi'nde Türkiye dışından bir takımın formasıyla maça çıkan Türk futbolcular?",
+    "type": "player",
+    "activeDate": "2027-01-02",
+    "targets": [
+      "Hakan Çalhanoğlu",
+      "Ömer Toprak",
+      "Burak Yılmaz",
+      "Arda Turan",
+      "Arda Güler",
+      "Nuri Şahin",
+      "Kerem Aktürkoğlu",
+      "Kenan Yıldız",
+      "Salih Özcan",
+      "Hamit Altıntop",
+      "Cengiz Ünder",
+      "Zeki Çelik",
+      "Merih Demiral"
+    ],
+    "difficulty": "zor"
   }
 
 ]

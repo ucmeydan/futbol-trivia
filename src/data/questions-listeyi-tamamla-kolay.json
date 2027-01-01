@@ -4535,6 +4535,26 @@
       "Barış Alper Yılmaz"
     ],
     "difficulty": "kolay"
+  },
+
+   {
+    "id": 242,
+    "game": "listeyi-tamamla",
+    "title": "Fenerbahçe'nin bu sezon Avrupa Kupalarında karşılaştığı takımlar? (Ön elemeler dahil)",
+    "type": "team-eu",
+    "activeDate": "2027-01-02",
+    "targets": [
+      "Gornik Zabrze",
+      "Sturm Graz",
+      "Lyon",
+      "Slavia Prag",
+      "Roma",
+      "Aston Villa",
+      "Liverpool",
+      "Shakhtar",
+      "LASK"
+    ],
+    "difficulty": "kolay"
   }
 
  

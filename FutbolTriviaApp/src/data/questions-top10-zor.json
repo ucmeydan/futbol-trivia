@@ -5359,6 +5359,27 @@
       "Cristian Săpunaru"
     ],
     "difficulty": "zor"
+  },
+
+  {
+    "id": 265,
+    "game": "top10",
+    "title": "Türkiye Kupası finallerinde gol atan son 10 futbolcu?",
+    "type": "player",
+    "activeDate": "2027-01-02",
+    "targets": [
+      "Paul Onuachu",
+      "Jackson Muleka",
+      "Victor Osimhen",
+      "Barış Alper Yılmaz",
+      "Moatasem Al Musrati",
+      "Nicolas Pepe",
+      "Salih Uçan",
+      "Rachid Ghezzal",
+      "Michy Batshuayi",
+      "Moussa Konaté"
+    ],
+    "difficulty": "zor"
   }
 
 
